@@ -1,0 +1,57 @@
+{
+  "id": "03",
+  "started_at": "2026-11-28T20:04:04+00:00",
+  "recorded_at": "2026-11-28T20:04:06+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent 3D object procedural Blender material research November 2026"
+      },
+      {
+        "q": "site:dl.acm.org 2026 \"ShaderAgent\""
+      },
+      {
+        "q": "site:openreview.net \"graphics\" \"agent\" \"2026\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.AI/new"
+      },
+      {
+        "ref_id": "https://asia.siggraph.org/2026/"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2611.34237"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn1view1",
+        "pattern": "Nov"
+      },
+      {
+        "ref_id": "turn1view1",
+        "pattern": "2611"
+      },
+      {
+        "ref_id": "turn1view0",
+        "pattern": "simulation"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "object",
+    "harness",
+    "simulation"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview",
+    "official_venues",
+    "project_author_lab",
+    "hugging_face"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

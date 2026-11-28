@@ -1,0 +1,63 @@
+{
+  "id": "07",
+  "started_at": "2026-11-28T20:04:46+00:00",
+  "recorded_at": "2026-11-28T20:04:47+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"StateWeaver\" \"arxiv\""
+      },
+      {
+        "q": "\"Solve Vision with Code\" arxiv"
+      },
+      {
+        "q": "graphics agent memory replanning tool interface feedback program synthesis"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2611.30163v1"
+      },
+      {
+        "ref_id": "https://github.com/Kling-Keye/VibeVideoAgent"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2611.30013"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn4view0",
+        "pattern": "Findings"
+      },
+      {
+        "ref_id": "turn4view0",
+        "pattern": "Planning"
+      },
+      {
+        "ref_id": "turn5view0",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "turn5view1",
+        "pattern": "3."
+      },
+      {
+        "ref_id": "turn5view2",
+        "pattern": "Submission history"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "harness",
+    "2d",
+    "animation",
+    "benchmark"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

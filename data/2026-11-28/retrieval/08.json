@@ -1,0 +1,67 @@
+{
+  "id": "08",
+  "started_at": "2026-11-28T20:04:53+00:00",
+  "recorded_at": "2026-11-28T20:04:55+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"agent\" \"poster\" \"November 2026\" paper"
+      },
+      {
+        "q": "\"agent\" \"simulation\" \"2026-11-28\""
+      },
+      {
+        "q": "\"BlenderAlchemy\" \"2026\" agent new research"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2611.34290"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2611.34290v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2611.34813"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn6view0",
+        "pattern": "Method"
+      },
+      {
+        "ref_id": "turn6view0",
+        "pattern": "Agent"
+      },
+      {
+        "ref_id": "turn5view1",
+        "pattern": "### 3"
+      },
+      {
+        "ref_id": "turn4view0",
+        "pattern": "Local"
+      },
+      {
+        "ref_id": "turn6view2",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn6view1",
+        "pattern": "training"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "2d",
+    "simulation",
+    "object",
+    "animation"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

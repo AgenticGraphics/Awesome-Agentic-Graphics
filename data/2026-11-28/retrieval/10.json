@@ -1,0 +1,80 @@
+{
+  "id": "10",
+  "started_at": "2026-11-28T20:05:13+00:00",
+  "recorded_at": "2026-11-28T20:05:14+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"agent\" \"CAD\" \"November 27\" \"2026\" research"
+      },
+      {
+        "q": "\"agent\" \"articulated\" \"November 28\" \"2026\""
+      },
+      {
+        "q": "\"agentic graphics\" \"2026-11-28\""
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn6view0",
+        "pattern": "### 3.3"
+      },
+      {
+        "ref_id": "turn6view0",
+        "pattern": "### 3.4"
+      },
+      {
+        "ref_id": "turn6view0",
+        "pattern": "### 3.5"
+      },
+      {
+        "ref_id": "turn7view1",
+        "pattern": "memory"
+      },
+      {
+        "ref_id": "turn7view1",
+        "pattern": "review"
+      },
+      {
+        "ref_id": "turn5view1",
+        "pattern": "### 2"
+      },
+      {
+        "ref_id": "turn5view1",
+        "pattern": "tools"
+      },
+      {
+        "ref_id": "turn7view2",
+        "pattern": "500-instance"
+      },
+      {
+        "ref_id": "turn6view2",
+        "pattern": "Abstract"
+      },
+      {
+        "ref_id": "turn4view0",
+        "pattern": "persistent"
+      },
+      {
+        "ref_id": "turn4view0",
+        "pattern": "ledger"
+      },
+      {
+        "ref_id": "turn5view0",
+        "pattern": "A.5"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "cad",
+    "articulation",
+    "scene"
+  ],
+  "source_families": [
+    "arxiv",
+    "official_venues",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

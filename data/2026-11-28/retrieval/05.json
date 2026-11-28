@@ -1,0 +1,54 @@
+{
+  "id": "05",
+  "started_at": "2026-11-28T20:04:21+00:00",
+  "recorded_at": "2026-11-28T20:04:22+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent graphics benchmark world auditing verification November 2026"
+      },
+      {
+        "q": "\"agent\" \"CAD\" \"2026-11-28\""
+      },
+      {
+        "q": "\"agent\" \"graphics\" \"2026-11-27\" arxiv"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2611.34237v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2611.34457"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2611.34943"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn3view0",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "turn3view1",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "turn3view2",
+        "pattern": "agent"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "benchmark",
+    "cad",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

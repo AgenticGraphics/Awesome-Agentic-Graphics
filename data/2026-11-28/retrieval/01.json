@@ -1,0 +1,40 @@
+{
+  "id": "01",
+  "started_at": "2026-11-28T20:03:49+00:00",
+  "recorded_at": "2026-11-28T20:03:50+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agentic graphics 3D CAD November 28 2026"
+      },
+      {
+        "q": "\"agent\" \"SVG\" \"November\" \"2026\""
+      },
+      {
+        "q": "\"VibeVideoAgent\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.GR/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.CV/recent"
+      },
+      {
+        "ref_id": "https://huggingface.co/papers/date/2026-11-28"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "2d",
+    "cad",
+    "scene"
+  ],
+  "source_families": [
+    "arxiv",
+    "hugging_face"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

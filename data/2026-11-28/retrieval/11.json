@@ -1,0 +1,80 @@
+{
+  "id": "11",
+  "started_at": "2026-11-28T20:05:22+00:00",
+  "recorded_at": "2026-11-28T20:05:24+00:00",
+  "request": {
+    "find": [
+      {
+        "ref_id": "turn6view0",
+        "pattern": "revision"
+      },
+      {
+        "ref_id": "turn6view0",
+        "pattern": "tool"
+      },
+      {
+        "ref_id": "turn7view1",
+        "pattern": "readiness"
+      },
+      {
+        "ref_id": "turn7view1",
+        "pattern": "task context"
+      },
+      {
+        "ref_id": "turn5view1",
+        "pattern": "crop"
+      },
+      {
+        "ref_id": "turn5view1",
+        "pattern": "fine-tuning"
+      },
+      {
+        "ref_id": "turn5view1",
+        "pattern": "visibility"
+      },
+      {
+        "ref_id": "turn6view2",
+        "pattern": "We propose"
+      },
+      {
+        "ref_id": "turn7view2",
+        "pattern": "rather than"
+      },
+      {
+        "ref_id": "turn7view0",
+        "pattern": "Authors"
+      },
+      {
+        "ref_id": "turn5view2",
+        "pattern": "Authors"
+      },
+      {
+        "ref_id": "turn2view2",
+        "pattern": "Authors"
+      },
+      {
+        "ref_id": "turn7view2",
+        "pattern": "Authors"
+      },
+      {
+        "ref_id": "turn6view0",
+        "pattern": "error"
+      },
+      {
+        "ref_id": "turn6view1",
+        "pattern": "## VibeVideoAgent"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "animation",
+    "harness",
+    "benchmark"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

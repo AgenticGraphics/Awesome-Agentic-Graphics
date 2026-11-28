@@ -1,0 +1,71 @@
+{
+  "id": "09",
+  "started_at": "2026-11-28T20:05:02+00:00",
+  "recorded_at": "2026-11-28T20:05:04+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent SVG diagram chart slide poster editable visual feedback research"
+      },
+      {
+        "q": "agent physical simulation particle effects deformable world arxiv recent"
+      },
+      {
+        "q": "site:openreview.net \"agent\" \"2026-11-28\""
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn7view0",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn7view2",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn7view2",
+        "pattern": "Abstract"
+      },
+      {
+        "ref_id": "turn7view1",
+        "pattern": "### 3"
+      },
+      {
+        "ref_id": "turn7view1",
+        "pattern": "Active States"
+      },
+      {
+        "ref_id": "turn6view0",
+        "pattern": "solver agent"
+      },
+      {
+        "ref_id": "turn6view0",
+        "pattern": "reviewer"
+      },
+      {
+        "ref_id": "turn5view1",
+        "pattern": "## 3"
+      },
+      {
+        "ref_id": "turn5view1",
+        "pattern": "toolkit"
+      },
+      {
+        "ref_id": "turn4view0",
+        "pattern": "Coder"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "2d",
+    "simulation",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}
