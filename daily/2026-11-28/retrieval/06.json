@@ -1,0 +1,68 @@
+{
+  "id": "06",
+  "started_at": "2026-11-28T20:04:36+00:00",
+  "recorded_at": "2026-11-28T20:04:38+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:openreview.net agentic 3D scene generation"
+      },
+      {
+        "q": "site:openaccess.thecvf.com \"agent\" \"2026\" graphics"
+      },
+      {
+        "q": "site:huggingface.co/papers/date/2026-11-28"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2611.34457v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2611.34943v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2611.30163"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn4view0",
+        "pattern": "3 Method"
+      },
+      {
+        "ref_id": "turn4view0",
+        "pattern": "protocol"
+      },
+      {
+        "ref_id": "turn4view1",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn4view2",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn4view1",
+        "pattern": "Abstract"
+      },
+      {
+        "ref_id": "turn4view2",
+        "pattern": "Abstract"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "scene",
+    "benchmark",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview",
+    "official_venues",
+    "hugging_face"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

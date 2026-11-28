@@ -1,0 +1,55 @@
+{
+  "id": "04",
+  "started_at": "2026-11-28T20:04:13+00:00",
+  "recorded_at": "2026-11-28T20:04:15+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent animation cutscene cinematography November 2026 arxiv"
+      },
+      {
+        "q": "agent CAD program repair constraint solver November 2026"
+      },
+      {
+        "q": "\"2611.34457\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.HC/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.MM/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/eess.IV/new"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn2view2",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn0view1",
+        "pattern": "Agent"
+      },
+      {
+        "ref_id": "turn2view0",
+        "pattern": "world"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "animation",
+    "cad",
+    "scene",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}
