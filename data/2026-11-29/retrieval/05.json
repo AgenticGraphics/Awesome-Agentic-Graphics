@@ -1,0 +1,60 @@
+{
+  "id": "05",
+  "tool": "web.run",
+  "started_at": "2026-11-29T19:59:45+00:00",
+  "recorded_at": "2026-11-29T19:59:46+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"agent\" \"28 Nov 2026\" graphics"
+      },
+      {
+        "q": "site:arxiv.org \"agent\" \"27 Nov 2026\" CAD scene"
+      },
+      {
+        "q": "site:huggingface.co/papers/date/2026-11-29"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2611.33617v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2611.33885v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2611.34130v1"
+      },
+      {
+        "ref_id": "https://github.com/gaoypeng/opentopos"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn3view0",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn3view1",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn3view2",
+        "pattern": "Submission history"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "cad",
+    "scene",
+    "object",
+    "benchmark"
+  ],
+  "source_families": [
+    "arxiv",
+    "hugging_face",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

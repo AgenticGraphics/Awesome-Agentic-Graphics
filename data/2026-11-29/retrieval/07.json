@@ -1,0 +1,72 @@
+{
+  "id": "07",
+  "tool": "web.run",
+  "started_at": "2026-11-29T20:00:01+00:00",
+  "recorded_at": "2026-11-29T20:00:03+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"Lab2Sim\" agentic laboratory"
+      },
+      {
+        "q": "agent CAD constraint solver repair November 2026"
+      },
+      {
+        "q": "site:openreview.net \"agent\" \"November\" \"2026\" graphics"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2611.33705"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2611.33705v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2611.29184"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2611.29184v1"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn4view0",
+        "pattern": "shared parameter state"
+      },
+      {
+        "ref_id": "turn4view1",
+        "pattern": "At each"
+      },
+      {
+        "ref_id": "turn4view2",
+        "pattern": "We fine-tune"
+      },
+      {
+        "ref_id": "turn3view0",
+        "pattern": "Authors:"
+      },
+      {
+        "ref_id": "turn3view1",
+        "pattern": "Authors:"
+      },
+      {
+        "ref_id": "turn3view2",
+        "pattern": "Authors:"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "cad",
+    "simulation",
+    "benchmark",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab",
+    "openreview"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

@@ -1,0 +1,69 @@
+{
+  "id": "10",
+  "tool": "web.run",
+  "started_at": "2026-11-29T20:00:25+00:00",
+  "recorded_at": "2026-11-29T20:00:26+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent SVG editable diagram \"2026-11-29\""
+      },
+      {
+        "q": "agent articulated assets rig generation \"2026-11-28\""
+      },
+      {
+        "q": "\"BlenderGym\" \"November 2026\" new benchmark"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn4view0",
+        "pattern": "history"
+      },
+      {
+        "ref_id": "turn4view0",
+        "pattern": "validation"
+      },
+      {
+        "ref_id": "turn4view0",
+        "pattern": "LLM"
+      },
+      {
+        "ref_id": "turn4view1",
+        "pattern": "multi-round"
+      },
+      {
+        "ref_id": "turn6view3",
+        "pattern": "Abstract"
+      },
+      {
+        "ref_id": "turn6view3",
+        "pattern": "Blender"
+      },
+      {
+        "ref_id": "turn6view1",
+        "pattern": "build plan"
+      },
+      {
+        "ref_id": "turn6view1",
+        "pattern": "tools"
+      },
+      {
+        "ref_id": "turn4view3",
+        "pattern": "research preview"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "2d",
+    "articulation",
+    "benchmark",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

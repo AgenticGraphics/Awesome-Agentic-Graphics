@@ -1,0 +1,47 @@
+{
+  "id": "02",
+  "tool": "web.run",
+  "started_at": "2026-11-29T19:59:23+00:00",
+  "recorded_at": "2026-11-29T19:59:24+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent SVG diagram slide poster visual feedback November 2026 arxiv"
+      },
+      {
+        "q": "agent articulated asset rig animation November 2026"
+      },
+      {
+        "q": "\"OpenTopos\" procedural generation"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.AI/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.RO/new"
+      },
+      {
+        "ref_id": "https://huggingface.co/papers"
+      },
+      {
+        "ref_id": "https://openreview.net/search?term=graphics%20agent"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "2d",
+    "articulation",
+    "animation",
+    "object"
+  ],
+  "source_families": [
+    "arxiv",
+    "hugging_face",
+    "openreview",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

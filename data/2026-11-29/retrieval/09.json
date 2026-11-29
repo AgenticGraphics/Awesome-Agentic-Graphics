@@ -1,0 +1,70 @@
+{
+  "id": "09",
+  "tool": "web.run",
+  "started_at": "2026-11-29T20:00:17+00:00",
+  "recorded_at": "2026-11-29T20:00:18+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent 3D object procedural material generation November 29 2026 research"
+      },
+      {
+        "q": "agent physics simulation graphics benchmark November 28 2026"
+      },
+      {
+        "q": "site:openreview.net \"graphics\" \"Nov\" \"2026\""
+      },
+      {
+        "q": "site:dl.acm.org \"ShaderAgent\""
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn4view0",
+        "pattern": "3.1"
+      },
+      {
+        "ref_id": "turn4view0",
+        "pattern": "tool"
+      },
+      {
+        "ref_id": "turn4view1",
+        "pattern": "Box-Surface Latent Memory"
+      },
+      {
+        "ref_id": "turn6view1",
+        "pattern": "3.2"
+      },
+      {
+        "ref_id": "turn6view1",
+        "pattern": "MCP"
+      },
+      {
+        "ref_id": "turn6view3",
+        "pattern": "3.3"
+      },
+      {
+        "ref_id": "turn6view2",
+        "pattern": "Authors:"
+      },
+      {
+        "ref_id": "turn6view0",
+        "pattern": "Authors:"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "object",
+    "simulation",
+    "benchmark",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview",
+    "official_venues",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

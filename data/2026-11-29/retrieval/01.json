@@ -1,0 +1,42 @@
+{
+  "id": "01",
+  "tool": "web.run",
+  "started_at": "2026-11-29T19:59:17+00:00",
+  "recorded_at": "2026-11-29T19:59:18+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agentic graphics CAD scene generation November 29 2026"
+      },
+      {
+        "q": "\"VaneCraft\" CAD"
+      },
+      {
+        "q": "\"LayoutRecall\" image editing"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.GR/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.CV/recent"
+      },
+      {
+        "ref_id": "https://huggingface.co/papers/date/2026-11-29"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "cad",
+    "scene",
+    "object"
+  ],
+  "source_families": [
+    "arxiv",
+    "hugging_face",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

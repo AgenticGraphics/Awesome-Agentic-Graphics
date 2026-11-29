@@ -1,0 +1,69 @@
+{
+  "id": "06",
+  "tool": "web.run",
+  "started_at": "2026-11-29T19:59:52+00:00",
+  "recorded_at": "2026-11-29T19:59:53+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"agent\" \"29 Nov 2026\""
+      },
+      {
+        "q": "\"agent\" \"Blender\" \"November 2026\" paper"
+      },
+      {
+        "q": "\"ManimAgent\" \"new\" November 2026"
+      },
+      {
+        "q": "\"PhyCoVE\""
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn4view0",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "turn4view1",
+        "pattern": "3 Method"
+      },
+      {
+        "ref_id": "turn4view2",
+        "pattern": "WorldPhyReward"
+      },
+      {
+        "ref_id": "turn4view3",
+        "pattern": "What it actually does"
+      },
+      {
+        "ref_id": "turn1view0",
+        "pattern": "WorldPhy"
+      },
+      {
+        "ref_id": "turn2view0",
+        "pattern": "Title:"
+      },
+      {
+        "ref_id": "turn2view1",
+        "pattern": "Title:"
+      },
+      {
+        "ref_id": "turn2view2",
+        "pattern": "Title:"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "2d",
+    "object",
+    "simulation",
+    "harness",
+    "animation"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}
