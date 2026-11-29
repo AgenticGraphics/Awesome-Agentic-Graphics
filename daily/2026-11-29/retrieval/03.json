@@ -1,0 +1,48 @@
+{
+  "id": "03",
+  "tool": "web.run",
+  "started_at": "2026-11-29T19:59:29+00:00",
+  "recorded_at": "2026-11-29T19:59:30+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent physical simulation particle effects deformable world November 2026 arxiv"
+      },
+      {
+        "q": "\"WorldPhy\" benchmark"
+      },
+      {
+        "q": "site:openreview.net graphics agent 2026"
+      },
+      {
+        "q": "site:dl.acm.org 2026 agent graphics SIGGRAPH Asia"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.HC/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.MM/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/eess.IV/new"
+      },
+      {
+        "ref_id": "https://asia.siggraph.org/2026/"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "simulation",
+    "benchmark",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview",
+    "official_venues"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

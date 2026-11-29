@@ -1,0 +1,58 @@
+{
+  "id": "04",
+  "tool": "web.run",
+  "started_at": "2026-11-29T19:59:36+00:00",
+  "recorded_at": "2026-11-29T19:59:37+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org agent graphics \"Nov 2026\" memory replanning tool"
+      },
+      {
+        "q": "site:openreview.net \"graphics\" \"agent\" \"2026\""
+      },
+      {
+        "q": "site:openaccess.thecvf.com \"agent\" \"2026\" graphics"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2611.33617"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2611.33885"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2611.34130"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn0view0",
+        "pattern": "Title:"
+      },
+      {
+        "ref_id": "turn1view2",
+        "pattern": "papers/"
+      },
+      {
+        "ref_id": "turn0view1",
+        "pattern": "Showing"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "harness",
+    "benchmark",
+    "cad",
+    "scene"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview",
+    "official_venues",
+    "hugging_face"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}
