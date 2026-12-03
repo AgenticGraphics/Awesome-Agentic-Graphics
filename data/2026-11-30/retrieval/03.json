@@ -1,0 +1,45 @@
+{
+  "id": "03",
+  "tool": "web__run",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent articulated rig animation simulation graphics paper \"November\" \"2026\""
+      },
+      {
+        "q": "site:dl.acm.org \"Agentic Graphics\" \"3829341.3850004\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.HC/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.MM/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/eess.IV/new"
+      },
+      {
+        "ref_id": "https://asia.siggraph.org/2026/"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.GR/recent",
+        "lineno": 320
+      }
+    ],
+    "response_length": "long"
+  },
+  "started_at": "2026-12-03T11:58:27+00:00",
+  "recorded_at": "2026-12-03T11:58:28+00:00",
+  "query_families": [
+    "articulation",
+    "animation",
+    "simulation"
+  ],
+  "source_families": [
+    "arxiv",
+    "official_venues"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "10",
+  "tool": "web__run",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"VIGA\" \"agent\" \"November 2026\" graphics"
+      },
+      {
+        "q": "\"ShaderAgent\" \"OpenTopos\" paper"
+      },
+      {
+        "q": "site:arxiv.org \"30 Nov 2026\" \"Blender\""
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn5view1",
+        "pattern": "violated predicates"
+      },
+      {
+        "ref_id": "turn0view2",
+        "pattern": "Nova3D"
+      },
+      {
+        "ref_id": "turn0view0",
+        "pattern": "Agent"
+      }
+    ],
+    "response_length": "long"
+  },
+  "started_at": "2026-12-03T11:59:24+00:00",
+  "recorded_at": "2026-12-03T11:59:25+00:00",
+  "query_families": [
+    "object",
+    "harness",
+    "benchmark"
+  ],
+  "source_families": [
+    "arxiv",
+    "hugging_face",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

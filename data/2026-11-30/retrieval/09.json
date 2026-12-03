@@ -1,0 +1,40 @@
+{
+  "id": "09",
+  "tool": "web__run",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org agent simulation particle deformable \"30 Nov 2026\""
+      },
+      {
+        "q": "site:arxiv.org \"Nov 2026\" \"agent\" \"SVG\""
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn4view1",
+        "pattern": "The agent renders"
+      },
+      {
+        "ref_id": "turn5view1",
+        "pattern": "refinement"
+      },
+      {
+        "ref_id": "turn4view0",
+        "pattern": "fixed multi-modal"
+      }
+    ],
+    "response_length": "long"
+  },
+  "started_at": "2026-12-03T11:59:17+00:00",
+  "recorded_at": "2026-12-03T11:59:18+00:00",
+  "query_families": [
+    "simulation",
+    "animation",
+    "2d"
+  ],
+  "source_families": [
+    "arxiv"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "03",
+  "tool": "web__run",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent SVG poster slide scientific illustration December 1 2026 paper"
+      },
+      {
+        "q": "agent graphics world auditing benchmark memory replanning recent paper 2026"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.HC/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.MM/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/eess.IV/new"
+      },
+      {
+        "ref_id": "https://asia.siggraph.org/2026/program/courses/"
+      }
+    ],
+    "response_length": "long"
+  },
+  "started_at": "2026-12-03T12:02:11+00:00",
+  "recorded_at": "2026-12-03T12:02:12+00:00",
+  "query_families": [
+    "2d",
+    "benchmark",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "official_venues"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "10",
+  "tool": "web__run",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"CohereWorld\" arxiv"
+      },
+      {
+        "q": "\"GaussianDiT\" arxiv"
+      },
+      {
+        "q": "agent graphics \"2026-12-01\" SVG CAD simulation"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn14view0",
+        "pattern": "feedback is"
+      },
+      {
+        "ref_id": "turn14view2",
+        "pattern": "3 Method"
+      },
+      {
+        "ref_id": "turn10view2",
+        "pattern": "World"
+      }
+    ],
+    "response_length": "long"
+  },
+  "started_at": "2026-12-03T12:03:08+00:00",
+  "recorded_at": "2026-12-03T12:03:10+00:00",
+  "query_families": [
+    "scene",
+    "simulation",
+    "benchmark",
+    "2d"
+  ],
+  "source_families": [
+    "arxiv",
+    "hugging_face"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

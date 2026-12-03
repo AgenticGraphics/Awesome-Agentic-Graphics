@@ -1,0 +1,59 @@
+{
+  "id": "08",
+  "tool": "web__run",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:openreview.net \"Agent2Figure\""
+      },
+      {
+        "q": "site:dl.acm.org \"agent\" \"December 2\" \"2026\""
+      },
+      {
+        "q": "graphics agent procedural material new paper December 2026"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://github.com/microsoft/FreeHand"
+      },
+      {
+        "ref_id": "https://cmlab-korea.github.io/DOMINO/"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn26view0",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn26view1",
+        "pattern": "graphics"
+      },
+      {
+        "ref_id": "turn25view2",
+        "pattern": "Abstract"
+      },
+      {
+        "ref_id": "turn24view1",
+        "pattern": "Sentinel: plan review."
+      }
+    ],
+    "response_length": "long"
+  },
+  "started_at": "2026-12-03T12:05:36+00:00",
+  "recorded_at": "2026-12-03T12:05:37+00:00",
+  "query_families": [
+    "object",
+    "harness",
+    "benchmark",
+    "2d"
+  ],
+  "source_families": [
+    "arxiv",
+    "official_venues",
+    "openreview",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

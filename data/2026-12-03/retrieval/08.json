@@ -1,0 +1,59 @@
+{
+  "id": "08",
+  "tool": "web__run",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"Simulate, Render, Measure\" paper physics"
+      },
+      {
+        "q": "\"3 Dec 2026\" \"agent\" \"visual\""
+      },
+      {
+        "q": "site:openreview.net \"VISTA-CAD\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.00098"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.00098v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2611.38151"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2611.38151v1"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn34view1",
+        "pattern": "Residual localization"
+      },
+      {
+        "ref_id": "turn33view0",
+        "pattern": "Authors"
+      },
+      {
+        "ref_id": "turn33view1",
+        "pattern": "Authors"
+      }
+    ],
+    "response_length": "long"
+  },
+  "started_at": "2026-12-03T12:08:12+00:00",
+  "recorded_at": "2026-12-03T12:08:13+00:00",
+  "query_families": [
+    "animation",
+    "simulation",
+    "cad",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

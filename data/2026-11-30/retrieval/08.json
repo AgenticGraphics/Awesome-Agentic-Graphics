@@ -1,0 +1,61 @@
+{
+  "id": "08",
+  "tool": "web__run",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:asia.siggraph.org/2026 agent graphics courses"
+      },
+      {
+        "q": "site:openreview.net \"agent\" \"graphics\" \"Nov\" \"2026\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2611.36048v1",
+        "lineno": 202
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2611.38609v1",
+        "lineno": 112
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn4view1",
+        "pattern": "source-preservation"
+      },
+      {
+        "ref_id": "turn5view1",
+        "pattern": "same session"
+      },
+      {
+        "ref_id": "turn3view0",
+        "pattern": "Authors"
+      },
+      {
+        "ref_id": "turn3view1",
+        "pattern": "Authors"
+      },
+      {
+        "ref_id": "turn5view0",
+        "pattern": "Authors"
+      }
+    ],
+    "response_length": "long"
+  },
+  "started_at": "2026-12-03T11:59:12+00:00",
+  "recorded_at": "2026-12-03T11:59:13+00:00",
+  "query_families": [
+    "2d",
+    "object",
+    "scene",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "official_venues",
+    "openreview"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

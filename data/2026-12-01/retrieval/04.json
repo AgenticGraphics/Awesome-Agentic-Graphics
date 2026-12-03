@@ -1,0 +1,37 @@
+{
+  "id": "04",
+  "tool": "web__run",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org/abs/2612 agent graphics CAD Blender"
+      },
+      {
+        "q": "site:arxiv.org \"Dec 1\" \"2026\" \"agent\" \"design\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2611.40526"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2611.38444"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2611.36484"
+      }
+    ],
+    "response_length": "long"
+  },
+  "started_at": "2026-12-03T12:02:18+00:00",
+  "recorded_at": "2026-12-03T12:02:19+00:00",
+  "query_families": [
+    "cad",
+    "object",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

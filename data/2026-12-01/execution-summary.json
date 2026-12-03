@@ -1,0 +1,131 @@
+{
+  "target_date": "2026-12-01",
+  "timezone": "America/Chicago",
+  "as_of": "2026-12-03T12:01:57.864351+00:00",
+  "window_start": "2026-12-01T00:00:00-06:00",
+  "window_end": "2026-12-02T00:00:00-06:00",
+  "snapshot_status": "bundled_snapshot_not_live_refreshed",
+  "bucket_counts": {
+    "same_day_new": 0,
+    "same_day_updates": 0,
+    "already_reported": 0,
+    "late_discovery": 4,
+    "date_unresolved": 0,
+    "unresolved": 12,
+    "excluded": 0
+  },
+  "discovery_counts": {
+    "new_to_us_catch_up": 3,
+    "previously_reported_event_reverified": 1,
+    "older_backlog_resolution": 0
+  },
+  "retrieval_counts": {
+    "search_batches": 10,
+    "search_queries": 25,
+    "primary_opens": 24,
+    "find_operations": 24,
+    "web_tool_invocations": 10
+  },
+  "retrieval_started_at": "2026-12-03T12:01:57+00:00",
+  "retrieval_ended_at": "2026-12-03T12:03:10+00:00",
+  "retrieval_wall_seconds": 73.0,
+  "sources": {
+    "arxiv": {
+      "status": "partial",
+      "limits": "All seven category pages reached as current execution-day listings; dated searches and selected histories used. No exhaustive enumeration."
+    },
+    "hugging_face": {
+      "status": "partial",
+      "limits": "Dec 1 page reached and searched for CAD/agent/world titles; curation labels not publication evidence."
+    },
+    "openreview": {
+      "status": "partial",
+      "limits": "Direct search blocked; domain searches attempted, no verified target-day event."
+    },
+    "official_venues": {
+      "status": "partial",
+      "limits": "SIGGRAPH courses and Agentic Graphics workshop reached; schedule not paper publication."
+    },
+    "project_author_lab": {
+      "status": "partial",
+      "limits": "Workflow-CAD and MeshAxiom projects and SimScale blog reached. Blog and release dates do not establish paper events."
+    }
+  },
+  "primary_access_counts": {
+    "reached": 23,
+    "blocked": 1,
+    "unresolved_tool_response": 0
+  },
+  "finding": "No qualifying same-day Agentic Graphics paper was verified in the browsed source set. Three new-to-us seven-day catch-up papers were verified; WorldSmith is a previously reported event recheck.",
+  "limits": [
+    "Historical window covers all Dec 1 Chicago; execution clock is recorded separately.",
+    "Count caps reached: 10 search batches and 24 attempted primary opens; no artificial wait to fill approximate six-minute budget.",
+    "Current category pages are Dec 3 snapshots; target-date searches and primary histories determine events.",
+    "Seven-day catch-up covers Nov 24–30; older backlog remains separate. MeshAxiom resolves the previous pass lead.",
+    "WorldSmith method evidence explicitly reused from Nov 30, with a fresh history recheck; secondary Dec 1 update label unconfirmed.",
+    "Selective reading, indexing delays and blocked OpenReview access limit recall. Frozen taxonomy snapshot retained."
+  ],
+  "events": [
+    {
+      "title": "PySWBench: A Native CAD Generation Benchmark with Agentic Evaluation",
+      "arxiv": "2611.40526",
+      "discovery_status": "new_to_us_catch_up",
+      "events": [
+        {
+          "type": "first_submission",
+          "version": "v1",
+          "utc": "2026-11-30T06:05:30+00:00",
+          "chicago": "2026-11-30T00:05:30-06:00",
+          "prior_event_status": "not_seen_in_supplied_history"
+        }
+      ]
+    },
+    {
+      "title": "Mining and Simulating Engineer Workflows for Agentic CAD Modeling",
+      "arxiv": "2611.38444",
+      "discovery_status": "new_to_us_catch_up",
+      "events": [
+        {
+          "type": "first_submission",
+          "version": "v1",
+          "utc": "2026-11-28T02:28:47+00:00",
+          "chicago": "2026-11-27T20:28:47-06:00",
+          "prior_event_status": "not_seen_in_supplied_history"
+        }
+      ]
+    },
+    {
+      "title": "MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds",
+      "arxiv": "2611.36484",
+      "discovery_status": "new_to_us_catch_up",
+      "events": [
+        {
+          "type": "first_submission",
+          "version": "v1",
+          "utc": "2026-11-26T17:59:26+00:00",
+          "chicago": "2026-11-26T11:59:26-06:00",
+          "prior_event_status": "not_seen_in_supplied_history"
+        }
+      ]
+    },
+    {
+      "title": "WorldSmith: Unified Agentic 3D and 4D Content Creation",
+      "arxiv": "2611.38609",
+      "discovery_status": "previously_reported_event_reverified",
+      "events": [
+        {
+          "type": "first_submission",
+          "version": "v1",
+          "utc": "2026-11-28T07:31:15+00:00",
+          "chicago": "2026-11-28T01:31:15-06:00",
+          "prior_event_status": "already_seen"
+        }
+      ]
+    }
+  ],
+  "pending_queue": 32,
+  "audit_passed": true,
+  "shared_validation": "shared-validation/validation.json",
+  "publication": "Reviewed local CLI skill run, synchronized to GitHub and the website by the authorized publishing workflow.",
+  "completed_at": "2026-12-03T12:04:09.886647+00:00"
+}
