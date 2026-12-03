@@ -1,0 +1,56 @@
+{
+  "id": "06",
+  "tool": "web__run",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"2 Dec 2026\" \"agent\" \"Blender\""
+      },
+      {
+        "q": "\"December 2, 2026\" \"agent\" \"figure\""
+      },
+      {
+        "q": "site:arxiv.org \"2 Dec 2026\" \"graphics\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://cmlab-korea.github.io/DOMINO"
+      },
+      {
+        "ref_id": "https://enderfga.cn/"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2611.28878v1"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn24view0",
+        "pattern": "review"
+      },
+      {
+        "ref_id": "turn24view1",
+        "pattern": "Sentinel"
+      },
+      {
+        "ref_id": "turn24view2",
+        "pattern": "Submission history"
+      }
+    ],
+    "response_length": "long"
+  },
+  "started_at": "2026-12-03T12:05:02+00:00",
+  "recorded_at": "2026-12-03T12:05:03+00:00",
+  "query_families": [
+    "2d",
+    "object",
+    "scene",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

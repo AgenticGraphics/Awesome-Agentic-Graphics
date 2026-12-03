@@ -1,0 +1,54 @@
+{
+  "id": "09",
+  "tool": "web__run",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"Dec 1\" \"2026\" \"agent\" \"animation\" paper"
+      },
+      {
+        "q": "\"December 1, 2026\" \"graphics\" research arxiv"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2611.36484v1",
+        "lineno": 100
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2611.40526v1",
+        "lineno": 145
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn14view2",
+        "pattern": "Self-improvement"
+      },
+      {
+        "ref_id": "turn14view2",
+        "pattern": "tool"
+      },
+      {
+        "ref_id": "turn14view0",
+        "pattern": "agent receives"
+      },
+      {
+        "ref_id": "turn14view1",
+        "pattern": "rollback"
+      }
+    ],
+    "response_length": "long"
+  },
+  "started_at": "2026-12-03T12:03:01+00:00",
+  "recorded_at": "2026-12-03T12:03:02+00:00",
+  "query_families": [
+    "animation",
+    "object",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

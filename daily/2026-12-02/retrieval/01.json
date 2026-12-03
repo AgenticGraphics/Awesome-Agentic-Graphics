@@ -1,0 +1,39 @@
+{
+  "id": "01",
+  "tool": "web__run",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent graphics Blender CAD SVG \"December 2\" \"2026\" paper"
+      },
+      {
+        "q": "site:arxiv.org \"2 Dec 2026\" agent scene generation"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.GR/recent"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.CV/recent"
+      },
+      {
+        "ref_id": "https://huggingface.co/papers/date/2026-12-02"
+      }
+    ],
+    "response_length": "long"
+  },
+  "started_at": "2026-12-03T12:04:20+00:00",
+  "recorded_at": "2026-12-03T12:04:22+00:00",
+  "query_families": [
+    "2d",
+    "object",
+    "cad",
+    "scene"
+  ],
+  "source_families": [
+    "arxiv",
+    "hugging_face"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

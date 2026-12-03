@@ -1,0 +1,45 @@
+{
+  "id": "03",
+  "tool": "web__run",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"DOMINO\" \"Cause-and-Effect-Aware\" arxiv"
+      },
+      {
+        "q": "\"Eidetic Code World Model\" arxiv"
+      },
+      {
+        "q": "agent graphics benchmark verifier memory replanning December 2 2026"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.HC/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.MM/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/eess.IV/new"
+      },
+      {
+        "ref_id": "https://asia.siggraph.org/2026/program/technical-papers/"
+      }
+    ],
+    "response_length": "long"
+  },
+  "started_at": "2026-12-03T12:04:37+00:00",
+  "recorded_at": "2026-12-03T12:04:39+00:00",
+  "query_families": [
+    "2d",
+    "scene",
+    "benchmark",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "official_venues"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

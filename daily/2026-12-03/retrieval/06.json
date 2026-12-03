@@ -1,0 +1,52 @@
+{
+  "id": "06",
+  "tool": "web__run",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"VideoRSI\" arxiv"
+      },
+      {
+        "q": "\"ProxyVerse-15K\" arxiv"
+      },
+      {
+        "q": "\"RoboEscape\" arxiv"
+      },
+      {
+        "q": "\"ReWorldBench\" arxiv"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn34view0",
+        "pattern": "diagnosis"
+      },
+      {
+        "ref_id": "turn34view1",
+        "pattern": "acceptance"
+      },
+      {
+        "ref_id": "turn31view3",
+        "pattern": "Agent"
+      },
+      {
+        "ref_id": "turn33view2",
+        "pattern": "Submission history"
+      }
+    ],
+    "response_length": "long"
+  },
+  "started_at": "2026-12-03T12:07:51+00:00",
+  "recorded_at": "2026-12-03T12:07:53+00:00",
+  "query_families": [
+    "animation",
+    "scene",
+    "benchmark",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "hugging_face"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

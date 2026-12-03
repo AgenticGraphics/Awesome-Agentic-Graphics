@@ -1,0 +1,49 @@
+{
+  "id": "09",
+  "tool": "web__run",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"2 Dec 2026\" \"agent\" \"simulation\""
+      },
+      {
+        "q": "site:arxiv.org \"2 Dec 2026\" \"agent\" \"scene\""
+      },
+      {
+        "q": "\"ShaderAgent\" ACM DOI"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn24view2",
+        "pattern": "Abstract"
+      },
+      {
+        "ref_id": "turn26view1",
+        "pattern": "bash"
+      },
+      {
+        "ref_id": "turn26view0",
+        "pattern": "Authors"
+      },
+      {
+        "ref_id": "turn24view1",
+        "pattern": "Feedback and stopping."
+      }
+    ],
+    "response_length": "long"
+  },
+  "started_at": "2026-12-03T12:05:43+00:00",
+  "recorded_at": "2026-12-03T12:05:45+00:00",
+  "query_families": [
+    "simulation",
+    "scene",
+    "object",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "official_venues"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "04",
+  "tool": "web__run",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent graphics benchmark verification world auditing November 30 2026"
+      },
+      {
+        "q": "agent graphics memory replanning tool harness November 2026"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2611.40798"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2611.38609"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2611.37246"
+      }
+    ],
+    "response_length": "long"
+  },
+  "started_at": "2026-12-03T11:58:39+00:00",
+  "recorded_at": "2026-12-03T11:58:40+00:00",
+  "query_families": [
+    "benchmark",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

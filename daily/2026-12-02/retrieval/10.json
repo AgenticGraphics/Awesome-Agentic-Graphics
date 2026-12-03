@@ -1,0 +1,47 @@
+{
+  "id": "10",
+  "tool": "web__run",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent graphics visual feedback memory program synthesis latest 2026"
+      },
+      {
+        "q": "site:arxiv.org \"Dec 2\" \"2026\" \"CAD\" agent"
+      },
+      {
+        "q": "site:arxiv.org \"2 Dec 2026\" \"SVG\""
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn26view1",
+        "pattern": "Agent-controlled context"
+      },
+      {
+        "ref_id": "turn24view0",
+        "pattern": "Input"
+      },
+      {
+        "ref_id": "turn25view2",
+        "pattern": "3 Method"
+      },
+      {
+        "ref_id": "turn24view1",
+        "pattern": "frozen VLM"
+      }
+    ],
+    "response_length": "long"
+  },
+  "started_at": "2026-12-03T12:05:52+00:00",
+  "recorded_at": "2026-12-03T12:05:54+00:00",
+  "query_families": [
+    "harness",
+    "cad",
+    "2d"
+  ],
+  "source_families": [
+    "arxiv"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

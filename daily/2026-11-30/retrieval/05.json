@@ -1,0 +1,57 @@
+{
+  "id": "05",
+  "tool": "web__run",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"Nov 30, 2026\" \"graphics\""
+      },
+      {
+        "q": "site:arxiv.org \"Nov 30\" \"agent\" \"CAD\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2611.40798v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2611.38609v1"
+      },
+      {
+        "ref_id": "https://dl.acm.org/doi/10.1145/3829341.3850004"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn3view0",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn3view1",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn3view2",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn3view2",
+        "pattern": "Abstract"
+      }
+    ],
+    "response_length": "long"
+  },
+  "started_at": "2026-12-03T11:58:47+00:00",
+  "recorded_at": "2026-12-03T11:58:48+00:00",
+  "query_families": [
+    "object",
+    "cad",
+    "articulation",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "official_venues"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}
