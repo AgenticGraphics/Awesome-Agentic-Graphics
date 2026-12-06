@@ -1,0 +1,55 @@
+{
+  "id": "09",
+  "started_at": "2026-12-06T22:54:01+00:00",
+  "recorded_at": "2026-12-06T22:54:02+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"December 2026\" agent mesh material shader"
+      },
+      {
+        "q": "site:arxiv.org \"4 Dec 2026\" \"revision\" graphics"
+      },
+      {
+        "q": "site:openreview.net \"agentic graphics\" \"2026\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.MM/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/eess.IV/new"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn6view0",
+        "pattern": "### 3"
+      },
+      {
+        "ref_id": "turn7view0",
+        "pattern": "### 3"
+      },
+      {
+        "ref_id": "turn3view0",
+        "pattern": "D.1 Baseline"
+      },
+      {
+        "ref_id": "turn7view1",
+        "pattern": "Title:"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "object",
+    "harness",
+    "2d"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

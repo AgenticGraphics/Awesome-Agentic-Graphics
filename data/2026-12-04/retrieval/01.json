@@ -1,0 +1,38 @@
+{
+  "id": "01",
+  "started_at": "2026-12-06T22:52:51+00:00",
+  "recorded_at": "2026-12-06T22:52:52+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agentic graphics Blender CAD SVG \"December 4\" \"2026\""
+      },
+      {
+        "q": "agent graphics scientific figure 3D scene latest December 2026"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.GR/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.CV/recent"
+      },
+      {
+        "ref_id": "https://huggingface.co/papers/date/2026-12-04"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "2d",
+    "object",
+    "cad",
+    "scene"
+  ],
+  "source_families": [
+    "arxiv",
+    "hugging_face"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

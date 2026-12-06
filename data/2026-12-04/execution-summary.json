@@ -1,0 +1,76 @@
+{
+  "target_date": "2026-12-04",
+  "timezone": "America/Chicago",
+  "as_of": "2026-12-06T22:52:37.997199+00:00",
+  "window_start": "2026-12-04T00:00:00-06:00",
+  "window_end": "2026-12-05T00:00:00-06:00",
+  "snapshot_status": "bundled_snapshot_not_live_refreshed",
+  "bucket_counts": {
+    "same_day_new": 0,
+    "same_day_updates": 0,
+    "already_reported": 0,
+    "late_discovery": 7,
+    "date_unresolved": 0,
+    "unresolved": 12,
+    "excluded": 1
+  },
+  "discovery_counts": {
+    "new_to_us_catch_up": 7,
+    "previously_reported_event_reverified": 0,
+    "older_backlog_resolution": 0
+  },
+  "retrieval_counts": {
+    "search_batches": 10,
+    "search_queries": 30,
+    "primary_opens": 24,
+    "find_operations": 38,
+    "web_tool_invocations": 12
+  },
+  "retrieval_started_at": "2026-12-06T22:52:51+00:00",
+  "retrieval_ended_at": "2026-12-06T22:54:22+00:00",
+  "retrieval_wall_seconds": 91.0,
+  "sources": {
+    "arxiv": {
+      "status": "partial",
+      "limits": "Seven category pages reached; selected passages and eight candidates screened. Announcement dates are not submission dates."
+    },
+    "hugging_face": {
+      "status": "partial",
+      "limits": "Dec 4 dated daily page reached; selected matches inspected, curation dates not accepted as paper events."
+    },
+    "openreview": {
+      "status": "partial",
+      "limits": "ICLR 2027 endpoint returned only loading shell; searches returned older papers."
+    },
+    "official_venues": {
+      "status": "partial",
+      "limits": "SIGGRAPH Asia workshop page reached; ACM searches did not establish new primary publication events."
+    },
+    "project_author_lab": {
+      "status": "partial",
+      "limits": "Splagent official project reached; other project/repository search signals remain leads."
+    }
+  },
+  "primary_access_counts": {
+    "reached": 23,
+    "reached_loading_shell": 1,
+    "blocked": 0,
+    "unresolved_tool_response": 0
+  },
+  "finding": "No qualifying same-day Agentic Graphics paper was verified in the browsed source set. Coverage is bounded and includes a nonfunctional OpenReview listing. Seven relevant recent papers were verified as catch-up; one diffusion-editing paper was excluded from the agentic core.",
+  "limits": [
+    "Bounded live pass: 10 search batches and 24 attempted primary opens; returned excerpts and selected method passages, not exhaustive archives.",
+    "Current category pages show Dec 4 announcements; primary submission histories determine Chicago event dates. Full historical Dec 4 window was searched retrospectively on Dec 6.",
+    "OpenReview returned a loading shell; venue coverage was a workshop page plus publisher queries, not complete proceedings. Search indexes may lag; recall is not guaranteed.",
+    "Seven-day catch-up is separated from older backlog. Unchecked prior leads remain unverified; no snapshot refresh."
+  ],
+  "pending_queue": 35,
+  "audit_passed": true,
+  "shared_validation": "shared-validation/validation.json",
+  "publication": "Reviewed local CLI skill run, synchronized to GitHub and the website by the authorized publishing workflow.",
+  "completed_at": "2026-12-06T23:04:41.515836+00:00",
+  "event_comparison_location": "run.json event_comparison; report.md Execution and event comparison",
+  "execution_started_at_local": "2026-12-06T16:52:37.997199-06:00",
+  "known_identity_signals_not_reverified": 5,
+  "retrieval_budget_note": "Search/open caps reached before the six-minute time ceiling; actual elapsed time is reported, not padded."
+}

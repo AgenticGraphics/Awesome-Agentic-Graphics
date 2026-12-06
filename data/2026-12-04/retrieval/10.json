@@ -1,0 +1,60 @@
+{
+  "id": "10",
+  "started_at": "2026-12-06T22:54:08+00:00",
+  "recorded_at": "2026-12-06T22:54:10+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"5 Dec 2026\" graphics agent"
+      },
+      {
+        "q": "\"BlenderGym\" \"December 2026\" agent"
+      },
+      {
+        "q": "\"Articraft\" \"December 2026\" CAD agent"
+      },
+      {
+        "q": "site:dl.acm.org \"ShaderAgent\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.02018"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.01798"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn6view0",
+        "pattern": "diagnos"
+      },
+      {
+        "ref_id": "turn7view0",
+        "pattern": "harness provides"
+      },
+      {
+        "ref_id": "turn8view0",
+        "pattern": "Title:"
+      },
+      {
+        "ref_id": "turn8view1",
+        "pattern": "agent"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "harness",
+    "cad",
+    "articulation",
+    "animation",
+    "benchmark"
+  ],
+  "source_families": [
+    "arxiv",
+    "official_venues"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

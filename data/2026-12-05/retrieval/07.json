@@ -1,0 +1,59 @@
+{
+  "id": "07",
+  "started_at": "2026-12-06T22:57:08+00:00",
+  "recorded_at": "2026-12-06T22:57:08+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"5 Dec 2026\" \"3D\""
+      },
+      {
+        "q": "site:arxiv.org \"5 Dec 2026\" \"video\" agent"
+      },
+      {
+        "q": "site:arxiv.org agent benchmark world auditing verification December 2026"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.04330v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.03411"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn17view0",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn17view0",
+        "pattern": "Abstract:"
+      },
+      {
+        "ref_id": "turn17view1",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn17view1",
+        "pattern": "Abstract:"
+      },
+      {
+        "ref_id": "turn16view1",
+        "pattern": "Layout Design"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "benchmark",
+    "simulation",
+    "animation",
+    "object"
+  ],
+  "source_families": [
+    "arxiv"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

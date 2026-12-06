@@ -1,0 +1,48 @@
+{
+  "id": "11",
+  "started_at": "2026-12-06T23:02:26+00:00",
+  "recorded_at": "2026-12-06T23:02:26+00:00",
+  "request": {
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.06105v1",
+        "pattern": "Relation-aware"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.06105v1",
+        "pattern": "Visual feedback"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2611.35928v1",
+        "pattern": "Gate"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2611.35928v1",
+        "pattern": "C.3"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.05985v1",
+        "pattern": "generator"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.06105",
+        "pattern": "Authors:"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2611.35928",
+        "pattern": "Authors:"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "object",
+    "animation",
+    "articulation",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

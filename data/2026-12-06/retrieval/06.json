@@ -1,0 +1,51 @@
+{
+  "id": "06",
+  "started_at": "2026-12-06T23:01:42+00:00",
+  "recorded_at": "2026-12-06T23:01:43+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"ProxyVerse-15K\" arxiv"
+      },
+      {
+        "q": "\"ReWorldBench\" arxiv"
+      },
+      {
+        "q": "graphics agent memory replanning tool interface feedback program synthesis \"December\" \"2026\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2611.36315"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2611.36206"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.04937v1",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.05985v1",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.05657",
+        "pattern": "HarnessTax"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "scene",
+    "benchmark",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

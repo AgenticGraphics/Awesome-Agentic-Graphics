@@ -1,0 +1,47 @@
+{
+  "id": "04",
+  "started_at": "2026-12-06T22:53:14+00:00",
+  "recorded_at": "2026-12-06T22:53:15+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"December 4\" \"2026\" \"graphics\""
+      },
+      {
+        "q": "site:arxiv.org \"GenViC\""
+      },
+      {
+        "q": "site:arxiv.org \"PrevisWorld\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.05044v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.03734v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.03471"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn0view2",
+        "pattern": "###"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "2d",
+    "scene",
+    "animation",
+    "benchmark"
+  ],
+  "source_families": [
+    "arxiv",
+    "hugging_face"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

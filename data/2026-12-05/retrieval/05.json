@@ -1,0 +1,52 @@
+{
+  "id": "05",
+  "started_at": "2026-12-06T22:56:47+00:00",
+  "recorded_at": "2026-12-06T22:56:48+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"5 Dec 2026\" \"agentic\" graphics paper"
+      },
+      {
+        "q": "\"Rehearse Before You Act\" \"scene\""
+      },
+      {
+        "q": "\"agent\" \"CAD\" \"December 5, 2026\" paper"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.06015v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.06237v1"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn15view0",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn15view1",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn12view1",
+        "pattern": "scene"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "cad",
+    "simulation",
+    "scene",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

@@ -1,0 +1,56 @@
+{
+  "id": "02",
+  "started_at": "2026-12-06T22:52:57+00:00",
+  "recorded_at": "2026-12-06T22:52:59+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"4 Dec 2026\" agent graphics"
+      },
+      {
+        "q": "agent articulated rig animation physical simulation December 2026 paper"
+      },
+      {
+        "q": "site:openreview.net agent graphics CAD 2026"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.AI/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.RO/new"
+      },
+      {
+        "ref_id": "https://openreview.net/group?id=ICLR.cc/2027/Conference"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn0view0",
+        "pattern": "Title:"
+      },
+      {
+        "ref_id": "turn0view2",
+        "pattern": "Agent"
+      },
+      {
+        "ref_id": "turn0view1",
+        "pattern": "Agent"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "articulation",
+    "animation",
+    "simulation",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview",
+    "hugging_face"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

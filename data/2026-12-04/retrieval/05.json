@@ -1,0 +1,55 @@
+{
+  "id": "05",
+  "started_at": "2026-12-06T22:53:22+00:00",
+  "recorded_at": "2026-12-06T22:53:23+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:openreview.net \"agent\" \"Blender\""
+      },
+      {
+        "q": "site:dl.acm.org \"agentic\" \"2026\" \"December\""
+      },
+      {
+        "q": "site:arxiv.org \"4 Dec 2026\" \"benchmark\" \"graphics\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://xuqianren.github.io/Splagent/"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.03471v1"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn3view0",
+        "pattern": "Critic-guided refinement."
+      },
+      {
+        "ref_id": "turn3view1",
+        "pattern": "Joint verification."
+      },
+      {
+        "ref_id": "turn1view0",
+        "pattern": "graphics"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "harness",
+    "benchmark",
+    "simulation",
+    "scene",
+    "2d"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview",
+    "official_venues",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "02",
+  "started_at": "2026-12-06T22:56:18+00:00",
+  "recorded_at": "2026-12-06T22:56:20+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"5 Dec 2026\" \"agent\""
+      },
+      {
+        "q": "site:arxiv.org \"6 Dec 2026\" graphics"
+      },
+      {
+        "q": "agent articulated asset rig animation simulation December 2026"
+      },
+      {
+        "q": "site:openreview.net agent CAD graphics December 2026"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.AI/recent"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.RO/recent"
+      },
+      {
+        "ref_id": "https://openreview.net/search?term=agentic%20graphics&content=all&source=all"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn12view1",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "turn12view0",
+        "pattern": "Agent"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "articulation",
+    "animation",
+    "simulation",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}
