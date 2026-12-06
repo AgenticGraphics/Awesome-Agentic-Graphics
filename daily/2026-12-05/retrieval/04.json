@@ -1,0 +1,51 @@
+{
+  "id": "04",
+  "started_at": "2026-12-06T22:56:37+00:00",
+  "recorded_at": "2026-12-06T22:56:38+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent SVG diagram poster slide editable visual feedback recent"
+      },
+      {
+        "q": "agent physical simulation particle effects deformable world December 2026"
+      },
+      {
+        "q": "site:arxiv.org \"2026-12-05\" \"agent\" graphics"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.06015"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.06237"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn14view0",
+        "pattern": "CADAgent"
+      },
+      {
+        "ref_id": "turn12view1",
+        "pattern": "Rehearse"
+      },
+      {
+        "ref_id": "turn12view0",
+        "pattern": "QAPT"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "2d",
+    "simulation",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "hugging_face"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

@@ -1,0 +1,51 @@
+{
+  "id": "06",
+  "started_at": "2026-12-06T22:53:32+00:00",
+  "recorded_at": "2026-12-06T22:53:34+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"agent\" \"SVG\" \"Dec 2026\""
+      },
+      {
+        "q": "site:arxiv.org \"CAD\" \"Dec 2026\""
+      },
+      {
+        "q": "site:arxiv.org \"agent\" \"benchmark\" \"Dec 2026\" graphics"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.04915"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.05581"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn4view1",
+        "pattern": "3.5 Reconciliation"
+      },
+      {
+        "ref_id": "turn3view0",
+        "pattern": "3.1 Localization"
+      },
+      {
+        "ref_id": "turn3view1",
+        "pattern": "3.1 Scene"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "cad",
+    "2d",
+    "benchmark",
+    "scene"
+  ],
+  "source_families": [
+    "arxiv"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

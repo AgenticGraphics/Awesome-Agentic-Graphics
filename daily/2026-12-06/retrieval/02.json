@@ -1,0 +1,46 @@
+{
+  "id": "02",
+  "started_at": "2026-12-06T23:01:00+00:00",
+  "recorded_at": "2026-12-06T23:01:04+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent SVG diagram chart slide poster editable visual feedback December 2026"
+      },
+      {
+        "q": "agent animation cutscene temporal world cinematography \"Dec 6\" 2026"
+      },
+      {
+        "q": "site:openreview.net graphics agent 2026 December"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.AI/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.RO/new"
+      },
+      {
+        "ref_id": "https://openreview.net/group?id=ICLR.cc/2027/Conference"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.GR/new",
+        "pattern": "Title:"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "2d",
+    "animation",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

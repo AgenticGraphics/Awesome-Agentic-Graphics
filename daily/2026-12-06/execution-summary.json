@@ -1,0 +1,76 @@
+{
+  "target_date": "2026-12-06",
+  "timezone": "America/Chicago",
+  "as_of": "2026-12-06T23:00:35.362663+00:00",
+  "window_start": "2026-12-06T00:00:00-06:00",
+  "window_end": "2026-12-06T23:00:35.362663+00:00",
+  "snapshot_status": "bundled_snapshot_not_live_refreshed",
+  "bucket_counts": {
+    "same_day_new": 0,
+    "same_day_updates": 0,
+    "already_reported": 0,
+    "late_discovery": 5,
+    "date_unresolved": 0,
+    "unresolved": 12,
+    "excluded": 2
+  },
+  "discovery_counts": {
+    "new_to_us_catch_up": 2,
+    "previously_reported_event_reverified": 0,
+    "older_backlog_resolution": 3
+  },
+  "retrieval_counts": {
+    "search_batches": 10,
+    "search_queries": 30,
+    "primary_opens": 24,
+    "find_operations": 36,
+    "web_tool_invocations": 12
+  },
+  "retrieval_started_at": "2026-12-06T23:00:50+00:00",
+  "retrieval_ended_at": "2026-12-06T23:02:44+00:00",
+  "retrieval_wall_seconds": 114.0,
+  "sources": {
+    "arxiv": {
+      "status": "partial",
+      "limits": "GR/CV/AI/RO/HC/MM pages reached; partial listings and seven candidate histories/methods checked. eess.IV not opened."
+    },
+    "hugging_face": {
+      "status": "partial",
+      "limits": "Dec 6 dated page blocked; root redirected to Dec 4 daily page."
+    },
+    "openreview": {
+      "status": "partial",
+      "limits": "ICLR 2027 returned loading shell; search queries did not verify a target-day event."
+    },
+    "official_venues": {
+      "status": "blocked",
+      "limits": "ACM ShaderAgent DOI blocked; dated venue queries executed."
+    },
+    "project_author_lab": {
+      "status": "partial",
+      "limits": "DuetCrafter official project open blocked; project/repository searches recorded as discovery signals."
+    }
+  },
+  "primary_access_counts": {
+    "reached": 20,
+    "reached_loading_shell": 1,
+    "blocked": 3,
+    "unresolved_tool_response": 0
+  },
+  "finding": "No qualifying same-day Agentic Graphics paper was verified in the browsed source set. Coverage is bounded with blocked HF/ACM/project pages and an OpenReview loading shell. Two new seven-day catch-up records and three older-backlog resolutions were retained; two candidates were excluded.",
+  "limits": [
+    "Live bounded pass reached 10 search batches and 24 primary-open attempts before the six-minute ceiling; selected excerpts and methods only, with no recall guarantee.",
+    "Dec 6 is partial through its actual run-start as-of clock. Current arXiv category pages still announce Dec 4; submission histories, not announcements, govern event dates.",
+    "HF Dec 6 and ACM primary opens failed; OpenReview returned a loading shell; DuetCrafter project open failed. Six category pages were reached; eess.IV was not opened in this pass.",
+    "Two seven-day catch-up records are separate from three older-backlog resolutions. Prior unchecked leads and prior exclusions remain preserved, and frozen snapshot status is unchanged."
+  ],
+  "pending_queue": 34,
+  "audit_passed": true,
+  "shared_validation": "shared-validation/validation.json",
+  "publication": "Reviewed local CLI skill run, synchronized to GitHub and the website by the authorized publishing workflow.",
+  "completed_at": "2026-12-06T23:04:41.922632+00:00",
+  "event_comparison_location": "run.json event_comparison; report.md Execution and event comparison",
+  "execution_started_at_local": "2026-12-06T17:00:35.362663-06:00",
+  "known_identity_signals_not_reverified": 5,
+  "retrieval_budget_note": "Search/open caps reached before the six-minute time ceiling; actual elapsed time is reported, not padded."
+}

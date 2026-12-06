@@ -1,0 +1,44 @@
+{
+  "id": "11",
+  "started_at": "2026-12-06T22:54:16+00:00",
+  "recorded_at": "2026-12-06T22:54:17+00:00",
+  "request": {
+    "find": [
+      {
+        "ref_id": "turn9view0",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn9view0",
+        "pattern": "Abstract:"
+      },
+      {
+        "ref_id": "turn9view1",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn9view1",
+        "pattern": "Abstract:"
+      },
+      {
+        "ref_id": "turn6view0",
+        "pattern": "candidate panorama"
+      },
+      {
+        "ref_id": "turn7view0",
+        "pattern": "toolbox"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "animation",
+    "scene",
+    "harness",
+    "benchmark"
+  ],
+  "source_families": [
+    "arxiv"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

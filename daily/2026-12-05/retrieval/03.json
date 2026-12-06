@@ -1,0 +1,53 @@
+{
+  "id": "03",
+  "started_at": "2026-12-06T22:56:29+00:00",
+  "recorded_at": "2026-12-06T22:56:31+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"5 Dec 2026\" CAD animation graphics"
+      },
+      {
+        "q": "site:arxiv.org \"Rehearse Before You Act\""
+      },
+      {
+        "q": "site:dl.acm.org \"agent\" \"graphics\" \"2026\" December"
+      },
+      {
+        "q": "site:openreview.net \"graphics\" \"2027\" agent"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://huggingface.co/papers"
+      },
+      {
+        "ref_id": "https://dl.acm.org/doi/10.1145/3829340.3842164"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn12view1",
+        "pattern": "Generation"
+      },
+      {
+        "ref_id": "turn13view0",
+        "pattern": "Title:"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "scene",
+    "cad",
+    "animation",
+    "benchmark"
+  ],
+  "source_families": [
+    "arxiv",
+    "hugging_face",
+    "official_venues",
+    "openreview"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

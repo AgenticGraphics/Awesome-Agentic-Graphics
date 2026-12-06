@@ -1,0 +1,36 @@
+{
+  "id": "12",
+  "started_at": "2026-12-06T22:59:12+00:00",
+  "recorded_at": "2026-12-06T22:59:13+00:00",
+  "request": {
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.00969v2",
+        "pattern": "IoU"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.06015",
+        "pattern": "Abstract"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.06237",
+        "pattern": "Abstract"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.03411",
+        "pattern": "Abstract"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "3d_object",
+    "3d_scene",
+    "cad",
+    "rendering"
+  ],
+  "source_families": [
+    "arxiv"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

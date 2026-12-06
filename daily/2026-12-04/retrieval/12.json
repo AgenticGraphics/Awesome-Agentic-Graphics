@@ -1,0 +1,35 @@
+{
+  "id": "12",
+  "started_at": "2026-12-06T22:54:22+00:00",
+  "recorded_at": "2026-12-06T22:54:22+00:00",
+  "request": {
+    "find": [
+      {
+        "ref_id": "turn6view0",
+        "pattern": "VLM"
+      },
+      {
+        "ref_id": "turn7view0",
+        "pattern": "tools"
+      },
+      {
+        "ref_id": "turn3view1",
+        "pattern": "Correction and fallback."
+      },
+      {
+        "ref_id": "turn5view0",
+        "pattern": "Abstract:"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "harness",
+    "scene",
+    "object"
+  ],
+  "source_families": [
+    "arxiv"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

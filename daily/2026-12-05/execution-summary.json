@@ -1,0 +1,76 @@
+{
+  "target_date": "2026-12-05",
+  "timezone": "America/Chicago",
+  "as_of": "2026-12-06T22:56:09.340791+00:00",
+  "window_start": "2026-12-05T00:00:00-06:00",
+  "window_end": "2026-12-06T00:00:00-06:00",
+  "snapshot_status": "bundled_snapshot_not_live_refreshed",
+  "bucket_counts": {
+    "same_day_new": 0,
+    "same_day_updates": 0,
+    "already_reported": 0,
+    "late_discovery": 7,
+    "date_unresolved": 0,
+    "unresolved": 12,
+    "excluded": 1
+  },
+  "discovery_counts": {
+    "new_to_us_catch_up": 6,
+    "previously_reported_event_reverified": 1,
+    "older_backlog_resolution": 0
+  },
+  "retrieval_counts": {
+    "search_batches": 10,
+    "search_queries": 34,
+    "primary_opens": 24,
+    "find_operations": 37,
+    "web_tool_invocations": 12
+  },
+  "retrieval_started_at": "2026-12-06T22:56:09+00:00",
+  "retrieval_ended_at": "2026-12-06T22:59:13+00:00",
+  "retrieval_wall_seconds": 184.0,
+  "sources": {
+    "arxiv": {
+      "status": "partial",
+      "limits": "GR/CV/AI/RO/HC category pages reached, selected abstracts and methods read; recent lists are partial."
+    },
+    "hugging_face": {
+      "status": "partial",
+      "limits": "Dec 5 dated page blocked; root reached Dec 4 curation."
+    },
+    "openreview": {
+      "status": "blocked",
+      "limits": "Search endpoint blocked; search queries yielded no verified new target-day event."
+    },
+    "official_venues": {
+      "status": "blocked",
+      "limits": "ACM ShaderAgent primary page blocked; venue queries attempted."
+    },
+    "project_author_lab": {
+      "status": "partial",
+      "limits": "USDCraft v2 official project reached; other project searches supply leads only."
+    }
+  },
+  "primary_access_counts": {
+    "reached": 21,
+    "reached_loading_shell": 0,
+    "blocked": 3,
+    "unresolved_tool_response": 0
+  },
+  "finding": "No qualifying same-day Agentic Graphics paper was verified in the browsed source set. Coverage is bounded, with blocked HF/ACM/OpenReview checks. Six new-to-us seven-day catch-up records and one previously reported event were verified; one candidate was excluded.",
+  "limits": [
+    "10 search batches and 24 attempted primary opens reached; selected method passages only. The historical Dec 5 window was searched on Dec 6.",
+    "Dated HF Dec 5 and OpenReview search were blocked; HF root redirected to Dec 4. ACM primary access was blocked.",
+    "Primary UTC histories determine Chicago event dates; announcement dates and daily-page dates do not. Search-index lag and partial category pages limit recall.",
+    "Known events and seven-day catch-up are separated from older backlog. Prior unchecked leads remain unverified; frozen snapshot retained."
+  ],
+  "pending_queue": 34,
+  "audit_passed": true,
+  "shared_validation": "shared-validation/validation.json",
+  "publication": "Reviewed local CLI skill run, synchronized to GitHub and the website by the authorized publishing workflow.",
+  "completed_at": "2026-12-06T23:04:41.716729+00:00",
+  "event_comparison_location": "run.json event_comparison; report.md Execution and event comparison",
+  "execution_started_at_local": "2026-12-06T16:56:09.340791-06:00",
+  "known_identity_signals_not_reverified": 3,
+  "retrieval_budget_note": "Search/open caps reached before the six-minute time ceiling; actual elapsed time is reported, not padded."
+}

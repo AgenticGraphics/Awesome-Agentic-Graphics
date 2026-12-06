@@ -1,0 +1,48 @@
+{
+  "id": "03",
+  "started_at": "2026-12-06T23:01:15+00:00",
+  "recorded_at": "2026-12-06T23:01:16+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent articulated asset joint mechanism rig generation December 2026"
+      },
+      {
+        "q": "agent physical simulation particle effects deformable world December 2026"
+      },
+      {
+        "q": "site:dl.acm.org agent graphics \"December\" \"2026\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://huggingface.co/papers"
+      },
+      {
+        "ref_id": "https://dl.acm.org/doi/10.1145/3829340.3842164"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.AI/new",
+        "pattern": "graphics"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.CV/recent",
+        "pattern": "Agent"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "articulation",
+    "simulation",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "hugging_face",
+    "official_venues"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

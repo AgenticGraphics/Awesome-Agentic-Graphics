@@ -1,0 +1,51 @@
+{
+  "id": "05",
+  "started_at": "2026-12-06T23:01:33+00:00",
+  "recorded_at": "2026-12-06T23:01:34+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent 3D object procedural modeling Blender material December 2026 arxiv"
+      },
+      {
+        "q": "agent CAD generation reconstruction constraint solver \"December 6\" 2026"
+      },
+      {
+        "q": "site:openreview.net \"2026\" \"graphics\" \"agent\" \"revision\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.04937v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.05985v1"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.04937",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.05985",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.05657",
+        "pattern": "Abstract"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "object",
+    "cad",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

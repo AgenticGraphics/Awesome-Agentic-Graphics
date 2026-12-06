@@ -1,0 +1,58 @@
+{
+  "id": "09",
+  "started_at": "2026-12-06T22:57:22+00:00",
+  "recorded_at": "2026-12-06T22:57:23+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"5 Dec 2026\" \"Blender\""
+      },
+      {
+        "q": "site:arxiv.org \"6 Dec 2026\" \"CAD\""
+      },
+      {
+        "q": "site:openreview.net \"USDCraft\" OR \"CADAgentBench\""
+      },
+      {
+        "q": "\"SceneSmith\" \"December 2026\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.05086v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.00969"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn19view0",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn19view0",
+        "pattern": "Abstract:"
+      },
+      {
+        "ref_id": "turn19view1",
+        "pattern": "harness"
+      },
+      {
+        "ref_id": "turn18view0",
+        "pattern": "3.2"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "scene",
+    "harness",
+    "cad"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

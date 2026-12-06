@@ -1,0 +1,413 @@
+{
+  "passed": true,
+  "errors": [],
+  "validation_scope": "Structural/date/label checks only; primary evidence truth and retrieval recall require agent review.",
+  "primary_date_audit": {
+    "passed": true,
+    "checks": [
+      {
+        "arxiv": "2612.06015",
+        "version": "v1",
+        "raw_source_value": "Thu, 3 Dec 2026 16:26:33 UTC",
+        "utc": "2026-12-03T16:26:33+00:00",
+        "chicago": "2026-12-03T10:26:33-06:00",
+        "journal": "retrieval/12.json",
+        "raw_primary_history_match": true,
+        "at_or_before_as_of": true
+      },
+      {
+        "arxiv": "2612.06237",
+        "version": "v1",
+        "raw_source_value": "Thu, 3 Dec 2026 18:36:23 UTC",
+        "utc": "2026-12-03T18:36:23+00:00",
+        "chicago": "2026-12-03T12:36:23-06:00",
+        "journal": "retrieval/12.json",
+        "raw_primary_history_match": true,
+        "at_or_before_as_of": true
+      },
+      {
+        "arxiv": "2612.04330",
+        "version": "v1",
+        "raw_source_value": "Wed, 2 Dec 2026 18:52:12 UTC",
+        "utc": "2026-12-02T18:52:12+00:00",
+        "chicago": "2026-12-02T12:52:12-06:00",
+        "journal": "retrieval/07.json",
+        "raw_primary_history_match": true,
+        "at_or_before_as_of": true
+      },
+      {
+        "arxiv": "2612.03496",
+        "version": "v1",
+        "raw_source_value": "Wed, 2 Dec 2026 09:40:22 UTC",
+        "utc": "2026-12-02T09:40:22+00:00",
+        "chicago": "2026-12-02T03:40:22-06:00",
+        "journal": "retrieval/07.json",
+        "raw_primary_history_match": true,
+        "at_or_before_as_of": true
+      },
+      {
+        "arxiv": "2612.03411",
+        "version": "v1",
+        "raw_source_value": "Wed, 2 Dec 2026 08:43:31 UTC",
+        "utc": "2026-12-02T08:43:31+00:00",
+        "chicago": "2026-12-02T02:43:31-06:00",
+        "journal": "retrieval/08.json",
+        "raw_primary_history_match": true,
+        "at_or_before_as_of": true
+      },
+      {
+        "arxiv": "2612.05086",
+        "version": "v1",
+        "raw_source_value": "Thu, 3 Dec 2026 06:39:10 UTC",
+        "utc": "2026-12-03T06:39:10+00:00",
+        "chicago": "2026-12-03T00:39:10-06:00",
+        "journal": "retrieval/09.json",
+        "raw_primary_history_match": true,
+        "at_or_before_as_of": true
+      },
+      {
+        "arxiv": "2612.00969",
+        "version": "v1",
+        "raw_source_value": "Tue, 1 Dec 2026 04:58:35 UTC",
+        "utc": "2026-12-01T04:58:35+00:00",
+        "chicago": "2026-11-30T22:58:35-06:00",
+        "journal": "retrieval/10.json",
+        "raw_primary_history_match": true,
+        "at_or_before_as_of": true
+      },
+      {
+        "arxiv": "2612.00969",
+        "version": "v2",
+        "raw_source_value": "Thu, 3 Dec 2026 03:35:33 UTC",
+        "utc": "2026-12-03T03:35:33+00:00",
+        "chicago": "2026-12-02T21:35:33-06:00",
+        "journal": "retrieval/10.json",
+        "raw_primary_history_match": true,
+        "at_or_before_as_of": true
+      },
+      {
+        "arxiv": "2611.40798",
+        "version": "v1",
+        "raw_source_value": "Mon, 30 Nov 2026 09:46:01 UTC",
+        "utc": "2026-11-30T09:46:01+00:00",
+        "chicago": "2026-11-30T03:46:01-06:00",
+        "journal": "retrieval/11.json",
+        "raw_primary_history_match": true,
+        "at_or_before_as_of": true
+      }
+    ]
+  },
+  "ledger_count_audit": {
+    "passed": true,
+    "actual": {
+      "search_batches": 10,
+      "search_queries": 34,
+      "primary_opens": 24,
+      "find_operations": 37,
+      "web_tool_invocations": 12
+    }
+  },
+  "screening_cap_audit": {
+    "passed": true,
+    "fresh_screened": 8
+  },
+  "history_audit": {
+    "passed": true,
+    "files": [
+      {
+        "path": "daily/2026-11-02/run.json",
+        "sha256": "c0ef7037dca0e71224c510b51bd19654810b38a5a86d54431cd7a917ef9fe470",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-03/run.json",
+        "sha256": "9f0df82322cb0a9ac64042c35a3be4dd8439a1b3e5fc50bee0c84679809f530a",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-04/run.json",
+        "sha256": "b302b704c80e9787d13bac6a13a6fe87050311d71f382c1474caea795d76d473",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-05/run.json",
+        "sha256": "08a59aeef6a5baf00e01e580aeecad2ece2c2618d15830fd15bec5f15160037c",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-06/run.json",
+        "sha256": "a4020ccc8d82e186ad9289ccfc33867d3f6682843824e9e8bf200a7d03940d1a",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-09/run.json",
+        "sha256": "6d9d08e6375a5e276920ab72f2bfa107dbdef8983dbeebab2759b220bd40dd1b",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-10/run.json",
+        "sha256": "2fc5a44ef2f0cf531fcc4f9d8b2638077ca4589b52420a3ce9b6ed271e6b256c",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-11/run.json",
+        "sha256": "bb96e18c91be4bf519aa8ee58b407fb74f177af2e99913cde690111a4ca2bb3a",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-12/run.json",
+        "sha256": "6f5847b1250ba3512192ff71392478817545800d5103730c33c77d62cdb745d2",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-13/run.json",
+        "sha256": "b680f48438a0283c3731e5a82152f0da01022d5bf22b4b1f90caba48842e6dfa",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-16/run.json",
+        "sha256": "08d347101809f4ba803056558d3e681308f57ebcb435c7302df604a75a35d158",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-17/run.json",
+        "sha256": "bbd9302c6dedd4ea90d7aa8ef590c367c6ba41dc8ef9942171ba0eefa93da8cd",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-18/run.json",
+        "sha256": "89e6aa78658172c45a650ce57a09157520f7d057ddf0dd86e9d32a12cb663a01",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-19/run.json",
+        "sha256": "f5f43812b35953675a596118c978256c12bea1ae9a9bb11654804d9b00ca0681",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-20/run.json",
+        "sha256": "34831b2127114e28bf78dff2bd13d5f796f204ee7f012a718d3a55291174747e",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-23/run.json",
+        "sha256": "954b98c85f82a21f2b97f4b9c330cbba4427e6eef1214c5f2c2e83ef1fcf03ac",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-24/run.json",
+        "sha256": "7dbf51451d8b7c24baf2c95ae8b58da3c1b758329f8ba05653ab344ea1336ad7",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-25/run.json",
+        "sha256": "5d0946c7f9f1488a12b006e08687c6ae457bb2b5b520c99e8944c4ea90b376a1",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-26/run.json",
+        "sha256": "e93bb0a52d2ccc41e8b4ef530909ddf0896fa964f44790696e34ff2414a1cd04",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-27/run.json",
+        "sha256": "ce08cad4e74483552de9f5e3526e4f1ceb4e2243d5594c34b4a2efa82c9a0e91",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-28/run.json",
+        "sha256": "5ac3c93ae96c26cfefd4d1373e960f6f35123595faf5c9915b932a8e3069d5d5",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-29/run.json",
+        "sha256": "08777d6c23a251331f9f5a0bb8f4b8d6ef4db0eefe718b10089c8c0696393998",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-30/run.json",
+        "sha256": "176a2436cc7760206330f1dea120d7942656506e74793dd30d6716efc40cce29",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-12-01/run.json",
+        "sha256": "45864320a80bb47c5908f654a89d4fab0ceca18435d5899ea295eb08a6006458",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-12-02/run.json",
+        "sha256": "f396979bc2d160f140592e396d835c693073e76a899cdf969dd5e1530945ddb1",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-12-03/run.json",
+        "sha256": "559e54455b82342b5d1f71c5b9a35d35527351ec6c21dccbd5fd7c585e1e080b",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-12-04/run.json",
+        "sha256": "7e305d14dabbfdd29ed98bb281fa10137456b43451fa3db9689aa2e3626776d6",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "work/daily-page-20261206/data/daily-results.json",
+        "sha256": "fabf0dd0711d5dd6835fa30563db0818a70e96ff48bdf2ce1eb5e23942dd6bcc",
+        "role": "website identity_event_history_only",
+        "records": 536
+      }
+    ],
+    "archives_recursed": false,
+    "comparisons": [
+      {
+        "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
+        "arxiv": "2612.06015",
+        "discovery_status": "new_to_us_catch_up",
+        "events": [
+          {
+            "type": "first_submission",
+            "version": "v1",
+            "utc": "2026-12-03T16:26:33+00:00",
+            "chicago": "2026-12-03T10:26:33-06:00",
+            "prior_event_status": "not_seen_in_supplied_history"
+          }
+        ]
+      },
+      {
+        "title": "QAPT: Question-Aware Path Tracing for Vision-Language Models",
+        "arxiv": "2612.06237",
+        "discovery_status": "new_to_us_catch_up",
+        "events": [
+          {
+            "type": "first_submission",
+            "version": "v1",
+            "utc": "2026-12-03T18:36:23+00:00",
+            "chicago": "2026-12-03T12:36:23-06:00",
+            "prior_event_status": "not_seen_in_supplied_history"
+          }
+        ]
+      },
+      {
+        "title": "Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation",
+        "arxiv": "2612.04330",
+        "discovery_status": "new_to_us_catch_up",
+        "events": [
+          {
+            "type": "first_submission",
+            "version": "v1",
+            "utc": "2026-12-02T18:52:12+00:00",
+            "chicago": "2026-12-02T12:52:12-06:00",
+            "prior_event_status": "not_seen_in_supplied_history"
+          }
+        ]
+      },
+      {
+        "title": "EPGS-World: Contactable Physical Gaussian Worlds for Real-Time Simulation of Robot Interaction with Elastoplastic Environments",
+        "arxiv": "2612.03496",
+        "discovery_status": "excluded",
+        "events": [
+          {
+            "type": "first_submission",
+            "version": "v1",
+            "utc": "2026-12-02T09:40:22+00:00",
+            "chicago": "2026-12-02T03:40:22-06:00",
+            "prior_event_status": "not_seen_in_supplied_history"
+          }
+        ]
+      },
+      {
+        "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+        "arxiv": "2612.03411",
+        "discovery_status": "new_to_us_catch_up",
+        "events": [
+          {
+            "type": "first_submission",
+            "version": "v1",
+            "utc": "2026-12-02T08:43:31+00:00",
+            "chicago": "2026-12-02T02:43:31-06:00",
+            "prior_event_status": "not_seen_in_supplied_history"
+          }
+        ]
+      },
+      {
+        "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+        "arxiv": "2612.05086",
+        "discovery_status": "new_to_us_catch_up",
+        "events": [
+          {
+            "type": "first_submission",
+            "version": "v1",
+            "utc": "2026-12-03T06:39:10+00:00",
+            "chicago": "2026-12-03T00:39:10-06:00",
+            "prior_event_status": "not_seen_in_supplied_history"
+          }
+        ]
+      },
+      {
+        "title": "WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image",
+        "arxiv": "2612.00969",
+        "discovery_status": "new_to_us_catch_up",
+        "events": [
+          {
+            "type": "first_submission",
+            "version": "v1",
+            "utc": "2026-12-01T04:58:35+00:00",
+            "chicago": "2026-11-30T22:58:35-06:00",
+            "prior_event_status": "not_seen_in_supplied_history"
+          },
+          {
+            "type": "revision",
+            "version": "v2",
+            "utc": "2026-12-03T03:35:33+00:00",
+            "chicago": "2026-12-02T21:35:33-06:00",
+            "prior_event_status": "not_seen_in_supplied_history"
+          }
+        ]
+      },
+      {
+        "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+        "arxiv": "2611.40798",
+        "discovery_status": "previously_reported_event_reverified",
+        "events": [
+          {
+            "type": "first_submission",
+            "version": "v1",
+            "utc": "2026-11-30T09:46:01+00:00",
+            "chicago": "2026-11-30T03:46:01-06:00",
+            "prior_event_status": "already_seen"
+          }
+        ]
+      }
+    ]
+  },
+  "portable_bundle_validation": {
+    "passed": true,
+    "shared_evidence": "shared-validation/validation.json"
+  },
+  "daily_helper_tests": {
+    "passed": true,
+    "shared_evidence": "shared-validation/validation.json",
+    "suite_runs_for_batch": 1
+  },
+  "existing_daily_files_unchanged": {
+    "passed": true
+  },
+  "source_family_audit": {
+    "passed": true
+  },
+  "journal_time_audit": {
+    "passed": true
+  },
+  "identity_dedup_audit": {
+    "passed": true
+  },
+  "taxonomy_evidence_audit": {
+    "passed": true
+  },
+  "pending_resolution_audit": {
+    "passed": true,
+    "prior_queue": 35,
+    "final_queue": 34,
+    "resolved": 2
+  },
+  "limitations": "Structural and raw-primary-history checks do not establish recall or empirical reproducibility."
+}

@@ -1,0 +1,50 @@
+{
+  "id": "08",
+  "started_at": "2026-12-06T22:57:14+00:00",
+  "recorded_at": "2026-12-06T22:57:15+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "graphics agent memory replanning tool interface feedback program synthesis recent"
+      },
+      {
+        "q": "site:arxiv.org \"5 Dec 2026\" \"simulation\""
+      },
+      {
+        "q": "site:arxiv.org \"5 Dec 2026\" \"SVG\" OR \"poster\" OR \"slides\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.05086"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.03411v1"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn18view1",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn18view0",
+        "pattern": "reusable"
+      },
+      {
+        "ref_id": "turn16view0",
+        "pattern": "https://"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "harness",
+    "2d",
+    "simulation"
+  ],
+  "source_families": [
+    "arxiv"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

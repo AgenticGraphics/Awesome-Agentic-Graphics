@@ -1,0 +1,58 @@
+{
+  "id": "10",
+  "started_at": "2026-12-06T22:57:31+00:00",
+  "recorded_at": "2026-12-06T22:57:32+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"5 Dec 2026\" \"graphics\" paper agent"
+      },
+      {
+        "q": "\"5 December 2026\" \"agentic\" \"paper\""
+      },
+      {
+        "q": "site:arxiv.org \"5 Dec 2026\" \"revised\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.00969v2"
+      },
+      {
+        "ref_id": "https://nvlabs.github.io/USDCraft/v2/"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.HC/recent"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2611.40798"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn20view1",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn20view0",
+        "pattern": "Module IV"
+      },
+      {
+        "ref_id": "turn19view1",
+        "pattern": "simulation-free"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "object",
+    "articulation",
+    "animation",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

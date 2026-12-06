@@ -1,0 +1,56 @@
+{
+  "id": "03",
+  "started_at": "2026-12-06T22:53:06+00:00",
+  "recorded_at": "2026-12-06T22:53:07+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"4 Dec 2026\" \"CAD\""
+      },
+      {
+        "q": "site:arxiv.org \"4 Dec 2026\" \"agentic\""
+      },
+      {
+        "q": "site:arxiv.org \"PrevisWorld\" OR \"GenViC\" OR \"Simulate, Render, Measure\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://siga26.agentic-graphics.com/"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.05044"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.03734"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn0view0",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "turn0view2",
+        "pattern": "GenViC"
+      },
+      {
+        "ref_id": "turn0view2",
+        "pattern": "Previs"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "cad",
+    "animation",
+    "benchmark",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "official_venues",
+    "hugging_face"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

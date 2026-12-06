@@ -1,0 +1,36 @@
+{
+  "id": "12",
+  "started_at": "2026-12-06T23:02:43+00:00",
+  "recorded_at": "2026-12-06T23:02:44+00:00",
+  "request": {
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/html/2611.35928v1",
+        "pattern": "Gemini"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.06105v1",
+        "pattern": "Detailed Harness Workflow"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.HC/new",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.MM/new",
+        "pattern": "Title:"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "animation",
+    "object",
+    "2d",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

@@ -1,0 +1,56 @@
+{
+  "id": "06",
+  "started_at": "2026-12-06T22:56:58+00:00",
+  "recorded_at": "2026-12-06T22:56:59+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"USDCraft v2\" paper"
+      },
+      {
+        "q": "\"Seoul World Model 2\""
+      },
+      {
+        "q": "\"WorldLifter\" arxiv"
+      },
+      {
+        "q": "\"agent\" \"December 5\" \"2026\" scene reconstruction paper"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.04330"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.03496"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn16view0",
+        "pattern": "in-loop"
+      },
+      {
+        "ref_id": "turn16view1",
+        "pattern": "agentic"
+      },
+      {
+        "ref_id": "turn14view0",
+        "pattern": "USDCraft"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "scene",
+    "simulation",
+    "object",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "hugging_face",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}
