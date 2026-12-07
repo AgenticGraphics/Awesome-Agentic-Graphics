@@ -1,0 +1,37 @@
+{
+  "id": "01",
+  "started_at": "2026-12-07T20:03:52+00:00",
+  "recorded_at": "2026-12-07T20:03:54+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent graphics SVG CAD Blender \"December 7\" \"2026\""
+      },
+      {
+        "q": "agent scientific figure diagram SVG poster slide generation recent December 2026"
+      },
+      {
+        "q": "agent 3D procedural modeling scene generation December 2026"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.GR/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.CV/recent"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "2d",
+    "object",
+    "scene"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

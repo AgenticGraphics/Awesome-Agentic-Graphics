@@ -1,0 +1,81 @@
+{
+  "target_date": "2026-12-07",
+  "timezone": "America/Chicago",
+  "as_of": "2026-12-07T14:03:11-06:00",
+  "window_start": "2026-12-07T00:00:00-06:00",
+  "window_end": "2026-12-07T14:03:11-06:00",
+  "snapshot_status": "bundled_snapshot_not_live_refreshed",
+  "bucket_counts": {
+    "same_day_new": 0,
+    "same_day_updates": 0,
+    "already_reported": 0,
+    "late_discovery": 5,
+    "date_unresolved": 0,
+    "unresolved": 12,
+    "excluded": 1
+  },
+  "discovery_counts": {
+    "new_to_us_catch_up": 5,
+    "previously_reported_event_reverified": 0,
+    "older_backlog_resolution": 0
+  },
+  "retrieval_counts": {
+    "search_batches": 10,
+    "search_queries": 30,
+    "primary_opens": 24,
+    "find_operations": 36,
+    "web_tool_invocations": 11
+  },
+  "retrieval_started_at": "2026-12-07T20:03:52+00:00",
+  "retrieval_ended_at": "2026-12-07T20:05:08+00:00",
+  "retrieval_wall_seconds": 76.0,
+  "sources": {
+    "arxiv": {
+      "status": "partial",
+      "limits": "All seven category pages reached (GR/AI/HC/RO/MM/eess.IV new; CV recent); returned excerpts only. Six paper histories and selected methods inspected. Announcement dates are not submission dates."
+    },
+    "hugging_face": {
+      "status": "partial",
+      "limits": "Dated Dec 7 URL blocked; root reached and displays Dec 7. Curation dates are discovery signals only."
+    },
+    "openreview": {
+      "status": "partial",
+      "limits": "ICLR 2027 page returned loading shell; searches returned older papers and venue listings, without verified target-day events."
+    },
+    "official_venues": {
+      "status": "partial",
+      "limits": "ACM ShaderAgent DOI blocked; ACM/CVF searches reached indexed results, not comprehensive proceedings."
+    },
+    "project_author_lab": {
+      "status": "partial",
+      "limits": "Official GameFactory repository reached; other project searches were selective. Repository activity not promoted to publication."
+    }
+  },
+  "primary_access_counts": {
+    "reached": 21,
+    "reached_loading_shell": 1,
+    "blocked": 2,
+    "unresolved_tool_response": 0
+  },
+  "finding": "No qualifying same-day Agentic Graphics paper was verified in the browsed source set. Coverage is bounded by selective reading, indexing and access limitations. Five retained papers have new seven-day catch-up events, including a revision to previously reported 3DCodeEdit; one candidate was excluded.",
+  "limits": [
+    "One bounded live pass reached 10 search batches and 24 primary-open attempts in 76 seconds; no artificial wait. Selective excerpts limit recall.",
+    "December 7 covers 00:00:00–14:03:11 America/Chicago only. Primary UTC histories, converted to Chicago, govern events; feed and announcement dates do not.",
+    "All seven arXiv category surfaces reached, but not exhaustively read. Dated HF and ACM access failed; OpenReview returned a loading shell.",
+    "Five retained candidates contain new seven-day catch-up events; 3DCodeEdit also has an already-reported v1 identified in website history. No older backlog was freshly resolved.",
+    "Frozen snapshot retained; Tools remains provisional and memory wording caveat remains. Prior exclusions and unchecked leads carry historical provenance only."
+  ],
+  "pending_queue": 37,
+  "audit_passed": true,
+  "shared_validation": "shared-validation/validation.json",
+  "publication": "Reviewed local CLI skill run, synchronized to GitHub and the website by the authorized publishing workflow.",
+  "completed_at": "2026-12-07T20:07:55.882756+00:00",
+  "event_comparison_location": "run.json event_comparison; report.md Execution and event comparison",
+  "execution_started_at_local": "2026-12-07T14:03:11-06:00",
+  "known_identity_signals_not_reverified": 6,
+  "previously_reported_events_reverified": 1,
+  "retrieval_budget_note": "Search/open caps reached before the six-minute time ceiling; actual elapsed time is reported, not padded.",
+  "historical_exclusion_records": 17,
+  "fresh_screened_candidates": 6,
+  "new_catch_up_events": 6
+}

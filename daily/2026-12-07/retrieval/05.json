@@ -1,0 +1,47 @@
+{
+  "id": "05",
+  "started_at": "2026-12-07T20:04:23+00:00",
+  "recorded_at": "2026-12-07T20:04:24+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"CodeV: Taming Video Generation via Agentic Coding\""
+      },
+      {
+        "q": "\"Inverse VFX: Recovering Executable Effect Trees\""
+      },
+      {
+        "q": "\"Toward Social World Models\" arxiv"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.05143v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2610.38231v2"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn3view0",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn3view1",
+        "pattern": "[v2]"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "cad",
+    "animation",
+    "simulation"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

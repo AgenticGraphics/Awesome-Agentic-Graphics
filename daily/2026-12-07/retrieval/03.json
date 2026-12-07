@@ -1,0 +1,40 @@
+{
+  "id": "03",
+  "started_at": "2026-12-07T20:04:06+00:00",
+  "recorded_at": "2026-12-07T20:04:07+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent physical simulation particle effects deformable world December 2026"
+      },
+      {
+        "q": "graphics agent benchmark world auditing verification December 7 2026"
+      },
+      {
+        "q": "graphics agent memory replanning tool interface feedback program synthesis recent"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.AI/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/eess.IV/new"
+      },
+      {
+        "ref_id": "https://dl.acm.org/doi/10.1145/3829340.3842164"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "simulation",
+    "benchmark",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "official_venues"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

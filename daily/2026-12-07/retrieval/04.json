@@ -1,0 +1,56 @@
+{
+  "id": "04",
+  "started_at": "2026-12-07T20:04:13+00:00",
+  "recorded_at": "2026-12-07T20:04:15+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"agent\" \"graphics\" \"7 Dec 2026\""
+      },
+      {
+        "q": "site:openreview.net \"agent\" \"CAD\" 2026"
+      },
+      {
+        "q": "site:dl.acm.org \"agent\" \"graphics\" \"December\" \"2026\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.05143"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2610.38231"
+      },
+      {
+        "ref_id": "https://huggingface.co/papers"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn2view0",
+        "pattern": "CAD"
+      },
+      {
+        "ref_id": "turn2view0",
+        "pattern": "graphics"
+      },
+      {
+        "ref_id": "turn2view1",
+        "pattern": "agent"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "cad",
+    "benchmark",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview",
+    "official_venues",
+    "hugging_face"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}
