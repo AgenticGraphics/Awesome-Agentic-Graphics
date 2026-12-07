@@ -1,0 +1,57 @@
+{
+  "id": "08",
+  "started_at": "2026-12-07T20:04:44+00:00",
+  "recorded_at": "2026-12-07T20:04:45+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:github.io \"CodeV\" video"
+      },
+      {
+        "q": "site:arxiv.org \"agent\" \"7 Dec\" \"2026\" animation simulation"
+      },
+      {
+        "q": "site:openaccess.thecvf.com 2026 agent graphics benchmark"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.MM/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.07983"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn6view0",
+        "pattern": "3.1"
+      },
+      {
+        "ref_id": "turn6view0",
+        "pattern": "Verifier"
+      },
+      {
+        "ref_id": "turn6view1",
+        "pattern": "fine-tun"
+      },
+      {
+        "ref_id": "turn6view2",
+        "pattern": "scene"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "animation",
+    "simulation",
+    "benchmark",
+    "scene"
+  ],
+  "source_families": [
+    "arxiv",
+    "official_venues",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

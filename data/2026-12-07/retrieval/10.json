@@ -1,0 +1,61 @@
+{
+  "id": "10",
+  "started_at": "2026-12-07T20:04:59+00:00",
+  "recorded_at": "2026-12-07T20:05:00+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"Code-As-Policy Towards Agentic Generative Intelligence\""
+      },
+      {
+        "q": "site:arxiv.org \"graphics\" \"7 Dec 2026\" revision"
+      },
+      {
+        "q": "site:dl.acm.org \"agentic\" \"December 7\" \"2026\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.06940"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.06940v1"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn6view0",
+        "pattern": "Parser"
+      },
+      {
+        "ref_id": "turn6view1",
+        "pattern": "LoRA"
+      },
+      {
+        "ref_id": "turn8view0",
+        "pattern": "reciprocal"
+      },
+      {
+        "ref_id": "turn8view1",
+        "pattern": "VFX"
+      },
+      {
+        "ref_id": "turn4view0",
+        "pattern": "invalid"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "2d",
+    "cad",
+    "scene",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "official_venues",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

@@ -1,0 +1,48 @@
+{
+  "id": "02",
+  "started_at": "2026-12-07T20:04:00+00:00",
+  "recorded_at": "2026-12-07T20:04:01+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent CAD generation reconstruction constraint solver December 2026 COMICA"
+      },
+      {
+        "q": "agent articulated asset rig joint generation December 2026"
+      },
+      {
+        "q": "agent animation cutscene temporal scene December 7 2026"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://huggingface.co/papers/date/2026-12-07"
+      },
+      {
+        "ref_id": "https://openreview.net/group?id=ICLR.cc/2027/Conference"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn0view0",
+        "pattern": "Title:"
+      },
+      {
+        "ref_id": "turn0view1",
+        "pattern": "agent"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "cad",
+    "articulation",
+    "animation"
+  ],
+  "source_families": [
+    "arxiv",
+    "hugging_face",
+    "openreview"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}
