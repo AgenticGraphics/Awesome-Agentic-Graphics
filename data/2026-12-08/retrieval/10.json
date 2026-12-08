@@ -1,0 +1,73 @@
+{
+  "id": "10",
+  "started_at": "2026-12-08T20:03:31+00:00",
+  "recorded_at": "2026-12-08T20:03:32+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"agentic\" \"3D\" \"2026-12-08\""
+      },
+      {
+        "q": "\"RoboCodeVerse\" arxiv"
+      },
+      {
+        "q": "\"HoloCode\" \"revision\""
+      },
+      {
+        "q": "site:openreview.net \"graphics\" \"2026\" agentic generation"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://openreview.net/search?term=agentic%20graphics"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn7view0",
+        "pattern": "RoboCodeVerse"
+      },
+      {
+        "ref_id": "turn6view0",
+        "pattern": "cross-shot"
+      },
+      {
+        "ref_id": "turn3view2",
+        "pattern": "SFT followed"
+      },
+      {
+        "ref_id": "turn5view0",
+        "pattern": "Training"
+      },
+      {
+        "ref_id": "turn6view1",
+        "pattern": "Our pipeline"
+      },
+      {
+        "ref_id": "turn2view0",
+        "pattern": "Authors:"
+      },
+      {
+        "ref_id": "turn2view1",
+        "pattern": "Authors:"
+      },
+      {
+        "ref_id": "turn5view1",
+        "pattern": "Authors:"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "scene",
+    "object",
+    "articulation",
+    "harness",
+    "benchmark"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

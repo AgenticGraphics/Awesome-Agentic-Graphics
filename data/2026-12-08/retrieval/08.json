@@ -1,0 +1,60 @@
+{
+  "id": "08",
+  "started_at": "2026-12-08T20:03:14+00:00",
+  "recorded_at": "2026-12-08T20:03:16+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "graphics agent benchmark reconstruction \"December 2026\" arxiv"
+      },
+      {
+        "q": "\"agentic\" \"rigging\" \"December\" \"2026\""
+      },
+      {
+        "q": "\"agentic\" \"SVG\" \"Dec\" \"2026\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.RO/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.MM/new"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn6view0",
+        "pattern": "Omni-Director"
+      },
+      {
+        "ref_id": "turn6view1",
+        "pattern": "Abstract"
+      },
+      {
+        "ref_id": "turn6view1",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn3view2",
+        "pattern": "Refiner Agent"
+      },
+      {
+        "ref_id": "turn6view2",
+        "pattern": "visualization"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "benchmark",
+    "articulation",
+    "2d",
+    "scene"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

@@ -1,0 +1,59 @@
+{
+  "id": "04",
+  "started_at": "2026-12-08T20:02:26+00:00",
+  "recorded_at": "2026-12-08T20:02:27+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"VibeShaping\" arxiv"
+      },
+      {
+        "q": "\"RoboSimReady\" arxiv"
+      },
+      {
+        "q": "\"PlanSimArt\" arxiv"
+      },
+      {
+        "q": "\"LynnReal-Omni 2.0\" arxiv"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.08726"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.09051v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.11499v1"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn2view0",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn2view1",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn2view2",
+        "pattern": "StructSVG"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "scene",
+    "articulation",
+    "animation",
+    "simulation"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab",
+    "official_venues"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}
