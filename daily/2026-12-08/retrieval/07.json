@@ -1,0 +1,54 @@
+{
+  "id": "07",
+  "started_at": "2026-12-08T20:03:06+00:00",
+  "recorded_at": "2026-12-08T20:03:07+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"8 Dec 2026\" \"simulation\" \"agent\""
+      },
+      {
+        "q": "site:arxiv.org \"8 Dec 2026\" \"animation\""
+      },
+      {
+        "q": "site:arxiv.org \"8 Dec 2026\" \"revised\" \"3D\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.11071v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.11034"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.HC/new"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn5view1",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn5view0",
+        "pattern": "3.1"
+      },
+      {
+        "ref_id": "turn4view0",
+        "pattern": "agent"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "animation",
+    "simulation",
+    "object",
+    "articulation"
+  ],
+  "source_families": [
+    "arxiv"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

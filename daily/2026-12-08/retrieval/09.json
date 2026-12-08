@@ -1,0 +1,59 @@
+{
+  "id": "09",
+  "started_at": "2026-12-08T20:03:21+00:00",
+  "recorded_at": "2026-12-08T20:03:24+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"WoodCrafter\" project"
+      },
+      {
+        "q": "site:dl.acm.org \"agentic\" \"2026\" \"ShaderAgent\""
+      },
+      {
+        "q": "site:openaccess.thecvf.com \"agent\" \"graphics\" 2026"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://holocode3d.github.io/"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn6view0",
+        "pattern": "### 6.6"
+      },
+      {
+        "ref_id": "turn7view0",
+        "pattern": "simulation"
+      },
+      {
+        "ref_id": "turn7view1",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "turn1view0",
+        "pattern": "graphics"
+      },
+      {
+        "ref_id": "turn3view2",
+        "pattern": "### 3.3"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "object",
+    "scene",
+    "simulation",
+    "harness"
+  ],
+  "source_families": [
+    "official_venues",
+    "project_author_lab",
+    "openreview",
+    "arxiv"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

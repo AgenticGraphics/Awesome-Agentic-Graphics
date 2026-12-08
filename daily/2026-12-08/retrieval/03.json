@@ -1,0 +1,57 @@
+{
+  "id": "03",
+  "started_at": "2026-12-08T20:02:18+00:00",
+  "recorded_at": "2026-12-08T20:02:19+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agentic physics simulation effects graphics benchmark December 2026"
+      },
+      {
+        "q": "agentic graphics SIGGRAPH Asia 2026 WoodCrafter AIR HoloCode"
+      },
+      {
+        "q": "LLM graphics harness memory verifier rendering tools December 2026"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.09051"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.11499"
+      },
+      {
+        "ref_id": "https://sa2026.conference-schedule.org/presentation/?id=papers_2622&sess=sess149"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn0view0",
+        "pattern": "AIR"
+      },
+      {
+        "ref_id": "turn1view2",
+        "pattern": "3D"
+      },
+      {
+        "ref_id": "turn1view1",
+        "pattern": "agent"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "simulation",
+    "benchmark",
+    "harness",
+    "scene"
+  ],
+  "source_families": [
+    "arxiv",
+    "official_venues",
+    "project_author_lab",
+    "hugging_face"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

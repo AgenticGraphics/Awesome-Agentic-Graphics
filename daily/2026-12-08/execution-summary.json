@@ -1,0 +1,79 @@
+{
+  "target_date": "2026-12-08",
+  "timezone": "America/Chicago",
+  "as_of": "2026-12-08T14:01:20-06:00",
+  "window_start": "2026-12-08T00:00:00-06:00",
+  "window_end": "2026-12-08T14:01:20-06:00",
+  "snapshot_status": "bundled_snapshot_not_live_refreshed",
+  "bucket_counts": {
+    "same_day_new": 0,
+    "same_day_updates": 0,
+    "already_reported": 0,
+    "late_discovery": 5,
+    "date_unresolved": 0,
+    "unresolved": 12,
+    "excluded": 1
+  },
+  "discovery_counts": {
+    "new_to_us_catch_up": 5,
+    "previously_reported_event_reverified": 0,
+    "older_backlog_resolution": 0
+  },
+  "retrieval_counts": {
+    "search_batches": 10,
+    "search_queries": 33,
+    "primary_opens": 24,
+    "find_operations": 35,
+    "web_tool_invocations": 10
+  },
+  "retrieval_started_at": "2026-12-08T20:02:04+00:00",
+  "retrieval_ended_at": "2026-12-08T20:03:32+00:00",
+  "retrieval_wall_seconds": 88.0,
+  "sources": {
+    "arxiv": {
+      "status": "partial",
+      "limits": "Seven categories reached; selective listing/method passages and six canonical histories, not exhaustive enumeration."
+    },
+    "hugging_face": {
+      "status": "partial",
+      "limits": "Dated December 8 page blocked; main feed reached as discovery only, not publication-date authority."
+    },
+    "openreview": {
+      "status": "blocked",
+      "limits": "Search URL inaccessible on initial attempt and one retry; indexed search results did not verify a new event."
+    },
+    "official_venues": {
+      "status": "partial",
+      "limits": "StructSVG SIGGRAPH Asia presentation page reached; event schedule is not publication timing. ACM/CVF queries returned no fresh verified paper event."
+    },
+    "project_author_lab": {
+      "status": "partial",
+      "limits": "HoloCode project reached; other author/repository results remain discovery signals."
+    }
+  },
+  "primary_access_counts": {
+    "reached": 21,
+    "reached_loading_shell": 0,
+    "blocked": 3,
+    "unresolved_tool_response": 0
+  },
+  "finding": "No qualifying same-day Agentic Graphics paper was verified in the browsed source set. Coverage is bounded by the documented queries, selected excerpts and access failures. Five retained papers have newly verified seven-day catch-up submissions; one additional candidate is excluded on abstract-level scope evidence.",
+  "limits": [
+    "December 8 covers 00:00:00 through the actual start time 14:01:20 America/Chicago. Later retrieval does not extend event eligibility.",
+    "One live pass reached 10 search batches and 24 primary-open attempts in 88 seconds, below the six-minute allowance; no padding. Selected excerpts do not establish recall.",
+    "All seven arXiv category surfaces were reached but only selected passages were inspected. Announcement dates are not submission dates. Exact-date searches returned no qualifying result.",
+    "The dated Hugging Face page failed; its main feed was reached. OpenReview search failed twice. Official venue and project pages were reached; complete proceedings were not inspected.",
+    "Five retained catch-up submissions, one provisional abstract-level exclusion, and unchecked leads remain separate. Prior reports and website history are identity/event context, never fresh evidence.",
+    "Frozen October 15 snapshot retained. Tools labels remain provisional; memory wording caveat retained. Model names and offline metrics do not establish adaptation or an in-loop verifier."
+  ],
+  "pending_queue": 41,
+  "audit_passed": true,
+  "shared_validation": "shared-validation/validation.json",
+  "publication": "Reviewed local CLI skill run, synchronized to GitHub and the website by the authorized publishing workflow.",
+  "completed_at": "2026-12-08T20:06:25.764588+00:00",
+  "event_comparison_location": "run.json event_comparison; report.md Execution and event comparison",
+  "execution_started_at_local": "2026-12-08T14:01:20-06:00",
+  "known_identity_signals_not_reverified": 6,
+  "previously_reported_events_reverified": 0,
+  "retrieval_budget_note": "Search/open caps reached before the six-minute time ceiling; actual elapsed time is reported, not padded."
+}
