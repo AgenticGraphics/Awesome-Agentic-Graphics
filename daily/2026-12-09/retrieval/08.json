@@ -1,0 +1,57 @@
+{
+  "id": "08",
+  "started_at": "2026-12-09T20:02:06+00:00",
+  "recorded_at": "2026-12-09T20:02:07+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agentic graphics CAD Blender SVG new paper December 2026 benchmark"
+      },
+      {
+        "q": "\"WorldRehearsal\""
+      },
+      {
+        "q": "\"Twin-in-the-Loop\""
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn5view2",
+        "pattern": "port"
+      },
+      {
+        "ref_id": "turn5view0",
+        "pattern": "3.1"
+      },
+      {
+        "ref_id": "turn5view1",
+        "pattern": "3.1"
+      },
+      {
+        "ref_id": "turn6view0",
+        "pattern": "critique"
+      },
+      {
+        "ref_id": "turn4view0",
+        "pattern": "training"
+      },
+      {
+        "ref_id": "turn4view1",
+        "pattern": "3.2"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "cad",
+    "object",
+    "2d",
+    "benchmark",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

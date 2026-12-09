@@ -1,0 +1,66 @@
+{
+  "id": "10",
+  "started_at": "2026-12-09T20:02:21+00:00",
+  "recorded_at": "2026-12-09T20:02:23+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"Programmatic Discovery of Physical Dynamics\""
+      },
+      {
+        "q": "site:openai.com Mazda Astra engineering December 2026"
+      },
+      {
+        "q": "site:arxiv.org \"agent\" \"SVG\" \"Dec 2026\" revision"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn5view0",
+        "pattern": "refinement loop"
+      },
+      {
+        "ref_id": "turn5view0",
+        "pattern": "code"
+      },
+      {
+        "ref_id": "turn4view1",
+        "pattern": "VLM"
+      },
+      {
+        "ref_id": "turn4view1",
+        "pattern": "uncertain"
+      },
+      {
+        "ref_id": "turn5view2",
+        "pattern": "single-pass"
+      },
+      {
+        "ref_id": "turn4view0",
+        "pattern": "LLM"
+      },
+      {
+        "ref_id": "turn6view1",
+        "pattern": "Description"
+      },
+      {
+        "ref_id": "turn1view3",
+        "pattern": "PaperAvocado"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "simulation",
+    "cad",
+    "2d",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab",
+    "official_venues",
+    "hugging_face"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}
