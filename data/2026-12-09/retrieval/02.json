@@ -1,0 +1,56 @@
+{
+  "id": "02",
+  "started_at": "2026-12-09T20:01:16+00:00",
+  "recorded_at": "2026-12-09T20:01:18+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org agent simulation articulated asset \"Dec\" \"2026\""
+      },
+      {
+        "q": "agent animation motion video authoring December 2026 InterPlay"
+      },
+      {
+        "q": "site:openreview.net graphics agent tool benchmark 2026"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.AI/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.RO/new"
+      },
+      {
+        "ref_id": "https://openreview.net/search?term=graphics%20agent"
+      },
+      {
+        "ref_id": "https://huggingface.co/papers"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn0view0",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "turn0view1",
+        "pattern": "agent"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "articulation",
+    "simulation",
+    "animation",
+    "benchmark",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview",
+    "hugging_face"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

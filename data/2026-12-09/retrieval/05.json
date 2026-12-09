@@ -1,0 +1,64 @@
+{
+  "id": "05",
+  "started_at": "2026-12-09T20:01:43+00:00",
+  "recorded_at": "2026-12-09T20:01:44+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"Twin-in-the-Loop\" \"WorldRehearsal\""
+      },
+      {
+        "q": "\"agent\" \"graphics\" \"December 9, 2026\""
+      },
+      {
+        "q": "\"RoboSimReady\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.13701v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.13168v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.00957"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn3view0",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn3view1",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn3view2",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn1view0",
+        "pattern": "graphics"
+      },
+      {
+        "ref_id": "turn1view3",
+        "pattern": "Twin"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "scene",
+    "harness",
+    "simulation",
+    "benchmark"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab",
+    "hugging_face"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

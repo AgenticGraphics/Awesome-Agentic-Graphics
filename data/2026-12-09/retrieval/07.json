@@ -1,0 +1,64 @@
+{
+  "id": "07",
+  "started_at": "2026-12-09T20:01:59+00:00",
+  "recorded_at": "2026-12-09T20:02:00+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:openaccess.thecvf.com 2026 agent graphics generation"
+      },
+      {
+        "q": "site:dl.acm.org \"StructSVG\""
+      },
+      {
+        "q": "\"VIGA\" \"December 2026\" graphics"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.00957v1"
+      },
+      {
+        "ref_id": "https://sa2026.conference-schedule.org/presentation/?id=papers_2622&sess=sess149"
+      },
+      {
+        "ref_id": "https://genintel.github.io/InterPlay/"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn4view0",
+        "pattern": "Abstract"
+      },
+      {
+        "ref_id": "turn4view1",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "turn5view0",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "turn5view1",
+        "pattern": "refinement"
+      },
+      {
+        "ref_id": "turn5view2",
+        "pattern": "Abstract"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "2d",
+    "object",
+    "benchmark",
+    "harness"
+  ],
+  "source_families": [
+    "official_venues",
+    "project_author_lab",
+    "arxiv"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

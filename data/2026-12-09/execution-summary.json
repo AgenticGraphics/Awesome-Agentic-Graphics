@@ -1,0 +1,79 @@
+{
+  "target_date": "2026-12-09",
+  "timezone": "America/Chicago",
+  "as_of": "2026-12-09T14:00:21-06:00",
+  "window_start": "2026-12-09T00:00:00-06:00",
+  "window_end": "2026-12-09T14:00:21-06:00",
+  "snapshot_status": "bundled_snapshot_not_live_refreshed",
+  "bucket_counts": {
+    "same_day_new": 0,
+    "same_day_updates": 0,
+    "already_reported": 0,
+    "late_discovery": 6,
+    "date_unresolved": 0,
+    "unresolved": 12,
+    "excluded": 0
+  },
+  "discovery_counts": {
+    "new_to_us_catch_up": 5,
+    "previously_reported_event_reverified": 0,
+    "older_backlog_resolution": 1
+  },
+  "retrieval_counts": {
+    "search_batches": 10,
+    "search_queries": 29,
+    "primary_opens": 24,
+    "find_operations": 44,
+    "web_tool_invocations": 10
+  },
+  "retrieval_started_at": "2026-12-09T20:01:09+00:00",
+  "retrieval_ended_at": "2026-12-09T20:02:23+00:00",
+  "retrieval_wall_seconds": 74.0,
+  "sources": {
+    "arxiv": {
+      "status": "partial",
+      "limits": "Seven category surfaces and six canonical histories reached; selected method passages only, with CV listing truncation and no exhaustive enumeration."
+    },
+    "hugging_face": {
+      "status": "partial",
+      "limits": "December 9 daily URL blocked; root feed reached, with selected finds only. Curation dates are not paper events."
+    },
+    "openreview": {
+      "status": "blocked",
+      "limits": "Search URL failed; domain searches returned older submissions. No new primary event verified."
+    },
+    "official_venues": {
+      "status": "partial",
+      "limits": "SIGGRAPH Asia StructSVG presentation reached; official CVF and ACM queries performed. Presentation time is not publication time; proceedings not exhaustively checked."
+    },
+    "project_author_lab": {
+      "status": "partial",
+      "limits": "InterPlay official project reached. AutoSim and Mazda signals retained pending further primary history/research-identity verification."
+    }
+  },
+  "primary_access_counts": {
+    "reached": 22,
+    "reached_loading_shell": 0,
+    "blocked": 2,
+    "unresolved_tool_response": 0
+  },
+  "finding": "No qualifying same-day Agentic Graphics paper was verified in the browsed source set. Coverage is limited to documented queries, selected primary passages and access failures. Five newly verified papers belong to seven-day catch-up; RoboSimReady is an older-backlog resolution. No newly checked event matched supplied prior history.",
+  "limits": [
+    "December 9 covers midnight through 14:00:21 America/Chicago, the actual execution start. Later retrieval does not extend event eligibility.",
+    "One live retrieval pass reached 10 search batches and 24 attempted primary opens in 74 seconds, below the six-minute allowance; no padding. Partial excerpts and indexing delays limit recall.",
+    "All seven arXiv category surfaces were reached and selectively inspected; CV recent exposed only the first 50 of 221 entries for December 9. Listing announcements are not submission dates.",
+    "The dated Hugging Face page and OpenReview search URL were inaccessible. The HF main feed, official venue and project pages were reached. Venue schedules and dated company blogs do not establish paper publication events.",
+    "Six candidates were freshly screened. Five are seven-day catch-up, one is older backlog. Additional plausible leads remain pending; prior unresolved items and exclusions retain historical provenance without fresh verification.",
+    "Frozen October 15 snapshot retained. Tools labels are provisional; the source memory wording remains inconsistent. Offline metrics and model names were not used to infer in-loop verifiers or adaptation."
+  ],
+  "pending_queue": 43,
+  "audit_passed": true,
+  "shared_validation": "shared-validation/validation.json",
+  "publication": "Reviewed local CLI skill run, synchronized to GitHub and the website by the authorized publishing workflow.",
+  "completed_at": "2026-12-09T20:05:28.857327+00:00",
+  "event_comparison_location": "run.json event_comparison; report.md Execution and event comparison",
+  "execution_started_at_local": "2026-12-09T14:00:21-06:00",
+  "known_identity_signals_not_reverified": 6,
+  "previously_reported_events_reverified": 0,
+  "retrieval_budget_note": "Search/open caps reached before the six-minute time ceiling; actual elapsed time is reported, not padded."
+}
