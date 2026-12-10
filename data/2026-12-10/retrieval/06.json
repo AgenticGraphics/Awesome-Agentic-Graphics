@@ -1,0 +1,56 @@
+{
+  "id": "06",
+  "started_at": "2026-12-10T20:01:29+00:00",
+  "recorded_at": "2026-12-10T20:01:30+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agentic physics simulation authoring particle effects recent December 2026"
+      },
+      {
+        "q": "agent harness graphics benchmark \"2026-12-10\""
+      },
+      {
+        "q": "site:sa2026.conference-schedule.org \"agent\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.14084v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.11499v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.13330v1"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn4view0",
+        "pattern": "4.1"
+      },
+      {
+        "ref_id": "turn4view1",
+        "pattern": "A.3.2"
+      },
+      {
+        "ref_id": "turn4view2",
+        "pattern": "Submission history"
+      }
+    ],
+    "response_length": "long"
+  },
+  "source_families": [
+    "arxiv",
+    "official_venues"
+  ],
+  "query_families": [
+    "simulation",
+    "animation",
+    "articulation",
+    "harness",
+    "benchmark"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

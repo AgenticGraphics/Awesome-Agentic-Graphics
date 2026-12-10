@@ -1,0 +1,67 @@
+{
+  "id": "08",
+  "started_at": "2026-12-10T20:01:48+00:00",
+  "recorded_at": "2026-12-10T20:01:49+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"Dec 10\" \"2026\" \"scene\" \"agentic\""
+      },
+      {
+        "q": "\"Articraft\" \"December 2026\" revision"
+      },
+      {
+        "q": "\"ManimAgent\" \"December 2026\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://kevinxu02.github.io/real2sim-indoor-site/aha3d/"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn6view2",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn5view0",
+        "pattern": "3.1"
+      },
+      {
+        "ref_id": "turn5view0",
+        "pattern": "accept"
+      },
+      {
+        "ref_id": "turn5view2",
+        "pattern": "OrchestratorAgent"
+      },
+      {
+        "ref_id": "turn5view2",
+        "pattern": "Reliability loop"
+      },
+      {
+        "ref_id": "turn6view0",
+        "pattern": "paper"
+      },
+      {
+        "ref_id": "turn6view1",
+        "pattern": "Description"
+      }
+    ],
+    "response_length": "long"
+  },
+  "source_families": [
+    "arxiv",
+    "project_author_lab",
+    "official_venues"
+  ],
+  "query_families": [
+    "scene",
+    "articulation",
+    "animation",
+    "2d",
+    "harness"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

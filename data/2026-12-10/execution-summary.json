@@ -1,0 +1,82 @@
+{
+  "target_date": "2026-12-10",
+  "timezone": "America/Chicago",
+  "as_of": "2026-12-10T14:00:12-06:00",
+  "window_start": "2026-12-10T00:00:00-06:00",
+  "window_end": "2026-12-10T14:00:12-06:00",
+  "snapshot_status": "bundled_snapshot_not_live_refreshed",
+  "bucket_counts": {
+    "same_day_new": 0,
+    "same_day_updates": 0,
+    "already_reported": 1,
+    "late_discovery": 5,
+    "date_unresolved": 0,
+    "unresolved": 13,
+    "excluded": 0
+  },
+  "discovery_counts": {
+    "new_to_us_catch_up": 5,
+    "previously_reported_event_reverified": 1,
+    "older_backlog_resolution": 0
+  },
+  "retrieval_counts": {
+    "search_batches": 10,
+    "search_queries": 30,
+    "primary_opens": 24,
+    "find_operations": 45,
+    "web_tool_invocations": 10
+  },
+  "retrieval_started_at": "2026-12-10T20:00:48+00:00",
+  "retrieval_ended_at": "2026-12-10T20:02:05+00:00",
+  "retrieval_wall_seconds": 77.0,
+  "sources": {
+    "arxiv": {
+      "status": "partial",
+      "limits": "Seven category surfaces reached; selected excerpts only. CV recent exposed first 50 of 243 target-date announcements. Submission histories checked for six candidates; announcement dates are not event dates."
+    },
+    "hugging_face": {
+      "status": "partial",
+      "limits": "Dated daily URL blocked. Main feed reached and dated Dec 10; selected excerpts/search results only, not exhaustive feed screening. Curation dates do not establish paper events."
+    },
+    "openreview": {
+      "status": "partial",
+      "limits": "Search URL blocked; site search returned older PDF excerpts. No fresh forum history verified."
+    },
+    "official_venues": {
+      "status": "partial",
+      "limits": "StructSVG presentation and CVF searches reached; proceedings not enumerated. Presentation dates are not publication dates."
+    },
+    "project_author_lab": {
+      "status": "partial",
+      "limits": "Qwen-SVG repository reached; AHa-3D project returned a JavaScript loading shell. Repository activity does not date a paper."
+    }
+  },
+  "primary_access_counts": {
+    "reached": 21,
+    "reached_loading_shell": 1,
+    "blocked": 2,
+    "unresolved_tool_response": 0
+  },
+  "finding": "No qualifying same-day Agentic Graphics paper was verified in the browsed source set. Coverage is bounded and incomplete. Four newly encountered papers and one newly verified revision belong to seven-day catch-up; HoloCode and RoboCodeVerse v1 are known events.",
+  "limits": [
+    "December 10 covers 00:00:00 through 14:00:12 CST, the actual start time; retrieval does not extend event eligibility.",
+    "One live pass reached 10 search batches, 30 queries and 24 primary-open attempts in 77 seconds; the six-minute allowance was not padded. Selected excerpts and indexing delays limit recall.",
+    "All nine query families and five source families were attempted. All seven arXiv category pages were reached; CV recent displayed only the first 50 of 243 target-date entries.",
+    "Dated HF and OpenReview search pages were inaccessible. HF main feed and official venue/repository pages were reached; AHa-3D project exposed only a loading shell.",
+    "Six papers were freshly screened plus one unresolved repository signal. Five records contain new-to-us seven-day events; HoloCode and RoboCodeVerse v1 were previously reported. Further plausible leads remain queued.",
+    "Frozen October 15 snapshot retained; Tools labels are provisional and source memory wording is inconsistent. Offline evaluation does not establish an in-loop verifier."
+  ],
+  "pending_queue": 52,
+  "audit_passed": true,
+  "shared_validation": "shared-validation/validation.json",
+  "publication": "Reviewed local CLI skill run, synchronized to GitHub and the website by the authorized publishing workflow.",
+  "completed_at": "2026-12-10T20:04:45.365270+00:00",
+  "historical_exclusions_preserved_not_rechecked": 19,
+  "fresh_screened": 7,
+  "bucket_semantics": "The portable helper keeps earlier known events in late_discovery; discovery_counts and event_comparison separate known events from five new-to-us catch-up records.",
+  "event_comparison_location": "run.json event_comparison; report.md Execution and event comparison",
+  "execution_started_at_local": "2026-12-10T14:00:12-06:00",
+  "known_identity_signals_not_reverified": 4,
+  "previously_reported_events_reverified": 2,
+  "retrieval_budget_note": "Search/open caps reached before the six-minute time ceiling; actual elapsed time is reported, not padded."
+}
