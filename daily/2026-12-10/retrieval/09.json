@@ -1,0 +1,65 @@
+{
+  "id": "09",
+  "started_at": "2026-12-10T20:01:55+00:00",
+  "recorded_at": "2026-12-10T20:01:56+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"agentic\" \"graphics\" \"December 10, 2026\""
+      },
+      {
+        "q": "\"CAD\" \"agent\" \"Dec 2026\" site:arxiv.org/abs"
+      },
+      {
+        "q": "\"animation\" \"agent\" \"Dec 2026\" site:arxiv.org/abs"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn5view0",
+        "pattern": "## 3"
+      },
+      {
+        "ref_id": "turn5view0",
+        "pattern": "optimiz"
+      },
+      {
+        "ref_id": "turn4view0",
+        "pattern": "agent accepts"
+      },
+      {
+        "ref_id": "turn4view1",
+        "pattern": "Default harness"
+      },
+      {
+        "ref_id": "turn5view1",
+        "pattern": "3.2"
+      },
+      {
+        "ref_id": "turn6view2",
+        "pattern": "Abstract:"
+      },
+      {
+        "ref_id": "turn1view3",
+        "pattern": "AHa"
+      },
+      {
+        "ref_id": "turn0view1",
+        "pattern": "Showing"
+      }
+    ],
+    "response_length": "long"
+  },
+  "source_families": [
+    "arxiv",
+    "hugging_face"
+  ],
+  "query_families": [
+    "object",
+    "cad",
+    "animation",
+    "harness",
+    "benchmark"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

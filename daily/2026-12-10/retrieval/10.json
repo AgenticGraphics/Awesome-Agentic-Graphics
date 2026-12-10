@@ -1,0 +1,66 @@
+{
+  "id": "10",
+  "started_at": "2026-12-10T20:02:03+00:00",
+  "recorded_at": "2026-12-10T20:02:05+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"agentic\" \"10 Dec 2026\" revision"
+      },
+      {
+        "q": "site:huggingface.co/papers/date/2026-12-10 graphics CAD agent"
+      },
+      {
+        "q": "\"Program2Video\" \"Programmatic Discovery of Physical Dynamics\""
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn5view0",
+        "pattern": "coordinator"
+      },
+      {
+        "ref_id": "turn5view0",
+        "pattern": "gradient"
+      },
+      {
+        "ref_id": "turn4view0",
+        "pattern": "frozen"
+      },
+      {
+        "ref_id": "turn4view1",
+        "pattern": "Task."
+      },
+      {
+        "ref_id": "turn5view1",
+        "pattern": "GRPO"
+      },
+      {
+        "ref_id": "turn5view2",
+        "pattern": "truncation"
+      },
+      {
+        "ref_id": "turn1view3",
+        "pattern": "Dec 10"
+      },
+      {
+        "ref_id": "turn6view0",
+        "pattern": "agent"
+      }
+    ],
+    "response_length": "long"
+  },
+  "source_families": [
+    "arxiv",
+    "hugging_face",
+    "project_author_lab"
+  ],
+  "query_families": [
+    "2d",
+    "simulation",
+    "animation",
+    "harness",
+    "benchmark"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

@@ -1,0 +1,65 @@
+{
+  "id": "07",
+  "started_at": "2026-12-10T20:01:39+00:00",
+  "recorded_at": "2026-12-10T20:01:40+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:sa2026.conference-schedule.org \"StructSVG\""
+      },
+      {
+        "q": "site:openaccess.thecvf.com 2026 agentic CAD reconstruction"
+      },
+      {
+        "q": "site:github.com agentic graphics \"2026-12-10\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://github.com/QwenLM/Qwen-SVG"
+      },
+      {
+        "ref_id": "https://sa2026.conference-schedule.org/presentation/?id=papers_2622&sess=sess149"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.10470"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn4view0",
+        "pattern": "Initialization."
+      },
+      {
+        "ref_id": "turn4view1",
+        "pattern": "All reported runs"
+      },
+      {
+        "ref_id": "turn5view0",
+        "pattern": "tool"
+      },
+      {
+        "ref_id": "turn5view1",
+        "pattern": "Refiner Agent"
+      },
+      {
+        "ref_id": "turn5view2",
+        "pattern": "four gates"
+      }
+    ],
+    "response_length": "long"
+  },
+  "source_families": [
+    "project_author_lab",
+    "official_venues",
+    "arxiv"
+  ],
+  "query_families": [
+    "2d",
+    "cad",
+    "scene",
+    "articulation",
+    "harness"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

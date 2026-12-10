@@ -1,0 +1,55 @@
+{
+  "id": "05",
+  "started_at": "2026-12-10T20:01:21+00:00",
+  "recorded_at": "2026-12-10T20:01:22+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"10 Dec 2026\" \"CAD\""
+      },
+      {
+        "q": "site:arxiv.org \"10 Dec 2026\" \"animation\" \"agent\""
+      },
+      {
+        "q": "site:openreview.net \"2026\" \"agentic\" \"graphics\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.15487v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.15179v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.13330"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn3view0",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn3view1",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn3view2",
+        "pattern": "Submission history"
+      }
+    ],
+    "response_length": "long"
+  },
+  "source_families": [
+    "arxiv",
+    "openreview"
+  ],
+  "query_families": [
+    "cad",
+    "animation",
+    "benchmark",
+    "harness"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

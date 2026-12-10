@@ -1,0 +1,66 @@
+{
+  "id": "04",
+  "started_at": "2026-12-10T20:01:11+00:00",
+  "recorded_at": "2026-12-10T20:01:14+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"agent\" \"10 Dec 2026\" Blender CAD SVG"
+      },
+      {
+        "q": "\"AHa-3D\""
+      },
+      {
+        "q": "\"Execution-Verified Multiagent Pipelines\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.15487"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.14084"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.11499"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "turn2view3",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "turn2view0",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "turn2view1",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "turn2view2",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "turn1view3",
+        "pattern": "###"
+      }
+    ],
+    "response_length": "long"
+  },
+  "source_families": [
+    "arxiv",
+    "project_author_lab",
+    "hugging_face"
+  ],
+  "query_families": [
+    "2d",
+    "cad",
+    "object",
+    "scene",
+    "harness",
+    "benchmark"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}
