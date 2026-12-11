@@ -1,0 +1,60 @@
+{
+  "id": "07",
+  "started_at": "2026-12-11T20:01:58+00:00",
+  "recorded_at": "2026-12-11T20:02:00+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent 3D object procedural modeling Blender material latest arxiv"
+      },
+      {
+        "q": "agent animation cutscene temporal world cinematography December 2026"
+      },
+      {
+        "q": "site:openaccess.thecvf.com \"agent\" \"CAD\" 2026"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.14831v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.11280v2"
+      },
+      {
+        "ref_id": "https://siga26.agentic-graphics.com/"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.14831",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.11280",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.16979v1",
+        "pattern": "The agent"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17010v1",
+        "pattern": "### 3.2"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "object",
+    "animation",
+    "cad",
+    "simulation"
+  ],
+  "source_families": [
+    "arxiv",
+    "official_venues",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

@@ -1,0 +1,61 @@
+{
+  "id": "08",
+  "started_at": "2026-12-11T20:02:07+00:00",
+  "recorded_at": "2026-12-11T20:02:08+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org graphics agent \"11 December 2026\""
+      },
+      {
+        "q": "site:openreview.net agent procedural scene generation 2026"
+      },
+      {
+        "q": "agent CAD program repair manufacturing visual feedback"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.11844"
+      },
+      {
+        "ref_id": "https://github.com/OpenDCAI/Coding2Anything"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.17346"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.16979v1",
+        "pattern": "persistent"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17010v1",
+        "pattern": "feasibility"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.14831v1",
+        "pattern": "revision"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.11280v2",
+        "pattern": "AutoSim"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "cad",
+    "scene",
+    "2d",
+    "harness",
+    "simulation"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

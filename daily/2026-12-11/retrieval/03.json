@@ -1,0 +1,62 @@
+{
+  "id": "03",
+  "started_at": "2026-12-11T20:01:26+00:00",
+  "recorded_at": "2026-12-11T20:01:27+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:openreview.net agent graphics SVG CAD 2026"
+      },
+      {
+        "q": "site:sa2026.conference-schedule.org agent graphics"
+      },
+      {
+        "q": "\"Coding2Anything\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.MM/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/eess.IV/new"
+      },
+      {
+        "ref_id": "https://openreview.net/search?term=agentic%20graphics"
+      },
+      {
+        "ref_id": "https://huggingface.co/papers"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.AI/new",
+        "pattern": "graphics"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.HC/new",
+        "pattern": "visual"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.RO/new",
+        "pattern": "generation"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "2d",
+    "object",
+    "cad",
+    "scene",
+    "benchmark",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "hugging_face",
+    "openreview",
+    "official_venues"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

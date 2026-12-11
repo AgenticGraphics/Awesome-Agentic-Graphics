@@ -1,0 +1,66 @@
+{
+  "id": "09",
+  "started_at": "2026-12-11T20:02:16+00:00",
+  "recorded_at": "2026-12-11T20:02:17+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent graphics memory replanning tools December 2026"
+      },
+      {
+        "q": "\"Unified Agentic 3D and 4D Content Creation\""
+      },
+      {
+        "q": "site:openreview.net \"agentic\" \"graphics\" December"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.17346v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2611.38609"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.11844",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.17346",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.16979v1",
+        "pattern": "runtime"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17010v1",
+        "pattern": "agent-directed"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.14831v1",
+        "pattern": "BAS"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.11280v2",
+        "pattern": "### 3.1"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "harness",
+    "animation",
+    "scene",
+    "object",
+    "simulation"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

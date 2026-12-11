@@ -1,0 +1,52 @@
+{
+  "id": "11",
+  "started_at": "2026-12-11T20:02:37+00:00",
+  "recorded_at": "2026-12-11T20:02:38+00:00",
+  "request": {
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.17346v1",
+        "pattern": "We propose"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17346v1",
+        "pattern": "program"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.16979v1",
+        "pattern": "critic"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.11280v2",
+        "pattern": "knowledge base"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.14831v1",
+        "pattern": "## 3"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.14831",
+        "pattern": "Authors:"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.11280",
+        "pattern": "Authors:"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.17346",
+        "pattern": "Authors:"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "2d",
+    "object",
+    "simulation",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}
