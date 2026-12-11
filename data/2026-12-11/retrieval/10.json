@@ -1,0 +1,66 @@
+{
+  "id": "10",
+  "started_at": "2026-12-11T20:02:27+00:00",
+  "recorded_at": "2026-12-11T20:02:29+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:huggingface.co/papers \"Dec 11\" \"2026\" graphics"
+      },
+      {
+        "q": "site:arxiv.org agent rendering CAD SVG \"11 Dec 2026\""
+      },
+      {
+        "q": "site:sa2026.conference-schedule.org \"agent\" \"simulation\""
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/abs/2611.38609",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2611.38609",
+        "pattern": "Abstract"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.11844",
+        "pattern": "Abstract"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17346v1",
+        "pattern": "Abstract"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.16979v1",
+        "pattern": "policy"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17010v1",
+        "pattern": "diagnostics"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.14831v1",
+        "pattern": "coordinator"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.11280v2",
+        "pattern": "archive"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "2d",
+    "cad",
+    "simulation",
+    "harness",
+    "animation"
+  ],
+  "source_families": [
+    "arxiv",
+    "hugging_face",
+    "official_venues"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

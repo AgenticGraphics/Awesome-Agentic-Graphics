@@ -1,0 +1,56 @@
+{
+  "id": "04",
+  "started_at": "2026-12-11T20:01:36+00:00",
+  "recorded_at": "2026-12-11T20:01:38+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"agent\" \"11 Dec 2026\" graphics"
+      },
+      {
+        "q": "site:arxiv.org \"Agentic Design of Architectural Brick Models\""
+      },
+      {
+        "q": "site:openreview.net \"SOLA\" \"animated\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.16979"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.17010"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.MM/new",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/eess.IV/new",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "https://huggingface.co/papers",
+        "pattern": "Dec 11"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.CV/recent",
+        "pattern": "Total"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "2d",
+    "animation",
+    "object"
+  ],
+  "source_families": [
+    "arxiv",
+    "hugging_face",
+    "openreview"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

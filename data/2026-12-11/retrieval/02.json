@@ -1,0 +1,51 @@
+{
+  "id": "02",
+  "started_at": "2026-12-11T20:01:18+00:00",
+  "recorded_at": "2026-12-11T20:01:19+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent SVG diagram slide poster \"2026-12-11\""
+      },
+      {
+        "q": "agent CAD geometry \"December 2026\" new paper"
+      },
+      {
+        "q": "agent graphics benchmark tool feedback program synthesis recent"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.AI/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.HC/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.RO/new"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.GR/new",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.CV/recent",
+        "pattern": "agent"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "2d",
+    "cad",
+    "benchmark",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

@@ -1,0 +1,48 @@
+{
+  "id": "05",
+  "started_at": "2026-12-11T20:01:43+00:00",
+  "recorded_at": "2026-12-11T20:01:44+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent articulated joint asset generation \"2026-12-11\""
+      },
+      {
+        "q": "agent particle physics simulation \"December 11\" 2026"
+      },
+      {
+        "q": "\"BlenderGym\" \"2026\" \"December\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.16979v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17010v1"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.16979",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.17010",
+        "pattern": "Submission history"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "articulation",
+    "simulation",
+    "benchmark",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

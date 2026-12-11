@@ -1,0 +1,51 @@
+{
+  "id": "06",
+  "started_at": "2026-12-11T20:01:50+00:00",
+  "recorded_at": "2026-12-11T20:01:52+00:00",
+  "request": {
+    "search_query": [
+      {
+        "q": "agent SVG poster scientific figure \"December 2026\" FigArchitect"
+      },
+      {
+        "q": "agent scene reconstruction BIM \"2026-12-11\""
+      },
+      {
+        "q": "site:openreview.net \"graphics\" \"2027\" agent"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.14831"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.11280"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.16979v1",
+        "pattern": "3.2"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17010v1",
+        "pattern": "3.1"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.GR/new",
+        "pattern": "Title:"
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_families": [
+    "2d",
+    "scene",
+    "harness"
+  ],
+  "source_families": [
+    "arxiv",
+    "openreview"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}
