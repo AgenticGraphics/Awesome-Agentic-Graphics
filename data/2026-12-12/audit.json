@@ -1,0 +1,417 @@
+{
+  "passed": true,
+  "errors": [],
+  "validation_scope": "Structural/date/label checks only; primary evidence truth and retrieval recall require agent review.",
+  "primary_date_audit": {
+    "passed": true,
+    "checks": [
+      {
+        "arxiv": "2612.17240",
+        "version": "v1",
+        "raw_source_value": "Thu, 10 Dec 2026 18:20:54 UTC",
+        "utc": "2026-12-10T18:20:54+00:00",
+        "chicago": "2026-12-10T12:20:54-06:00",
+        "journal": "retrieval/05.json",
+        "raw_primary_history_match": true,
+        "at_or_before_as_of": true
+      },
+      {
+        "arxiv": "2612.10313",
+        "version": "v1",
+        "raw_source_value": "Mon, 7 Dec 2026 04:27:57 UTC",
+        "utc": "2026-12-07T04:27:57+00:00",
+        "chicago": "2026-12-06T22:27:57-06:00",
+        "journal": "retrieval/07.json",
+        "raw_primary_history_match": true,
+        "at_or_before_as_of": true
+      },
+      {
+        "arxiv": "2612.17336",
+        "version": "v1",
+        "raw_source_value": "Thu, 10 Dec 2026 18:59:33 UTC",
+        "utc": "2026-12-10T18:59:33+00:00",
+        "chicago": "2026-12-10T12:59:33-06:00",
+        "journal": "retrieval/09.json",
+        "raw_primary_history_match": true,
+        "at_or_before_as_of": true
+      },
+      {
+        "arxiv": "2612.15910",
+        "version": "v1",
+        "raw_source_value": "Wed, 9 Dec 2026 23:44:46 UTC",
+        "utc": "2026-12-09T23:44:46+00:00",
+        "chicago": "2026-12-09T17:44:46-06:00",
+        "journal": "retrieval/06.json",
+        "raw_primary_history_match": true,
+        "at_or_before_as_of": true
+      },
+      {
+        "arxiv": "2612.17181",
+        "version": "v1",
+        "raw_source_value": "Thu, 10 Dec 2026 17:42:03 UTC",
+        "utc": "2026-12-10T17:42:03+00:00",
+        "chicago": "2026-12-10T11:42:03-06:00",
+        "journal": "retrieval/08.json",
+        "raw_primary_history_match": true,
+        "at_or_before_as_of": true
+      },
+      {
+        "arxiv": "2612.17174",
+        "version": "v1",
+        "raw_source_value": "Thu, 10 Dec 2026 17:38:29 UTC",
+        "utc": "2026-12-10T17:38:29+00:00",
+        "chicago": "2026-12-10T11:38:29-06:00",
+        "journal": "retrieval/08.json",
+        "raw_primary_history_match": true,
+        "at_or_before_as_of": true
+      }
+    ]
+  },
+  "ledger_count_audit": {
+    "passed": true,
+    "actual": {
+      "search_batches": 10,
+      "search_queries": 30,
+      "primary_opens": 24,
+      "find_operations": 45,
+      "web_tool_invocations": 11
+    }
+  },
+  "screening_cap_audit": {
+    "passed": true,
+    "fresh_screened": 6
+  },
+  "history_audit": {
+    "passed": true,
+    "files": [
+      {
+        "path": "daily/2026-11-02/run.json",
+        "sha256": "c0ef7037dca0e71224c510b51bd19654810b38a5a86d54431cd7a917ef9fe470",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-03/run.json",
+        "sha256": "9f0df82322cb0a9ac64042c35a3be4dd8439a1b3e5fc50bee0c84679809f530a",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-04/run.json",
+        "sha256": "b302b704c80e9787d13bac6a13a6fe87050311d71f382c1474caea795d76d473",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-05/run.json",
+        "sha256": "08a59aeef6a5baf00e01e580aeecad2ece2c2618d15830fd15bec5f15160037c",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-06/run.json",
+        "sha256": "a4020ccc8d82e186ad9289ccfc33867d3f6682843824e9e8bf200a7d03940d1a",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-09/run.json",
+        "sha256": "6d9d08e6375a5e276920ab72f2bfa107dbdef8983dbeebab2759b220bd40dd1b",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-10/run.json",
+        "sha256": "2fc5a44ef2f0cf531fcc4f9d8b2638077ca4589b52420a3ce9b6ed271e6b256c",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-11/run.json",
+        "sha256": "bb96e18c91be4bf519aa8ee58b407fb74f177af2e99913cde690111a4ca2bb3a",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-12/run.json",
+        "sha256": "6f5847b1250ba3512192ff71392478817545800d5103730c33c77d62cdb745d2",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-13/run.json",
+        "sha256": "b680f48438a0283c3731e5a82152f0da01022d5bf22b4b1f90caba48842e6dfa",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-16/run.json",
+        "sha256": "08d347101809f4ba803056558d3e681308f57ebcb435c7302df604a75a35d158",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-17/run.json",
+        "sha256": "bbd9302c6dedd4ea90d7aa8ef590c367c6ba41dc8ef9942171ba0eefa93da8cd",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-18/run.json",
+        "sha256": "89e6aa78658172c45a650ce57a09157520f7d057ddf0dd86e9d32a12cb663a01",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-19/run.json",
+        "sha256": "f5f43812b35953675a596118c978256c12bea1ae9a9bb11654804d9b00ca0681",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-20/run.json",
+        "sha256": "34831b2127114e28bf78dff2bd13d5f796f204ee7f012a718d3a55291174747e",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-23/run.json",
+        "sha256": "954b98c85f82a21f2b97f4b9c330cbba4427e6eef1214c5f2c2e83ef1fcf03ac",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-24/run.json",
+        "sha256": "7dbf51451d8b7c24baf2c95ae8b58da3c1b758329f8ba05653ab344ea1336ad7",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-25/run.json",
+        "sha256": "5d0946c7f9f1488a12b006e08687c6ae457bb2b5b520c99e8944c4ea90b376a1",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-26/run.json",
+        "sha256": "e93bb0a52d2ccc41e8b4ef530909ddf0896fa964f44790696e34ff2414a1cd04",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-27/run.json",
+        "sha256": "ce08cad4e74483552de9f5e3526e4f1ceb4e2243d5594c34b4a2efa82c9a0e91",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-28/run.json",
+        "sha256": "5ac3c93ae96c26cfefd4d1373e960f6f35123595faf5c9915b932a8e3069d5d5",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-29/run.json",
+        "sha256": "08777d6c23a251331f9f5a0bb8f4b8d6ef4db0eefe718b10089c8c0696393998",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-11-30/run.json",
+        "sha256": "176a2436cc7760206330f1dea120d7942656506e74793dd30d6716efc40cce29",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-12-01/run.json",
+        "sha256": "45864320a80bb47c5908f654a89d4fab0ceca18435d5899ea295eb08a6006458",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-12-02/run.json",
+        "sha256": "f396979bc2d160f140592e396d835c693073e76a899cdf969dd5e1530945ddb1",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-12-03/run.json",
+        "sha256": "559e54455b82342b5d1f71c5b9a35d35527351ec6c21dccbd5fd7c585e1e080b",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-12-04/run.json",
+        "sha256": "f0c9b131676dad12d0e7c1ed1fd57485190c2298ef77c517bb90dff0801b705e",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-12-05/run.json",
+        "sha256": "87d5661c5da448227e732fd4a1b393f4171a4d1d8af9bcee390f086749fd765d",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-12-06/run.json",
+        "sha256": "b1d73630db5e36362c095601ba9cdc9223d6c7b85cbb92d610c6ce232508492d",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-12-07/run.json",
+        "sha256": "fa1c0ae2bb9c97445a744196e87be70dc837228d3f16c1b1af205e4dd905ccd4",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-12-08/run.json",
+        "sha256": "a06c9349aab00fdeeb77dbc06cac66d217203d309118dd70ad1e3861386c51f0",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-12-09/run.json",
+        "sha256": "8f0abb27134b186be06c460a4952dde57fbe08a9e914c98439bdbb06cfa33cf9",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-12-10/run.json",
+        "sha256": "de902eef00b159854f4f3c922ea56bcfac1c13432f45648384d6a60f4b8e1944",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "daily/2026-12-11/run.json",
+        "sha256": "d856a6e6379e250d66bf2800330a7000a8f9ab5cae0cd3205b5923e1cffc297a",
+        "role": "identity_event_history_only"
+      },
+      {
+        "path": "work/daily-page-20261212/data/daily-results.json",
+        "sha256": "e16c359bc7b1b358b2524b48fa951232ffd0790d2e91c67c73c0263216cfa16d",
+        "role": "website identity_event_history_only",
+        "records": 578
+      }
+    ],
+    "archives_recursed": false,
+    "comparisons": [
+      {
+        "title": "PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents",
+        "arxiv": "2612.17240",
+        "discovery_status": "new_to_us_catch_up",
+        "events": [
+          {
+            "type": "first_submission",
+            "version": "v1",
+            "utc": "2026-12-10T18:20:54+00:00",
+            "chicago": "2026-12-10T12:20:54-06:00",
+            "prior_event_status": "not_seen_in_supplied_history"
+          }
+        ]
+      },
+      {
+        "title": "PAGen: Policy-Aware Agentic 3D Scene Generation for Embodied Navigation",
+        "arxiv": "2612.10313",
+        "discovery_status": "new_to_us_catch_up",
+        "events": [
+          {
+            "type": "first_submission",
+            "version": "v1",
+            "utc": "2026-12-07T04:27:57+00:00",
+            "chicago": "2026-12-06T22:27:57-06:00",
+            "prior_event_status": "not_seen_in_supplied_history"
+          }
+        ]
+      },
+      {
+        "title": "Agentic Video Motion Editing with Point Tracks",
+        "arxiv": "2612.17336",
+        "discovery_status": "new_to_us_catch_up",
+        "events": [
+          {
+            "type": "first_submission",
+            "version": "v1",
+            "utc": "2026-12-10T18:59:33+00:00",
+            "chicago": "2026-12-10T12:59:33-06:00",
+            "prior_event_status": "not_seen_in_supplied_history"
+          }
+        ]
+      },
+      {
+        "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+        "arxiv": "2612.15910",
+        "discovery_status": "new_to_us_catch_up",
+        "events": [
+          {
+            "type": "first_submission",
+            "version": "v1",
+            "utc": "2026-12-09T23:44:46+00:00",
+            "chicago": "2026-12-09T17:44:46-06:00",
+            "prior_event_status": "not_seen_in_supplied_history"
+          }
+        ]
+      },
+      {
+        "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+        "arxiv": "2612.17181",
+        "discovery_status": "new_to_us_catch_up",
+        "events": [
+          {
+            "type": "first_submission",
+            "version": "v1",
+            "utc": "2026-12-10T17:42:03+00:00",
+            "chicago": "2026-12-10T11:42:03-06:00",
+            "prior_event_status": "not_seen_in_supplied_history"
+          }
+        ]
+      },
+      {
+        "title": "MM-SkillBench & MM-SkillRouter: Benchmarking and Routing Multimodal Skills for Agents",
+        "arxiv": "2612.17174",
+        "discovery_status": "new_to_us_catch_up",
+        "events": [
+          {
+            "type": "first_submission",
+            "version": "v1",
+            "utc": "2026-12-10T17:38:29+00:00",
+            "chicago": "2026-12-10T11:38:29-06:00",
+            "prior_event_status": "not_seen_in_supplied_history"
+          }
+        ]
+      }
+    ]
+  },
+  "portable_bundle_validation": {
+    "passed": true,
+    "shared_evidence": "shared-validation/validation.json"
+  },
+  "daily_helper_tests": {
+    "passed": true,
+    "shared_evidence": "shared-validation/validation.json",
+    "suite_runs_for_batch": 1
+  },
+  "existing_daily_files_unchanged": {
+    "passed": true
+  },
+  "source_family_audit": {
+    "passed": true
+  },
+  "journal_time_audit": {
+    "passed": true
+  },
+  "identity_dedup_audit": {
+    "passed": true
+  },
+  "taxonomy_evidence_audit": {
+    "passed": true
+  },
+  "pending_resolution_audit": {
+    "passed": true,
+    "prior_queue": 55,
+    "final_queue": 55,
+    "resolved": 5
+  },
+  "limitations": "Structural and raw-primary-history checks do not establish recall or empirical reproducibility.",
+  "final_cross_artifact_audit": {
+    "passed": true,
+    "bucket_counts": {
+      "same_day_new": 0,
+      "same_day_updates": 0,
+      "already_reported": 0,
+      "late_discovery": 6,
+      "date_unresolved": 0,
+      "unresolved": 13,
+      "excluded": 0
+    },
+    "all_seen_records": 0,
+    "all_seen_bucket_rule": "All event-bearing records whose events are exclusively already_seen must use already_reported. No such freshly screened record in this run.",
+    "primary_dates_rechecked": 6,
+    "utc_to_chicago_rechecked": true,
+    "seven_day_lane_checked": true,
+    "raw_journal_counts": {
+      "search_batches": 10,
+      "search_queries": 30,
+      "primary_opens": 24,
+      "find_operations": 45,
+      "web_tool_invocations": 11
+    },
+    "unresolved_records_preserved": 13,
+    "historical_exclusions_not_rechecked": 19,
+    "artifact_sha256": {
+      "run-input.json": "7be23ca439480111780782390690346544d9c3cc2601bc4541cb04c75d577c86",
+      "run.json": "955008d4468317c94dfb37ab96375222f59599b412a4ac83132930122d998a55",
+      "papers.jsonl": "ab11193f79ea4af14615d67d1071a15791f4f377d3cf4c057b12a61fe98fcbb7",
+      "report.md": "0beda83f299ac1b920d1a1e7ed09eeaa95867433357025a4b0c2a26f216840f4",
+      "execution-summary.json": "964998276d9fdcbb242b04d0bbab233411fef952b1046791cf9a2bcee89dddb3"
+    },
+    "checked_at": "2026-12-12T20:05:31.842756+00:00"
+  }
+}

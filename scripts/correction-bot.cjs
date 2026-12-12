@@ -16,14 +16,14 @@ function client(token,repository){
  };
 }
 function content(file){
- if(file.type!=='file'||file.encoding!=='base64'||typeof file.content!=='string'||!Number.isSafeInteger(file.size)||file.size<0||file.size>8000000)throw new Error('Expected a bounded repository data file.');
+ if(file.type!=='file'||file.encoding!=='base64'||typeof file.content!=='string'||!Number.isSafeInteger(file.size)||file.size<0||file.size>16000000)throw new Error('Expected a bounded repository data file.');
  const bytes=Buffer.from(file.content,'base64');
  if(bytes.length!==file.size)throw new Error('Repository data size does not match its metadata.');
  return bytes.toString('utf8');
 }
 async function repositoryFile(api,path,ref){
  const file=await api('GET',`contents/${path}?ref=${ref}`);
- if(file.type!=='file'||!Number.isSafeInteger(file.size)||file.size<0||file.size>8000000)throw new Error('Expected a bounded repository data file.');
+ if(file.type!=='file'||!Number.isSafeInteger(file.size)||file.size<0||file.size>16000000)throw new Error('Expected a bounded repository data file.');
  // GitHub omits content for files over 1 MB. Read the immutable Git blob,
  // using only the SHA from this trusted repository's contents response.
  if(file.encoding==='none'){

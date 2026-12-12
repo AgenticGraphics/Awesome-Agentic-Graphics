@@ -1,0 +1,83 @@
+{
+  "id": "10",
+  "started_at": "2026-12-12T20:02:28.878Z",
+  "recorded_at": "2026-12-12T20:02:29.808Z",
+  "tool": "web.run",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"agentic\" graphics \"2026-12-12\""
+      },
+      {
+        "q": "site:dl.acm.org agent graphics SVG 2026 December"
+      },
+      {
+        "q": "site:github.com \"agentic\" \"graphics\" \"2026-12-12\""
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.17181",
+        "pattern": "Abstract:"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.17174",
+        "pattern": "Abstract:"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17174v1",
+        "pattern": "graphics"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17174v1",
+        "pattern": "router"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17336v1",
+        "pattern": "This session"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17336v1",
+        "pattern": "off-the-shelf"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.10313v1",
+        "pattern": "Given a"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.RO/new",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.MM/new",
+        "pattern": "Title:"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/eess.IV/new",
+        "pattern": "Title:"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.AI/new",
+        "pattern": "graphics"
+      }
+    ],
+    "response_length": "long"
+  },
+  "source_families": [
+    "arxiv",
+    "official_venues",
+    "project_author_lab"
+  ],
+  "query_families": [
+    "2d",
+    "object",
+    "cad",
+    "scene",
+    "articulation",
+    "animation",
+    "simulation",
+    "benchmark",
+    "harness"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

@@ -1,0 +1,57 @@
+{
+  "id": "11",
+  "started_at": "2026-12-12T20:02:38.727Z",
+  "recorded_at": "2026-12-12T20:02:39.606Z",
+  "tool": "web.run",
+  "request": {
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.17174v1",
+        "pattern": "We introduce"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17174v1",
+        "pattern": "image"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17181v1",
+        "pattern": "We present"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17336v1",
+        "pattern": "approval"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.17240",
+        "pattern": "Authors:"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.10313",
+        "pattern": "Authors:"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.17336",
+        "pattern": "Authors:"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.17181",
+        "pattern": "Authors:"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.10313v1",
+        "pattern": "Diagnosis"
+      }
+    ],
+    "response_length": "long"
+  },
+  "source_families": [
+    "arxiv"
+  ],
+  "query_families": [
+    "benchmark",
+    "harness",
+    "animation",
+    "scene"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

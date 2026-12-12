@@ -1,0 +1,43 @@
+{
+  "id": "04",
+  "started_at": "2026-12-12T20:01:30.666Z",
+  "recorded_at": "2026-12-12T20:01:31.713Z",
+  "tool": "web.run",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:huggingface.co/papers \"Dec 12, 2026\""
+      },
+      {
+        "q": "site:openreview.net \"agentic\" \"graphics\""
+      },
+      {
+        "q": "site:sa2026.conference-schedule.org \"agent\" graphics"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://huggingface.co/papers/date/2026-12-11"
+      },
+      {
+        "ref_id": "https://sa2026.conference-schedule.org/presentation/?id=papers_2622&sess=sess149"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.17240"
+      }
+    ],
+    "response_length": "long"
+  },
+  "source_families": [
+    "hugging_face",
+    "openreview",
+    "official_venues",
+    "arxiv"
+  ],
+  "query_families": [
+    "2d",
+    "scene",
+    "harness"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

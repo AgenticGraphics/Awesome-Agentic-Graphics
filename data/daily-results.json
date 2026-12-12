@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "title": "Agentic graphics paper library",
   "timezone": "America/Chicago",
-  "executedAt": "2026-12-11T14:00:21-06:00",
+  "executedAt": "2026-12-12T14:00:21-06:00",
   "executionMode": "retrospective_multi_date_portable_browser_pass",
   "status": "partial",
   "intro": "Browse the survey collection and daily discoveries, or choose a search date.",
   "methodNote": "Each dated report preserves its execution time, source coverage, and research method. Local CLI daily runs use the public skill with the frozen October 15 snapshot; earlier server and browser reports retain their original snapshots. Coverage remains bounded.",
   "taxonomyNote": "Research annotations use the pinned October 11 codebook; the live document changed and was not reconciled in this run.",
-  "uniquePapers": 520,
+  "uniquePapers": 526,
   "sharedRetrieval": {
     "searchBatches": 6,
     "searchQueries": 24,
@@ -157600,6 +157600,2919 @@
         "report": "data/2026-12-11/report.md",
         "data": "data/2026-12-11/run.json",
         "audit": "data/2026-12-11/audit.json"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "label": "Dec 12",
+      "status": "partial_verified",
+      "executedAt": "2026-12-12T14:00:21-06:00",
+      "summary": "0 verified same-day new submissions, 0 updates, and 6 catch-up papers. Source coverage is bounded; see the report for unresolved candidates and limitations.",
+      "feedNote": "Local CLI skill run; partial day through the recorded cutoff.",
+      "papers": [
+        {
+          "id": "2612.17240",
+          "title": "PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents",
+          "shortTitle": "PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents",
+          "url": "https://arxiv.org/abs/2612.17240",
+          "eventType": "first_submission",
+          "eventDate": "2026-12-10T12:20:54-06:00",
+          "sourceEventTime": "2026-12-10T18:20:54+00:00",
+          "eventLabel": "New submission",
+          "bucket": "late_discovery",
+          "scope": "core",
+          "scopeLabel": "Core",
+          "scopeReason": "Interaction specifications connect contact optimization, agent-directed scene repair and separate visual review.",
+          "evidence": [
+            {
+              "primary_url": "https://arxiv.org/html/2612.17240v1",
+              "evidence": "Interaction specifications connect contact optimization, agent-directed scene repair and separate visual review.",
+              "locator": "Abstract and selected method sections"
+            }
+          ],
+          "summary": "Interaction specifications connect contact optimization, agent-directed scene repair and separate visual review.",
+          "applications": [
+            "Static / Scene",
+            "Dynamic / Articulated assets"
+          ],
+          "operations": [
+            "Reconstruction",
+            "Editing"
+          ],
+          "tags": [],
+          "taxonomy": {
+            "task": [
+              "Modeling"
+            ],
+            "input_form": [
+              "Image"
+            ],
+            "output": [
+              "Graphics Artifact"
+            ],
+            "model_type": [
+              "VLM"
+            ],
+            "model_training": [
+              "Unclear"
+            ],
+            "planning": [
+              "PO-2"
+            ],
+            "workflow": [
+              "Sequential"
+            ],
+            "update_strategy": [
+              "Local Patch"
+            ],
+            "verifier": [
+              "Programmatic",
+              "Critic"
+            ],
+            "feedback_assessment": [
+              "Diagnosis"
+            ],
+            "feedback_observation": [
+              "Visual",
+              "Structural Scene State"
+            ],
+            "memory_time": [
+              "Unclear"
+            ],
+            "memory_reach": [
+              "Unclear"
+            ],
+            "action_type": [
+              "Tool/Function Call"
+            ],
+            "graphics_software": [
+              "Unclear"
+            ],
+            "tools": [
+              "Graphics Operations",
+              "Solver Validator",
+              "Static Validator"
+            ],
+            "resources": [
+              "Unclear"
+            ],
+            "representation": [
+              "Geometry",
+              "Pixels"
+            ]
+          },
+          "taxonomyEvidence": {
+            "task": {
+              "primary_url": "https://arxiv.org/html/2612.17240v1",
+              "evidence": "Reconstructs editable people and objects.",
+              "locator": "Section 3",
+              "level": "reported",
+              "reasoning": "This identifies the graphics task being performed.",
+              "raw_evidence_archives": [
+                "retrieval/04.json",
+                "retrieval/05.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/11.json"
+              ]
+            },
+            "input_form": {
+              "primary_url": "https://arxiv.org/html/2612.17240v1",
+              "evidence": "Starts from one photograph.",
+              "locator": "Section 3",
+              "level": "reported",
+              "reasoning": "These are explicit task inputs, not inferred modalities.",
+              "raw_evidence_archives": [
+                "retrieval/04.json",
+                "retrieval/05.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/11.json"
+              ]
+            },
+            "output": {
+              "primary_url": "https://arxiv.org/html/2612.17240v1",
+              "evidence": "Delivers separate meshes and reposable bodies.",
+              "locator": "Appendix A; Figure S2",
+              "level": "reported",
+              "reasoning": "These are produced artifacts, distinguishing source code from rendered results.",
+              "raw_evidence_archives": [
+                "retrieval/04.json",
+                "retrieval/05.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/11.json"
+              ]
+            },
+            "model_type": {
+              "primary_url": "https://arxiv.org/html/2612.17240v1",
+              "evidence": "Multimodal agents inspect images and renders.",
+              "locator": "Sections 3.2–3.4",
+              "level": "derived",
+              "reasoning": "The stated decision roles establish the language/vision composition.",
+              "raw_evidence_archives": [
+                "retrieval/04.json",
+                "retrieval/05.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/11.json"
+              ]
+            },
+            "planning": {
+              "primary_url": "https://arxiv.org/html/2612.17240v1",
+              "evidence": "Fixed stages precede agent-selected repairs.",
+              "locator": "Section 3; Appendix A, Editing agent",
+              "level": "derived",
+              "reasoning": "Fixed routing constraints combined with generated semantic plans support hybrid planning.",
+              "raw_evidence_archives": [
+                "retrieval/04.json",
+                "retrieval/05.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/11.json"
+              ]
+            },
+            "workflow": {
+              "primary_url": "https://arxiv.org/html/2612.17240v1",
+              "evidence": "Submits one candidate at a time.",
+              "locator": "Appendix A, Editing agent",
+              "level": "reported",
+              "reasoning": "The described scheduling and branches establish this execution topology.",
+              "raw_evidence_archives": [
+                "retrieval/04.json",
+                "retrieval/05.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/11.json"
+              ]
+            },
+            "update_strategy": {
+              "primary_url": "https://arxiv.org/html/2612.17240v1",
+              "evidence": "Revises pose, objects and appearance.",
+              "locator": "Section 3.5",
+              "level": "reported",
+              "reasoning": "These are actions taken after feedback, not merely final evaluation steps.",
+              "raw_evidence_archives": [
+                "retrieval/04.json",
+                "retrieval/05.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/11.json"
+              ]
+            },
+            "verifier": {
+              "primary_url": "https://arxiv.org/html/2612.17240v1",
+              "evidence": "Geometry tests complement separate reviewer calls.",
+              "locator": "Section 3.4; Appendix A, Review",
+              "level": "reported",
+              "reasoning": "These actors or mechanisms judge execution evidence within the authoring interaction.",
+              "raw_evidence_archives": [
+                "retrieval/04.json",
+                "retrieval/05.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/11.json"
+              ]
+            },
+            "feedback_assessment": {
+              "primary_url": "https://arxiv.org/html/2612.17240v1",
+              "evidence": "Reviewer names unresolved checks and next actions.",
+              "locator": "Section 3.5",
+              "level": "reported",
+              "reasoning": "These judgments influence retention or repair of a candidate.",
+              "raw_evidence_archives": [
+                "retrieval/04.json",
+                "retrieval/05.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/11.json"
+              ]
+            },
+            "feedback_observation": {
+              "primary_url": "https://arxiv.org/html/2612.17240v1",
+              "evidence": "Multi-view renders and contact measurements guide repair.",
+              "locator": "Sections 3.4–3.5",
+              "level": "reported",
+              "reasoning": "This execution evidence is available to guide a subsequent update.",
+              "raw_evidence_archives": [
+                "retrieval/04.json",
+                "retrieval/05.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/11.json"
+              ]
+            },
+            "action_type": {
+              "primary_url": "https://arxiv.org/html/2612.17240v1",
+              "evidence": "Agent invokes command-line scene tools.",
+              "locator": "Appendix A, Editing agent",
+              "level": "reported",
+              "reasoning": "This identifies the executable operation form rather than the tool brand.",
+              "raw_evidence_archives": [
+                "retrieval/04.json",
+                "retrieval/05.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/11.json"
+              ]
+            },
+            "tools": {
+              "primary_url": "https://arxiv.org/html/2612.17240v1",
+              "evidence": "Tools edit scenes, solve contacts and measure relations.",
+              "locator": "Appendix A, Editing agent",
+              "level": "derived",
+              "reasoning": "The callable function described maps to the provisional capability label.",
+              "raw_evidence_archives": [
+                "retrieval/04.json",
+                "retrieval/05.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/11.json"
+              ]
+            },
+            "representation": {
+              "primary_url": "https://arxiv.org/html/2612.17240v1",
+              "evidence": "Meshes coexist with rendered review evidence.",
+              "locator": "Appendix A, Review",
+              "level": "reported",
+              "reasoning": "These are explicit forms of content materialized during execution.",
+              "raw_evidence_archives": [
+                "retrieval/04.json",
+                "retrieval/05.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/11.json"
+              ]
+            }
+          },
+          "limitations": "Selected primary passages; training, memory and software readiness remain unclear. Reposing does not establish temporal animation authoring.",
+          "authors": [
+            "Yuxuan Xue",
+            "Pradyumna YM",
+            "Margaret Kostyrko",
+            "Shaofeng Yin",
+            "Kai Xu",
+            "Gerard Pons-Moll",
+            "Haiwen Feng"
+          ],
+          "application": "Static / Scene",
+          "publication": {
+            "date": "2026-12-10",
+            "timestamp": "2026-12-10T18:20:54+00:00",
+            "precision": "day",
+            "source": "https://arxiv.org/abs/2612.17240",
+            "basis": "arxiv_first_submission"
+          }
+        },
+        {
+          "id": "2612.10313",
+          "title": "PAGen: Policy-Aware Agentic 3D Scene Generation for Embodied Navigation",
+          "shortTitle": "PAGen: Policy-Aware Agentic 3D Scene Generation for Embodied Navigation",
+          "url": "https://arxiv.org/abs/2612.10313",
+          "eventType": "first_submission",
+          "eventDate": "2026-12-06T22:27:57-06:00",
+          "sourceEventTime": "2026-12-07T04:27:57+00:00",
+          "eventLabel": "New submission",
+          "bucket": "late_discovery",
+          "scope": "core",
+          "scopeLabel": "Core",
+          "scopeReason": "Navigation rollouts diagnose scene difficulty and guide constrained local edits before scenes train the policy.",
+          "evidence": [
+            {
+              "primary_url": "https://arxiv.org/html/2612.10313v1",
+              "evidence": "Navigation rollouts diagnose scene difficulty and guide constrained local edits before scenes train the policy.",
+              "locator": "Abstract and selected method sections"
+            }
+          ],
+          "summary": "Navigation rollouts diagnose scene difficulty and guide constrained local edits before scenes train the policy.",
+          "applications": [
+            "Static / Scene"
+          ],
+          "operations": [
+            "Generation",
+            "Editing"
+          ],
+          "tags": [],
+          "taxonomy": {
+            "task": [
+              "Modeling"
+            ],
+            "input_form": [
+              "Language"
+            ],
+            "output": [
+              "Structured Specification",
+              "Graphics Artifact"
+            ],
+            "model_type": [
+              "LLM"
+            ],
+            "model_training": [
+              "Unclear"
+            ],
+            "planning": [
+              "PO-2"
+            ],
+            "workflow": [
+              "Sequential"
+            ],
+            "update_strategy": [
+              "Local Patch",
+              "Candidate Selection"
+            ],
+            "verifier": [
+              "Programmatic",
+              "Environment"
+            ],
+            "feedback_assessment": [
+              "Binary",
+              "Diagnosis"
+            ],
+            "feedback_observation": [
+              "Structural Scene State",
+              "Runtime"
+            ],
+            "memory_time": [
+              "Unclear"
+            ],
+            "memory_reach": [
+              "Unclear"
+            ],
+            "action_type": [
+              "Structured Specification"
+            ],
+            "graphics_software": [
+              "Unclear"
+            ],
+            "tools": [
+              "Graphics Operations",
+              "Static Validator"
+            ],
+            "resources": [
+              "Unclear"
+            ],
+            "representation": [
+              "Geometry"
+            ]
+          },
+          "taxonomyEvidence": {
+            "task": {
+              "primary_url": "https://arxiv.org/html/2612.10313v1",
+              "evidence": "Generates and edits indoor scenes.",
+              "locator": "Section 3",
+              "level": "reported",
+              "reasoning": "This identifies the graphics task being performed.",
+              "raw_evidence_archives": [
+                "retrieval/01.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "input_form": {
+              "primary_url": "https://arxiv.org/html/2612.10313v1",
+              "evidence": "Receives natural-language navigation tasks.",
+              "locator": "Section 3.1",
+              "level": "reported",
+              "reasoning": "These are explicit task inputs, not inferred modalities.",
+              "raw_evidence_archives": [
+                "retrieval/01.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "output": {
+              "primary_url": "https://arxiv.org/html/2612.10313v1",
+              "evidence": "Scene graphs guide scene construction.",
+              "locator": "Section 3.1",
+              "level": "reported",
+              "reasoning": "These are produced artifacts, distinguishing source code from rendered results.",
+              "raw_evidence_archives": [
+                "retrieval/01.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "model_type": {
+              "primary_url": "https://arxiv.org/html/2612.10313v1",
+              "evidence": "LLM proposes constrained scene edits.",
+              "locator": "Section 3.3",
+              "level": "reported",
+              "reasoning": "The stated decision roles establish the language/vision composition.",
+              "raw_evidence_archives": [
+                "retrieval/01.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "planning": {
+              "primary_url": "https://arxiv.org/html/2612.10313v1",
+              "evidence": "Fixed stages contain generated editing plans.",
+              "locator": "Sections 3.1–3.3",
+              "level": "derived",
+              "reasoning": "Fixed routing constraints combined with generated semantic plans support hybrid planning.",
+              "raw_evidence_archives": [
+                "retrieval/01.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "workflow": {
+              "primary_url": "https://arxiv.org/html/2612.10313v1",
+              "evidence": "Proposals execute in a prescribed order.",
+              "locator": "Section 3.3",
+              "level": "reported",
+              "reasoning": "The described scheduling and branches establish this execution topology.",
+              "raw_evidence_archives": [
+                "retrieval/01.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "update_strategy": {
+              "primary_url": "https://arxiv.org/html/2612.10313v1",
+              "evidence": "Edits selected regions and retains validated candidates.",
+              "locator": "Section 3.3",
+              "level": "reported",
+              "reasoning": "These are actions taken after feedback, not merely final evaluation steps.",
+              "raw_evidence_archives": [
+                "retrieval/01.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "verifier": {
+              "primary_url": "https://arxiv.org/html/2612.10313v1",
+              "evidence": "Collision checks and policy rollouts determine retention.",
+              "locator": "Section 3.3",
+              "level": "derived",
+              "reasoning": "These actors or mechanisms judge execution evidence within the authoring interaction.",
+              "raw_evidence_archives": [
+                "retrieval/01.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "feedback_assessment": {
+              "primary_url": "https://arxiv.org/html/2612.10313v1",
+              "evidence": "Validation failures and execution diagnosis guide edits.",
+              "locator": "Sections 3.2–3.3",
+              "level": "reported",
+              "reasoning": "These judgments influence retention or repair of a candidate.",
+              "raw_evidence_archives": [
+                "retrieval/01.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "feedback_observation": {
+              "primary_url": "https://arxiv.org/html/2612.10313v1",
+              "evidence": "Geometry and rollout traces inform proposals.",
+              "locator": "Sections 3.2–3.3",
+              "level": "reported",
+              "reasoning": "This execution evidence is available to guide a subsequent update.",
+              "raw_evidence_archives": [
+                "retrieval/01.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "action_type": {
+              "primary_url": "https://arxiv.org/html/2612.10313v1",
+              "evidence": "Proposals specify targets, operations and bounds.",
+              "locator": "Section 3.3",
+              "level": "reported",
+              "reasoning": "This identifies the executable operation form rather than the tool brand.",
+              "raw_evidence_archives": [
+                "retrieval/01.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "tools": {
+              "primary_url": "https://arxiv.org/html/2612.10313v1",
+              "evidence": "Editing tools and collision queries validate candidates.",
+              "locator": "Section 3.3",
+              "level": "derived",
+              "reasoning": "The callable function described maps to the provisional capability label.",
+              "raw_evidence_archives": [
+                "retrieval/01.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "representation": {
+              "primary_url": "https://arxiv.org/html/2612.10313v1",
+              "evidence": "Checks compare exported geometry and scene states.",
+              "locator": "Section 3.3",
+              "level": "reported",
+              "reasoning": "These are explicit forms of content materialized during execution.",
+              "raw_evidence_archives": [
+                "retrieval/01.json",
+                "retrieval/06.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            }
+          },
+          "limitations": "Project page was inaccessible. Navigation-policy optimization is not evidence of language-controller training; static scene construction is not dynamic authoring.",
+          "authors": [
+            "Jinpeng Xue",
+            "Yanqi Bao",
+            "Jing Huo",
+            "Zhengqing Chen",
+            "Kai Chen",
+            "Jieqi Shi",
+            "Yang Gao"
+          ],
+          "application": "Static / Scene",
+          "publication": {
+            "date": "2026-12-07",
+            "timestamp": "2026-12-07T04:27:57+00:00",
+            "precision": "day",
+            "source": "https://arxiv.org/abs/2612.10313",
+            "basis": "arxiv_first_submission"
+          }
+        },
+        {
+          "id": "2612.17336",
+          "title": "Agentic Video Motion Editing with Point Tracks",
+          "shortTitle": "Agentic Video Motion Editing with Point Tracks",
+          "url": "https://arxiv.org/abs/2612.17336",
+          "eventType": "first_submission",
+          "eventDate": "2026-12-10T12:59:33-06:00",
+          "sourceEventTime": "2026-12-10T18:59:33+00:00",
+          "eventLabel": "New submission",
+          "bucket": "late_discovery",
+          "scope": "core",
+          "scopeLabel": "Core",
+          "scopeReason": "A coding agent changes measured motion tracks; a video generator realizes edits and a fresh agent session diagnoses revisions.",
+          "evidence": [
+            {
+              "primary_url": "https://arxiv.org/html/2612.17336v1",
+              "evidence": "A coding agent changes measured motion tracks; a video generator realizes edits and a fresh agent session diagnoses revisions.",
+              "locator": "Abstract and selected method sections"
+            }
+          ],
+          "summary": "A coding agent changes measured motion tracks; a video generator realizes edits and a fresh agent session diagnoses revisions.",
+          "applications": [
+            "Dynamic / Animation and temporal scene"
+          ],
+          "operations": [
+            "Editing"
+          ],
+          "tags": [],
+          "taxonomy": {
+            "task": [
+              "Animation"
+            ],
+            "input_form": [
+              "Video",
+              "Language"
+            ],
+            "output": [
+              "Program",
+              "Rendered Media"
+            ],
+            "model_type": [
+              "VLM"
+            ],
+            "model_training": [
+              "Unclear"
+            ],
+            "planning": [
+              "Unclear"
+            ],
+            "workflow": [
+              "Sequential"
+            ],
+            "update_strategy": [
+              "Local Patch"
+            ],
+            "verifier": [
+              "Self",
+              "Critic"
+            ],
+            "feedback_assessment": [
+              "Diagnosis"
+            ],
+            "feedback_observation": [
+              "Visual"
+            ],
+            "memory_time": [
+              "Unclear"
+            ],
+            "memory_reach": [
+              "Unclear"
+            ],
+            "action_type": [
+              "Code/Script"
+            ],
+            "graphics_software": [
+              "Unclear"
+            ],
+            "tools": [
+              "Perception models"
+            ],
+            "resources": [
+              "Unclear"
+            ],
+            "representation": [
+              "Code",
+              "Pixels"
+            ]
+          },
+          "taxonomyEvidence": {
+            "task": {
+              "primary_url": "https://arxiv.org/html/2612.17336v1",
+              "evidence": "Edits actions and physical events in videos.",
+              "locator": "Section 1",
+              "level": "reported",
+              "reasoning": "This identifies the graphics task being performed.",
+              "raw_evidence_archives": [
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "input_form": {
+              "primary_url": "https://arxiv.org/html/2612.17336v1",
+              "evidence": "Receives a video and edit prompt.",
+              "locator": "Figure 3",
+              "level": "reported",
+              "reasoning": "These are explicit task inputs, not inferred modalities.",
+              "raw_evidence_archives": [
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "output": {
+              "primary_url": "https://arxiv.org/html/2612.17336v1",
+              "evidence": "Writes track-transforming code and generates edited video.",
+              "locator": "Section 1",
+              "level": "reported",
+              "reasoning": "These are produced artifacts, distinguishing source code from rendered results.",
+              "raw_evidence_archives": [
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "model_type": {
+              "primary_url": "https://arxiv.org/html/2612.17336v1",
+              "evidence": "Agent inspects frames and generated video.",
+              "locator": "Figure 3; Section 3, Review & revision",
+              "level": "derived",
+              "reasoning": "The stated decision roles establish the language/vision composition.",
+              "raw_evidence_archives": [
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "workflow": {
+              "primary_url": "https://arxiv.org/html/2612.17336v1",
+              "evidence": "Track construction precedes generation and review.",
+              "locator": "Figure 3",
+              "level": "reported",
+              "reasoning": "The described scheduling and branches establish this execution topology.",
+              "raw_evidence_archives": [
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "update_strategy": {
+              "primary_url": "https://arxiv.org/html/2612.17336v1",
+              "evidence": "Revises target tracks after review.",
+              "locator": "Section 1",
+              "level": "reported",
+              "reasoning": "These are actions taken after feedback, not merely final evaluation steps.",
+              "raw_evidence_archives": [
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "verifier": {
+              "primary_url": "https://arxiv.org/html/2612.17336v1",
+              "evidence": "Self-checks tracks; a fresh session reviews video.",
+              "locator": "Figure 3; Section 3, Review & revision",
+              "level": "derived",
+              "reasoning": "These actors or mechanisms judge execution evidence within the authoring interaction.",
+              "raw_evidence_archives": [
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "feedback_assessment": {
+              "primary_url": "https://arxiv.org/html/2612.17336v1",
+              "evidence": "Review identifies video failures for revision.",
+              "locator": "Section 1",
+              "level": "reported",
+              "reasoning": "These judgments influence retention or repair of a candidate.",
+              "raw_evidence_archives": [
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "feedback_observation": {
+              "primary_url": "https://arxiv.org/html/2612.17336v1",
+              "evidence": "Reviews video with track overlays.",
+              "locator": "Section 3, Review & revision",
+              "level": "reported",
+              "reasoning": "This execution evidence is available to guide a subsequent update.",
+              "raw_evidence_archives": [
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "action_type": {
+              "primary_url": "https://arxiv.org/html/2612.17336v1",
+              "evidence": "Programs transform source into target tracks.",
+              "locator": "Section 1",
+              "level": "reported",
+              "reasoning": "This identifies the executable operation form rather than the tool brand.",
+              "raw_evidence_archives": [
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "tools": {
+              "primary_url": "https://arxiv.org/html/2612.17336v1",
+              "evidence": "SAM and AllTracker measure source motion.",
+              "locator": "Section 1",
+              "level": "reported",
+              "reasoning": "The callable function described maps to the provisional capability label.",
+              "raw_evidence_archives": [
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "representation": {
+              "primary_url": "https://arxiv.org/html/2612.17336v1",
+              "evidence": "Track programs control generated video.",
+              "locator": "Section 1; Figure 3",
+              "level": "reported",
+              "reasoning": "These are explicit forms of content materialized during execution.",
+              "raw_evidence_archives": [
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            }
+          },
+          "limitations": "Selected passages only. Final VLM evaluation scores are not in-loop scores. User approval gates revision but is not treated as a human quality judgment. Agent adaptation and memory remain unclear.",
+          "authors": [
+            "Cheng-De Fan",
+            "Mian-Heng Shan",
+            "Ming-Lun Lee",
+            "Kun-Ru Wu",
+            "Yu-Chee Tseng",
+            "Yao-Chih Lee",
+            "Jia-Bin Huang",
+            "Yu-Lun Liu"
+          ],
+          "application": "Dynamic / Animation and temporal scene",
+          "publication": {
+            "date": "2026-12-10",
+            "timestamp": "2026-12-10T18:59:33+00:00",
+            "precision": "day",
+            "source": "https://arxiv.org/abs/2612.17336",
+            "basis": "arxiv_first_submission"
+          }
+        },
+        {
+          "id": "2612.15910",
+          "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+          "shortTitle": "StruC: Structured SVG Generation via Contour Latent Flow",
+          "url": "https://arxiv.org/abs/2612.15910",
+          "eventType": "first_submission",
+          "eventDate": "2026-12-09T17:44:46-06:00",
+          "sourceEventTime": "2026-12-09T23:44:46+00:00",
+          "eventLabel": "New submission",
+          "bucket": "late_discovery",
+          "scope": "enabling_or_adjacent",
+          "scopeLabel": "Adjacent",
+          "scopeReason": "A learned contour representation reconstructs editable SVG structure; useful as an enabling representation, with no demonstrated agent controller.",
+          "evidence": [
+            {
+              "primary_url": "https://arxiv.org/html/2612.15910v1",
+              "evidence": "A learned contour representation reconstructs editable SVG structure; useful as an enabling representation, with no demonstrated agent controller.",
+              "locator": "Abstract and selected method sections"
+            }
+          ],
+          "summary": "A learned contour representation reconstructs editable SVG structure; useful as an enabling representation, with no demonstrated agent controller.",
+          "applications": [
+            "2D Graphics"
+          ],
+          "operations": [
+            "Reconstruction",
+            "Generation"
+          ],
+          "tags": [],
+          "taxonomy": {
+            "task": [
+              "Unclear"
+            ],
+            "input_form": [
+              "Image"
+            ],
+            "output": [
+              "Graphics Artifact"
+            ],
+            "model_type": [
+              "Not Applicable"
+            ],
+            "model_training": [
+              "Not Applicable"
+            ],
+            "planning": [
+              "Not Applicable"
+            ],
+            "workflow": [
+              "Not Applicable"
+            ],
+            "update_strategy": [
+              "Not Applicable"
+            ],
+            "verifier": [
+              "Not Applicable"
+            ],
+            "feedback_assessment": [
+              "Not Applicable"
+            ],
+            "feedback_observation": [
+              "Not Applicable"
+            ],
+            "memory_time": [
+              "Not Applicable"
+            ],
+            "memory_reach": [
+              "Not Applicable"
+            ],
+            "action_type": [
+              "Not Applicable"
+            ],
+            "graphics_software": [
+              "Not Applicable"
+            ],
+            "tools": [
+              "Not Applicable"
+            ],
+            "resources": [
+              "Not Applicable"
+            ],
+            "representation": [
+              "Layouts",
+              "Learned State"
+            ]
+          },
+          "taxonomyEvidence": {
+            "input_form": {
+              "primary_url": "https://arxiv.org/html/2612.15910v1",
+              "evidence": "Conditions contour flows on a raster image.",
+              "locator": "Figure 2",
+              "level": "reported",
+              "reasoning": "These are explicit task inputs, not inferred modalities.",
+              "raw_evidence_archives": [
+                "retrieval/05.json",
+                "retrieval/06.json",
+                "retrieval/07.json"
+              ]
+            },
+            "output": {
+              "primary_url": "https://arxiv.org/html/2612.15910v1",
+              "evidence": "Assembles editable SVG paths and fills.",
+              "locator": "Abstract; Figure 2",
+              "level": "reported",
+              "reasoning": "These are produced artifacts, distinguishing source code from rendered results.",
+              "raw_evidence_archives": [
+                "retrieval/05.json",
+                "retrieval/06.json",
+                "retrieval/07.json"
+              ]
+            },
+            "representation": {
+              "primary_url": "https://arxiv.org/html/2612.15910v1",
+              "evidence": "Layered contours are encoded in structured latents.",
+              "locator": "Figure 2; Section 3.5",
+              "level": "derived",
+              "reasoning": "These are explicit forms of content materialized during execution.",
+              "raw_evidence_archives": [
+                "retrieval/05.json",
+                "retrieval/06.json",
+                "retrieval/07.json"
+              ]
+            }
+          },
+          "limitations": "Representation-only adjacent work. Training contour VAEs and flows is not LLM/VLM controller adaptation.",
+          "authors": [
+            "Mingrui Zhao",
+            "Pengkai Zhu",
+            "Sunil Hadap",
+            "Seungbae Bang"
+          ],
+          "application": "2D Graphics",
+          "publication": {
+            "date": "2026-12-09",
+            "timestamp": "2026-12-09T23:44:46+00:00",
+            "precision": "day",
+            "source": "https://arxiv.org/abs/2612.15910",
+            "basis": "arxiv_first_submission"
+          }
+        },
+        {
+          "id": "2612.17181",
+          "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+          "shortTitle": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+          "url": "https://arxiv.org/abs/2612.17181",
+          "eventType": "first_submission",
+          "eventDate": "2026-12-10T11:42:03-06:00",
+          "sourceEventTime": "2026-12-10T17:42:03+00:00",
+          "eventLabel": "New submission",
+          "bucket": "late_discovery",
+          "scope": "enabling_or_adjacent",
+          "scopeLabel": "Adjacent",
+          "scopeReason": "A survey organizes executable 3D programs and compares representations, agent systems and evaluation coverage.",
+          "evidence": [
+            {
+              "primary_url": "https://arxiv.org/html/2612.17181v1",
+              "evidence": "A survey organizes executable 3D programs and compares representations, agent systems and evaluation coverage.",
+              "locator": "Abstract and selected method sections"
+            }
+          ],
+          "summary": "A survey organizes executable 3D programs and compares representations, agent systems and evaluation coverage.",
+          "applications": [
+            "Cross-category"
+          ],
+          "operations": [
+            "Other"
+          ],
+          "tags": [],
+          "taxonomy": {
+            "task": [
+              "Not Applicable"
+            ],
+            "input_form": [
+              "Not Applicable"
+            ],
+            "output": [
+              "Not Applicable"
+            ],
+            "model_type": [
+              "Not Applicable"
+            ],
+            "model_training": [
+              "Not Applicable"
+            ],
+            "planning": [
+              "Not Applicable"
+            ],
+            "workflow": [
+              "Not Applicable"
+            ],
+            "update_strategy": [
+              "Not Applicable"
+            ],
+            "verifier": [
+              "Not Applicable"
+            ],
+            "feedback_assessment": [
+              "Not Applicable"
+            ],
+            "feedback_observation": [
+              "Not Applicable"
+            ],
+            "memory_time": [
+              "Not Applicable"
+            ],
+            "memory_reach": [
+              "Not Applicable"
+            ],
+            "action_type": [
+              "Not Applicable"
+            ],
+            "graphics_software": [
+              "Not Applicable"
+            ],
+            "tools": [
+              "Not Applicable"
+            ],
+            "resources": [
+              "Not Applicable"
+            ],
+            "representation": [
+              "Not Applicable"
+            ]
+          },
+          "taxonomyEvidence": {},
+          "limitations": "Survey context rather than one implemented controller. All 18 system cells are Not Applicable; cited systems are not merged into this record.",
+          "authors": [
+            "Junwei He",
+            "Hongbo Ma",
+            "Qinfeng Xiao",
+            "Jiakui Hu",
+            "Heyuan Li",
+            "Xiangchen Yin",
+            "Meng Luo",
+            "Runyi Yang",
+            "Liaoyuan Fan",
+            "Yapeng Mi",
+            "Song Wang",
+            "Yanjun Zhao",
+            "Yuanhao Su",
+            "Xiao Cui",
+            "Jie Huang",
+            "Zhe Cao",
+            "Dubing Chen",
+            "Sibo Wang",
+            "Shuangkang Fang",
+            "Guanting Dong",
+            "Guanyu Jiang",
+            "Rui Huang",
+            "Yiwu Zhong",
+            "Xiaoguang Han",
+            "Chenfanfu Jiang",
+            "Houqiang Li",
+            "Ping Luo",
+            "Marc Pollefeys",
+            "Luc Van Gool"
+          ],
+          "application": "Cross-category",
+          "publication": {
+            "date": "2026-12-10",
+            "timestamp": "2026-12-10T17:42:03+00:00",
+            "precision": "day",
+            "source": "https://arxiv.org/abs/2612.17181",
+            "basis": "arxiv_first_submission"
+          }
+        },
+        {
+          "id": "2612.17174",
+          "title": "MM-SkillBench & MM-SkillRouter: Benchmarking and Routing Multimodal Skills for Agents",
+          "shortTitle": "MM-SkillBench & MM-SkillRouter: Benchmarking and Routing Multimodal Skills for Agents",
+          "url": "https://arxiv.org/abs/2612.17174",
+          "eventType": "first_submission",
+          "eventDate": "2026-12-10T11:38:29-06:00",
+          "sourceEventTime": "2026-12-10T17:38:29+00:00",
+          "eventLabel": "New submission",
+          "bucket": "late_discovery",
+          "scope": "scope_dependent",
+          "scopeLabel": "Scope dependent",
+          "scopeReason": "A multimodal skill-routing benchmark includes a planner-driven visual-card creation pipeline; its principal task is retrieval.",
+          "evidence": [
+            {
+              "primary_url": "https://arxiv.org/html/2612.17174v1",
+              "evidence": "A multimodal skill-routing benchmark includes a planner-driven visual-card creation pipeline; its principal task is retrieval.",
+              "locator": "Abstract and selected method sections"
+            }
+          ],
+          "summary": "A multimodal skill-routing benchmark includes a planner-driven visual-card creation pipeline; its principal task is retrieval.",
+          "applications": [
+            "2D Graphics",
+            "Cross-category"
+          ],
+          "operations": [
+            "Generation",
+            "Other"
+          ],
+          "tags": [],
+          "taxonomy": {
+            "task": [
+              "Visualization"
+            ],
+            "input_form": [
+              "Document"
+            ],
+            "output": [
+              "Structured Specification",
+              "Rendered Media"
+            ],
+            "model_type": [
+              "VLM"
+            ],
+            "model_training": [
+              "Unclear"
+            ],
+            "planning": [
+              "Unclear"
+            ],
+            "workflow": [
+              "Sequential"
+            ],
+            "update_strategy": [
+              "Unclear"
+            ],
+            "verifier": [
+              "Unclear"
+            ],
+            "feedback_assessment": [
+              "Unclear"
+            ],
+            "feedback_observation": [
+              "Unclear"
+            ],
+            "memory_time": [
+              "Unclear"
+            ],
+            "memory_reach": [
+              "Unclear"
+            ],
+            "action_type": [
+              "Unclear"
+            ],
+            "graphics_software": [
+              "Unclear"
+            ],
+            "tools": [
+              "Unclear"
+            ],
+            "resources": [
+              "Unclear"
+            ],
+            "representation": [
+              "Layouts",
+              "Pixels"
+            ]
+          },
+          "taxonomyEvidence": {
+            "task": {
+              "primary_url": "https://arxiv.org/html/2612.17174v1",
+              "evidence": "Visual cards summarize skills.",
+              "locator": "Section 3.1",
+              "level": "derived",
+              "reasoning": "This identifies the graphics task being performed.",
+              "raw_evidence_archives": [
+                "retrieval/03.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "input_form": {
+              "primary_url": "https://arxiv.org/html/2612.17174v1",
+              "evidence": "Card planning starts from skill documents and schemas.",
+              "locator": "Section 3.1",
+              "level": "reported",
+              "reasoning": "These are explicit task inputs, not inferred modalities.",
+              "raw_evidence_archives": [
+                "retrieval/03.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "output": {
+              "primary_url": "https://arxiv.org/html/2612.17174v1",
+              "evidence": "Visual plans guide generated card images.",
+              "locator": "Section 3.1",
+              "level": "reported",
+              "reasoning": "These are produced artifacts, distinguishing source code from rendered results.",
+              "raw_evidence_archives": [
+                "retrieval/03.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "model_type": {
+              "primary_url": "https://arxiv.org/html/2612.17174v1",
+              "evidence": "MLLM planner writes visual specifications.",
+              "locator": "Section 3.1",
+              "level": "derived",
+              "reasoning": "The stated decision roles establish the language/vision composition.",
+              "raw_evidence_archives": [
+                "retrieval/03.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "workflow": {
+              "primary_url": "https://arxiv.org/html/2612.17174v1",
+              "evidence": "Schema parsing precedes planning and card generation.",
+              "locator": "Section 3.1",
+              "level": "reported",
+              "reasoning": "The described scheduling and branches establish this execution topology.",
+              "raw_evidence_archives": [
+                "retrieval/03.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            },
+            "representation": {
+              "primary_url": "https://arxiv.org/html/2612.17174v1",
+              "evidence": "Plans arrange content into rendered visual cards.",
+              "locator": "Section 3.1",
+              "level": "reported",
+              "reasoning": "These are explicit forms of content materialized during execution.",
+              "raw_evidence_archives": [
+                "retrieval/03.json",
+                "retrieval/07.json",
+                "retrieval/08.json",
+                "retrieval/09.json",
+                "retrieval/10.json",
+                "retrieval/11.json"
+              ]
+            }
+          },
+          "limitations": "Cells describe only visual-card construction. Router training and retrieval rankings do not establish authoring-model adaptation or in-loop feedback. Card-verification details were not established in the selected passages.",
+          "authors": [
+            "Siqi Wan",
+            "Jingwen Chen",
+            "Yehao Li",
+            "Yingwei Pan",
+            "Ting Yao",
+            "Tao Mei"
+          ],
+          "application": "2D Graphics",
+          "publication": {
+            "date": "2026-12-10",
+            "timestamp": "2026-12-10T17:38:29+00:00",
+            "precision": "day",
+            "source": "https://arxiv.org/abs/2612.17174",
+            "basis": "arxiv_first_submission"
+          }
+        }
+      ],
+      "counts": {
+        "papers": 6,
+        "new": 0,
+        "updates": 0,
+        "catchUp": 6,
+        "alreadyReported": 0,
+        "core": 3,
+        "scopeDependent": 1,
+        "adjacent": 2
+      },
+      "coverage": {
+        "label": "Bounded CLI skill source coverage",
+        "validationPassed": true,
+        "sources": [
+          {
+            "family": "arxiv",
+            "status": "partial",
+            "checks": [
+              {
+                "query_or_url": "\"agentic\" graphics \"December 12, 2026\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:12.874Z",
+                "tool_call_started_at": "2026-12-12T20:01:11.952Z",
+                "outcome": "Broad/date discovery returned PAGen and secondary signals. GR and CV reached; target HF page inaccessible. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/01.json"
+              },
+              {
+                "query_or_url": "\"agent\" \"SVG\" \"December 2026\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:12.874Z",
+                "tool_call_started_at": "2026-12-12T20:01:11.952Z",
+                "outcome": "Broad/date discovery returned PAGen and secondary signals. GR and CV reached; target HF page inaccessible. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/01.json"
+              },
+              {
+                "query_or_url": "\"agentic\" \"3D\" \"December 2026\" generation",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:12.874Z",
+                "tool_call_started_at": "2026-12-12T20:01:11.952Z",
+                "outcome": "Broad/date discovery returned PAGen and secondary signals. GR and CV reached; target HF page inaccessible. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/01.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/list/cs.GR/new",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:12.874Z",
+                "tool_call_started_at": "2026-12-12T20:01:11.952Z",
+                "outcome": "Broad/date discovery returned PAGen and secondary signals. GR and CV reached; target HF page inaccessible. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/01.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/list/cs.CV/recent",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:12.874Z",
+                "tool_call_started_at": "2026-12-12T20:01:11.952Z",
+                "outcome": "Broad/date discovery returned PAGen and secondary signals. GR and CV reached; target HF page inaccessible. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/01.json"
+              },
+              {
+                "query_or_url": "agentic CAD geometry modeling arxiv December 2026",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:18.104Z",
+                "tool_call_started_at": "2026-12-12T20:01:17.053Z",
+                "outcome": "CAD/articulation discovery returned known and pending leads. AI and HC reached; OpenReview returned only Loading. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/02.json"
+              },
+              {
+                "query_or_url": "agent articulated assets animation simulation arxiv December 2026",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:18.104Z",
+                "tool_call_started_at": "2026-12-12T20:01:17.053Z",
+                "outcome": "CAD/articulation discovery returned known and pending leads. AI and HC reached; OpenReview returned only Loading. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/02.json"
+              },
+              {
+                "query_or_url": "site:openreview.net graphics agent SVG 2026",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:18.104Z",
+                "tool_call_started_at": "2026-12-12T20:01:17.053Z",
+                "outcome": "CAD/articulation discovery returned known and pending leads. AI and HC reached; OpenReview returned only Loading. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/02.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/list/cs.AI/new",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:18.104Z",
+                "tool_call_started_at": "2026-12-12T20:01:17.053Z",
+                "outcome": "CAD/articulation discovery returned known and pending leads. AI and HC reached; OpenReview returned only Loading. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/02.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/list/cs.HC/new",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:18.104Z",
+                "tool_call_started_at": "2026-12-12T20:01:17.053Z",
+                "outcome": "CAD/articulation discovery returned known and pending leads. AI and HC reached; OpenReview returned only Loading. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/02.json"
+              },
+              {
+                "query_or_url": "\"agentic\" graphics benchmark harness \"2026-12-11\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:25.161Z",
+                "tool_call_started_at": "2026-12-12T20:01:23.900Z",
+                "outcome": "Dated benchmark/harness search and RO/MM/eess.IV listings reached. Selected GR/CV/HC passages inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/03.json"
+              },
+              {
+                "query_or_url": "site:arxiv.org \"graphics\" \"12 Dec 2026\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:25.161Z",
+                "tool_call_started_at": "2026-12-12T20:01:23.900Z",
+                "outcome": "Dated benchmark/harness search and RO/MM/eess.IV listings reached. Selected GR/CV/HC passages inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/03.json"
+              },
+              {
+                "query_or_url": "site:arxiv.org \"PRIMA\" \"2612.17240\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:25.161Z",
+                "tool_call_started_at": "2026-12-12T20:01:23.900Z",
+                "outcome": "Dated benchmark/harness search and RO/MM/eess.IV listings reached. Selected GR/CV/HC passages inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/03.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/list/cs.RO/new",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:25.161Z",
+                "tool_call_started_at": "2026-12-12T20:01:23.900Z",
+                "outcome": "Dated benchmark/harness search and RO/MM/eess.IV listings reached. Selected GR/CV/HC passages inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/03.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/list/cs.MM/new",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:25.161Z",
+                "tool_call_started_at": "2026-12-12T20:01:23.900Z",
+                "outcome": "Dated benchmark/harness search and RO/MM/eess.IV listings reached. Selected GR/CV/HC passages inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/03.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/list/eess.IV/new",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:25.161Z",
+                "tool_call_started_at": "2026-12-12T20:01:23.900Z",
+                "outcome": "Dated benchmark/harness search and RO/MM/eess.IV listings reached. Selected GR/CV/HC passages inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/03.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/list/cs.GR/new [find: Title:]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:25.161Z",
+                "tool_call_started_at": "2026-12-12T20:01:23.900Z",
+                "outcome": "Dated benchmark/harness search and RO/MM/eess.IV listings reached. Selected GR/CV/HC passages inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/03.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/list/cs.CV/recent [find: agent]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:25.161Z",
+                "tool_call_started_at": "2026-12-12T20:01:23.900Z",
+                "outcome": "Dated benchmark/harness search and RO/MM/eess.IV listings reached. Selected GR/CV/HC passages inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/03.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/list/cs.HC/new [find: Title:]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:25.161Z",
+                "tool_call_started_at": "2026-12-12T20:01:23.900Z",
+                "outcome": "Dated benchmark/harness search and RO/MM/eess.IV listings reached. Selected GR/CV/HC passages inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/03.json"
+              },
+              {
+                "query_or_url": "site:huggingface.co/papers \"Dec 12, 2026\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:31.713Z",
+                "tool_call_started_at": "2026-12-12T20:01:30.666Z",
+                "outcome": "HF December 11 and StructSVG schedule reached. PRIMA canonical page reached. OpenReview search returned older PDF snippets. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/04.json"
+              },
+              {
+                "query_or_url": "site:openreview.net \"agentic\" \"graphics\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:31.713Z",
+                "tool_call_started_at": "2026-12-12T20:01:30.666Z",
+                "outcome": "HF December 11 and StructSVG schedule reached. PRIMA canonical page reached. OpenReview search returned older PDF snippets. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/04.json"
+              },
+              {
+                "query_or_url": "site:sa2026.conference-schedule.org \"agent\" graphics",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:31.713Z",
+                "tool_call_started_at": "2026-12-12T20:01:30.666Z",
+                "outcome": "HF December 11 and StructSVG schedule reached. PRIMA canonical page reached. OpenReview search returned older PDF snippets. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/04.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/abs/2612.17240",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:31.713Z",
+                "tool_call_started_at": "2026-12-12T20:01:30.666Z",
+                "outcome": "HF December 11 and StructSVG schedule reached. PRIMA canonical page reached. OpenReview search returned older PDF snippets. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/04.json"
+              },
+              {
+                "query_or_url": "site:arxiv.org agent graphics \"12 Dec 2026\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:40.626Z",
+                "tool_call_started_at": "2026-12-12T20:01:39.395Z",
+                "outcome": "PRIMA method and StruC primary pages reached. PRIMA UTC history verified; HF provided recent leads. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/05.json"
+              },
+              {
+                "query_or_url": "site:arxiv.org SVG figure agent \"11 Dec 2026\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:40.626Z",
+                "tool_call_started_at": "2026-12-12T20:01:39.395Z",
+                "outcome": "PRIMA method and StruC primary pages reached. PRIMA UTC history verified; HF provided recent leads. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/05.json"
+              },
+              {
+                "query_or_url": "\"PRIMA\" \"Human-Object-Scene\" reconstruction",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:40.626Z",
+                "tool_call_started_at": "2026-12-12T20:01:39.395Z",
+                "outcome": "PRIMA method and StruC primary pages reached. PRIMA UTC history verified; HF provided recent leads. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/05.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17240v1",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:40.626Z",
+                "tool_call_started_at": "2026-12-12T20:01:39.395Z",
+                "outcome": "PRIMA method and StruC primary pages reached. PRIMA UTC history verified; HF provided recent leads. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/05.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/abs/2612.15910",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:40.626Z",
+                "tool_call_started_at": "2026-12-12T20:01:39.395Z",
+                "outcome": "PRIMA method and StruC primary pages reached. PRIMA UTC history verified; HF provided recent leads. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/05.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.15910v1",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:40.626Z",
+                "tool_call_started_at": "2026-12-12T20:01:39.395Z",
+                "outcome": "PRIMA method and StruC primary pages reached. PRIMA UTC history verified; HF provided recent leads. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/05.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/abs/2612.17240 [find: Submission history]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:40.626Z",
+                "tool_call_started_at": "2026-12-12T20:01:39.395Z",
+                "outcome": "PRIMA method and StruC primary pages reached. PRIMA UTC history verified; HF provided recent leads. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/05.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/list/cs.GR/new [find: Abstract:]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:40.626Z",
+                "tool_call_started_at": "2026-12-12T20:01:39.395Z",
+                "outcome": "PRIMA method and StruC primary pages reached. PRIMA UTC history verified; HF provided recent leads. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/05.json"
+              },
+              {
+                "query_or_url": "\"agent\" \"Blender\" \"December 2026\" paper",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:50.249Z",
+                "tool_call_started_at": "2026-12-12T20:01:49.027Z",
+                "outcome": "PAGen primary pages reached; official project failed. StruC UTC history and contour method inspected; PRIMA reviewer and venue description checked. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/06.json"
+              },
+              {
+                "query_or_url": "\"agentic\" simulation animation \"2026-12-12\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:50.249Z",
+                "tool_call_started_at": "2026-12-12T20:01:49.027Z",
+                "outcome": "PAGen primary pages reached; official project failed. StruC UTC history and contour method inspected; PRIMA reviewer and venue description checked. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/06.json"
+              },
+              {
+                "query_or_url": "\"Worlds at Anchor\" \"Agentic Video Motion Editing\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:50.249Z",
+                "tool_call_started_at": "2026-12-12T20:01:49.027Z",
+                "outcome": "PAGen primary pages reached; official project failed. StruC UTC history and contour method inspected; PRIMA reviewer and venue description checked. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/06.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/abs/2612.10313",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:50.249Z",
+                "tool_call_started_at": "2026-12-12T20:01:49.027Z",
+                "outcome": "PAGen primary pages reached; official project failed. StruC UTC history and contour method inspected; PRIMA reviewer and venue description checked. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/06.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.10313v1",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:50.249Z",
+                "tool_call_started_at": "2026-12-12T20:01:49.027Z",
+                "outcome": "PAGen primary pages reached; official project failed. StruC UTC history and contour method inspected; PRIMA reviewer and venue description checked. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/06.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17240v1 [find: 3.4]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:50.249Z",
+                "tool_call_started_at": "2026-12-12T20:01:49.027Z",
+                "outcome": "PAGen primary pages reached; official project failed. StruC UTC history and contour method inspected; PRIMA reviewer and venue description checked. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/06.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/abs/2612.15910 [find: Submission history]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:50.249Z",
+                "tool_call_started_at": "2026-12-12T20:01:49.027Z",
+                "outcome": "PAGen primary pages reached; official project failed. StruC UTC history and contour method inspected; PRIMA reviewer and venue description checked. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/06.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.15910v1 [find: Abstract]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:50.249Z",
+                "tool_call_started_at": "2026-12-12T20:01:49.027Z",
+                "outcome": "PAGen primary pages reached; official project failed. StruC UTC history and contour method inspected; PRIMA reviewer and venue description checked. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/06.json"
+              },
+              {
+                "query_or_url": "\"3D Coding\" \"Foundations\" \"2612.17181\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:58.646Z",
+                "tool_call_started_at": "2026-12-12T20:01:57.556Z",
+                "outcome": "3D Coding and MM-SkillBench primary pages reached. PAGen UTC history and scene-edit method inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/07.json"
+              },
+              {
+                "query_or_url": "agent graphics verifier memory planning benchmark",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:58.646Z",
+                "tool_call_started_at": "2026-12-12T20:01:57.556Z",
+                "outcome": "3D Coding and MM-SkillBench primary pages reached. PAGen UTC history and scene-edit method inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/07.json"
+              },
+              {
+                "query_or_url": "\"Agentic Video Motion Editing with Point Tracks\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:58.646Z",
+                "tool_call_started_at": "2026-12-12T20:01:57.556Z",
+                "outcome": "3D Coding and MM-SkillBench primary pages reached. PAGen UTC history and scene-edit method inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/07.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/abs/2612.17181",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:58.646Z",
+                "tool_call_started_at": "2026-12-12T20:01:57.556Z",
+                "outcome": "3D Coding and MM-SkillBench primary pages reached. PAGen UTC history and scene-edit method inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/07.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17181v1",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:58.646Z",
+                "tool_call_started_at": "2026-12-12T20:01:57.556Z",
+                "outcome": "3D Coding and MM-SkillBench primary pages reached. PAGen UTC history and scene-edit method inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/07.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/abs/2612.17174",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:58.646Z",
+                "tool_call_started_at": "2026-12-12T20:01:57.556Z",
+                "outcome": "3D Coding and MM-SkillBench primary pages reached. PAGen UTC history and scene-edit method inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/07.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/abs/2612.10313 [find: Submission history]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:58.646Z",
+                "tool_call_started_at": "2026-12-12T20:01:57.556Z",
+                "outcome": "3D Coding and MM-SkillBench primary pages reached. PAGen UTC history and scene-edit method inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/07.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.10313v1 [find: 3.]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:58.646Z",
+                "tool_call_started_at": "2026-12-12T20:01:57.556Z",
+                "outcome": "3D Coding and MM-SkillBench primary pages reached. PAGen UTC history and scene-edit method inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/07.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17240v1 [find: Visual Review and Acceptance]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:58.646Z",
+                "tool_call_started_at": "2026-12-12T20:01:57.556Z",
+                "outcome": "3D Coding and MM-SkillBench primary pages reached. PAGen UTC history and scene-edit method inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/07.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.15910v1 [find: flow]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:58.646Z",
+                "tool_call_started_at": "2026-12-12T20:01:57.556Z",
+                "outcome": "3D Coding and MM-SkillBench primary pages reached. PAGen UTC history and scene-edit method inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/07.json"
+              },
+              {
+                "query_or_url": "site:arxiv.org \"agent\" \"graphics\" \"11 Dec 2026\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:08.784Z",
+                "tool_call_started_at": "2026-12-12T20:02:07.793Z",
+                "outcome": "Video Motion Editing primary pages and MM-SkillBench method reached. Survey/benchmark UTC histories and detailed PRIMA/PAGen methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/08.json"
+              },
+              {
+                "query_or_url": "site:openreview.net \"2026\" \"CAD\" agent",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:08.784Z",
+                "tool_call_started_at": "2026-12-12T20:02:07.793Z",
+                "outcome": "Video Motion Editing primary pages and MM-SkillBench method reached. Survey/benchmark UTC histories and detailed PRIMA/PAGen methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/08.json"
+              },
+              {
+                "query_or_url": "\"Worlds at Anchor\" arxiv",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:08.784Z",
+                "tool_call_started_at": "2026-12-12T20:02:07.793Z",
+                "outcome": "Video Motion Editing primary pages and MM-SkillBench method reached. Survey/benchmark UTC histories and detailed PRIMA/PAGen methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/08.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/abs/2612.17336",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:08.784Z",
+                "tool_call_started_at": "2026-12-12T20:02:07.793Z",
+                "outcome": "Video Motion Editing primary pages and MM-SkillBench method reached. Survey/benchmark UTC histories and detailed PRIMA/PAGen methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/08.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17336v1",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:08.784Z",
+                "tool_call_started_at": "2026-12-12T20:02:07.793Z",
+                "outcome": "Video Motion Editing primary pages and MM-SkillBench method reached. Survey/benchmark UTC histories and detailed PRIMA/PAGen methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/08.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17174v1",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:08.784Z",
+                "tool_call_started_at": "2026-12-12T20:02:07.793Z",
+                "outcome": "Video Motion Editing primary pages and MM-SkillBench method reached. Survey/benchmark UTC histories and detailed PRIMA/PAGen methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/08.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/abs/2612.17181 [find: Submission history]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:08.784Z",
+                "tool_call_started_at": "2026-12-12T20:02:07.793Z",
+                "outcome": "Video Motion Editing primary pages and MM-SkillBench method reached. Survey/benchmark UTC histories and detailed PRIMA/PAGen methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/08.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/abs/2612.17174 [find: Submission history]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:08.784Z",
+                "tool_call_started_at": "2026-12-12T20:02:07.793Z",
+                "outcome": "Video Motion Editing primary pages and MM-SkillBench method reached. Survey/benchmark UTC histories and detailed PRIMA/PAGen methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/08.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17181v1 [find: Abstract]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:08.784Z",
+                "tool_call_started_at": "2026-12-12T20:02:07.793Z",
+                "outcome": "Video Motion Editing primary pages and MM-SkillBench method reached. Survey/benchmark UTC histories and detailed PRIMA/PAGen methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/08.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.10313v1 [find: Editing]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:08.784Z",
+                "tool_call_started_at": "2026-12-12T20:02:07.793Z",
+                "outcome": "Video Motion Editing primary pages and MM-SkillBench method reached. Survey/benchmark UTC histories and detailed PRIMA/PAGen methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/08.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17240v1 [find: Editing agent.]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:08.784Z",
+                "tool_call_started_at": "2026-12-12T20:02:07.793Z",
+                "outcome": "Video Motion Editing primary pages and MM-SkillBench method reached. Survey/benchmark UTC histories and detailed PRIMA/PAGen methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/08.json"
+              },
+              {
+                "query_or_url": "\"ManimAgent\" new agent animation 2026",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:18.095Z",
+                "tool_call_started_at": "2026-12-12T20:02:17.113Z",
+                "outcome": "Known aliases searched without discovery injection. Video Motion Editing UTC history and review loop read; survey comparison inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/09.json"
+              },
+              {
+                "query_or_url": "\"SceneSmith\" agent scene December 2026",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:18.095Z",
+                "tool_call_started_at": "2026-12-12T20:02:17.113Z",
+                "outcome": "Known aliases searched without discovery injection. Video Motion Editing UTC history and review loop read; survey comparison inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/09.json"
+              },
+              {
+                "query_or_url": "\"Agentic Graphics\" \"December 12\" research",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:18.095Z",
+                "tool_call_started_at": "2026-12-12T20:02:17.113Z",
+                "outcome": "Known aliases searched without discovery injection. Video Motion Editing UTC history and review loop read; survey comparison inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/09.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/abs/2612.17336 [find: Submission history]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:18.095Z",
+                "tool_call_started_at": "2026-12-12T20:02:17.113Z",
+                "outcome": "Known aliases searched without discovery injection. Video Motion Editing UTC history and review loop read; survey comparison inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/09.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17336v1 [find: coding agent]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:18.095Z",
+                "tool_call_started_at": "2026-12-12T20:02:17.113Z",
+                "outcome": "Known aliases searched without discovery injection. Video Motion Editing UTC history and review loop read; survey comparison inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/09.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17336v1 [find: review]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:18.095Z",
+                "tool_call_started_at": "2026-12-12T20:02:17.113Z",
+                "outcome": "Known aliases searched without discovery injection. Video Motion Editing UTC history and review loop read; survey comparison inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/09.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17174v1 [find: Abstract]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:18.095Z",
+                "tool_call_started_at": "2026-12-12T20:02:17.113Z",
+                "outcome": "Known aliases searched without discovery injection. Video Motion Editing UTC history and review loop read; survey comparison inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/09.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17181v1 [find: survey]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:18.095Z",
+                "tool_call_started_at": "2026-12-12T20:02:17.113Z",
+                "outcome": "Known aliases searched without discovery injection. Video Motion Editing UTC history and review loop read; survey comparison inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/09.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.10313v1 [find: Planning]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:18.095Z",
+                "tool_call_started_at": "2026-12-12T20:02:17.113Z",
+                "outcome": "Known aliases searched without discovery injection. Video Motion Editing UTC history and review loop read; survey comparison inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/09.json"
+              },
+              {
+                "query_or_url": "site:arxiv.org \"agentic\" graphics \"2026-12-12\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              },
+              {
+                "query_or_url": "site:dl.acm.org agent graphics SVG 2026 December",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              },
+              {
+                "query_or_url": "site:github.com \"agentic\" \"graphics\" \"2026-12-12\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/abs/2612.17181 [find: Abstract:]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/abs/2612.17174 [find: Abstract:]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17174v1 [find: graphics]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17174v1 [find: router]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17336v1 [find: This session]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17336v1 [find: off-the-shelf]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.10313v1 [find: Given a]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/list/cs.RO/new [find: agent]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/list/cs.MM/new [find: Title:]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/list/eess.IV/new [find: Title:]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/list/cs.AI/new [find: graphics]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17174v1 [find: We introduce]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:39.606Z",
+                "tool_call_started_at": "2026-12-12T20:02:38.727Z",
+                "outcome": "Find-only follow-up on already-opened sources: authors, card construction and routing boundary, motion review and scene diagnosis verified. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/11.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17174v1 [find: image]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:39.606Z",
+                "tool_call_started_at": "2026-12-12T20:02:38.727Z",
+                "outcome": "Find-only follow-up on already-opened sources: authors, card construction and routing boundary, motion review and scene diagnosis verified. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/11.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17181v1 [find: We present]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:39.606Z",
+                "tool_call_started_at": "2026-12-12T20:02:38.727Z",
+                "outcome": "Find-only follow-up on already-opened sources: authors, card construction and routing boundary, motion review and scene diagnosis verified. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/11.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.17336v1 [find: approval]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:39.606Z",
+                "tool_call_started_at": "2026-12-12T20:02:38.727Z",
+                "outcome": "Find-only follow-up on already-opened sources: authors, card construction and routing boundary, motion review and scene diagnosis verified. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/11.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/abs/2612.17240 [find: Authors:]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:39.606Z",
+                "tool_call_started_at": "2026-12-12T20:02:38.727Z",
+                "outcome": "Find-only follow-up on already-opened sources: authors, card construction and routing boundary, motion review and scene diagnosis verified. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/11.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/abs/2612.10313 [find: Authors:]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:39.606Z",
+                "tool_call_started_at": "2026-12-12T20:02:38.727Z",
+                "outcome": "Find-only follow-up on already-opened sources: authors, card construction and routing boundary, motion review and scene diagnosis verified. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/11.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/abs/2612.17336 [find: Authors:]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:39.606Z",
+                "tool_call_started_at": "2026-12-12T20:02:38.727Z",
+                "outcome": "Find-only follow-up on already-opened sources: authors, card construction and routing boundary, motion review and scene diagnosis verified. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/11.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/abs/2612.17181 [find: Authors:]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:39.606Z",
+                "tool_call_started_at": "2026-12-12T20:02:38.727Z",
+                "outcome": "Find-only follow-up on already-opened sources: authors, card construction and routing boundary, motion review and scene diagnosis verified. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/11.json"
+              },
+              {
+                "query_or_url": "https://arxiv.org/html/2612.10313v1 [find: Diagnosis]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:39.606Z",
+                "tool_call_started_at": "2026-12-12T20:02:38.727Z",
+                "outcome": "Find-only follow-up on already-opened sources: authors, card construction and routing boundary, motion review and scene diagnosis verified. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/11.json"
+              }
+            ],
+            "limitations": "Seven categories reached; only selected listing and method excerpts screened. CV recent pagination was not exhausted. Listing/announcement days are not submission days."
+          },
+          {
+            "family": "hugging_face",
+            "status": "partial",
+            "checks": [
+              {
+                "query_or_url": "\"agentic\" graphics \"December 12, 2026\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:12.874Z",
+                "tool_call_started_at": "2026-12-12T20:01:11.952Z",
+                "outcome": "Broad/date discovery returned PAGen and secondary signals. GR and CV reached; target HF page inaccessible. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/01.json"
+              },
+              {
+                "query_or_url": "\"agent\" \"SVG\" \"December 2026\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:12.874Z",
+                "tool_call_started_at": "2026-12-12T20:01:11.952Z",
+                "outcome": "Broad/date discovery returned PAGen and secondary signals. GR and CV reached; target HF page inaccessible. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/01.json"
+              },
+              {
+                "query_or_url": "\"agentic\" \"3D\" \"December 2026\" generation",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:12.874Z",
+                "tool_call_started_at": "2026-12-12T20:01:11.952Z",
+                "outcome": "Broad/date discovery returned PAGen and secondary signals. GR and CV reached; target HF page inaccessible. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/01.json"
+              },
+              {
+                "query_or_url": "https://huggingface.co/papers/date/2026-12-12",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:12.874Z",
+                "tool_call_started_at": "2026-12-12T20:01:11.952Z",
+                "outcome": "Broad/date discovery returned PAGen and secondary signals. GR and CV reached; target HF page inaccessible. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/01.json"
+              },
+              {
+                "query_or_url": "site:huggingface.co/papers \"Dec 12, 2026\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:31.713Z",
+                "tool_call_started_at": "2026-12-12T20:01:30.666Z",
+                "outcome": "HF December 11 and StructSVG schedule reached. PRIMA canonical page reached. OpenReview search returned older PDF snippets. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/04.json"
+              },
+              {
+                "query_or_url": "site:openreview.net \"agentic\" \"graphics\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:31.713Z",
+                "tool_call_started_at": "2026-12-12T20:01:30.666Z",
+                "outcome": "HF December 11 and StructSVG schedule reached. PRIMA canonical page reached. OpenReview search returned older PDF snippets. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/04.json"
+              },
+              {
+                "query_or_url": "site:sa2026.conference-schedule.org \"agent\" graphics",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:31.713Z",
+                "tool_call_started_at": "2026-12-12T20:01:30.666Z",
+                "outcome": "HF December 11 and StructSVG schedule reached. PRIMA canonical page reached. OpenReview search returned older PDF snippets. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/04.json"
+              },
+              {
+                "query_or_url": "https://huggingface.co/papers/date/2026-12-11",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:31.713Z",
+                "tool_call_started_at": "2026-12-12T20:01:30.666Z",
+                "outcome": "HF December 11 and StructSVG schedule reached. PRIMA canonical page reached. OpenReview search returned older PDF snippets. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/04.json"
+              },
+              {
+                "query_or_url": "site:arxiv.org agent graphics \"12 Dec 2026\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:40.626Z",
+                "tool_call_started_at": "2026-12-12T20:01:39.395Z",
+                "outcome": "PRIMA method and StruC primary pages reached. PRIMA UTC history verified; HF provided recent leads. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/05.json"
+              },
+              {
+                "query_or_url": "site:arxiv.org SVG figure agent \"11 Dec 2026\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:40.626Z",
+                "tool_call_started_at": "2026-12-12T20:01:39.395Z",
+                "outcome": "PRIMA method and StruC primary pages reached. PRIMA UTC history verified; HF provided recent leads. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/05.json"
+              },
+              {
+                "query_or_url": "\"PRIMA\" \"Human-Object-Scene\" reconstruction",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:40.626Z",
+                "tool_call_started_at": "2026-12-12T20:01:39.395Z",
+                "outcome": "PRIMA method and StruC primary pages reached. PRIMA UTC history verified; HF provided recent leads. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/05.json"
+              },
+              {
+                "query_or_url": "https://huggingface.co/papers/date/2026-12-11 [find: 3D]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:40.626Z",
+                "tool_call_started_at": "2026-12-12T20:01:39.395Z",
+                "outcome": "PRIMA method and StruC primary pages reached. PRIMA UTC history verified; HF provided recent leads. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/05.json"
+              }
+            ],
+            "limitations": "December 12 page inaccessible; December 11 reached. Curated dates establish discovery leads only."
+          },
+          {
+            "family": "openreview",
+            "status": "partial",
+            "checks": [
+              {
+                "query_or_url": "agentic CAD geometry modeling arxiv December 2026",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:18.104Z",
+                "tool_call_started_at": "2026-12-12T20:01:17.053Z",
+                "outcome": "CAD/articulation discovery returned known and pending leads. AI and HC reached; OpenReview returned only Loading. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/02.json"
+              },
+              {
+                "query_or_url": "agent articulated assets animation simulation arxiv December 2026",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:18.104Z",
+                "tool_call_started_at": "2026-12-12T20:01:17.053Z",
+                "outcome": "CAD/articulation discovery returned known and pending leads. AI and HC reached; OpenReview returned only Loading. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/02.json"
+              },
+              {
+                "query_or_url": "site:openreview.net graphics agent SVG 2026",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:18.104Z",
+                "tool_call_started_at": "2026-12-12T20:01:17.053Z",
+                "outcome": "CAD/articulation discovery returned known and pending leads. AI and HC reached; OpenReview returned only Loading. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/02.json"
+              },
+              {
+                "query_or_url": "https://openreview.net/group?id=NeurIPS.cc/2026/Conference",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:18.104Z",
+                "tool_call_started_at": "2026-12-12T20:01:17.053Z",
+                "outcome": "CAD/articulation discovery returned known and pending leads. AI and HC reached; OpenReview returned only Loading. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/02.json"
+              },
+              {
+                "query_or_url": "site:huggingface.co/papers \"Dec 12, 2026\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:31.713Z",
+                "tool_call_started_at": "2026-12-12T20:01:30.666Z",
+                "outcome": "HF December 11 and StructSVG schedule reached. PRIMA canonical page reached. OpenReview search returned older PDF snippets. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/04.json"
+              },
+              {
+                "query_or_url": "site:openreview.net \"agentic\" \"graphics\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:31.713Z",
+                "tool_call_started_at": "2026-12-12T20:01:30.666Z",
+                "outcome": "HF December 11 and StructSVG schedule reached. PRIMA canonical page reached. OpenReview search returned older PDF snippets. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/04.json"
+              },
+              {
+                "query_or_url": "site:sa2026.conference-schedule.org \"agent\" graphics",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:31.713Z",
+                "tool_call_started_at": "2026-12-12T20:01:30.666Z",
+                "outcome": "HF December 11 and StructSVG schedule reached. PRIMA canonical page reached. OpenReview search returned older PDF snippets. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/04.json"
+              },
+              {
+                "query_or_url": "site:arxiv.org \"agent\" \"graphics\" \"11 Dec 2026\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:08.784Z",
+                "tool_call_started_at": "2026-12-12T20:02:07.793Z",
+                "outcome": "Video Motion Editing primary pages and MM-SkillBench method reached. Survey/benchmark UTC histories and detailed PRIMA/PAGen methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/08.json"
+              },
+              {
+                "query_or_url": "site:openreview.net \"2026\" \"CAD\" agent",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:08.784Z",
+                "tool_call_started_at": "2026-12-12T20:02:07.793Z",
+                "outcome": "Video Motion Editing primary pages and MM-SkillBench method reached. Survey/benchmark UTC histories and detailed PRIMA/PAGen methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/08.json"
+              },
+              {
+                "query_or_url": "\"Worlds at Anchor\" arxiv",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:08.784Z",
+                "tool_call_started_at": "2026-12-12T20:02:07.793Z",
+                "outcome": "Video Motion Editing primary pages and MM-SkillBench method reached. Survey/benchmark UTC histories and detailed PRIMA/PAGen methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/08.json"
+              }
+            ],
+            "limitations": "Conference page returned a loading shell. Searches surfaced older PDFs; no fresh forum/version chronology verified."
+          },
+          {
+            "family": "official_venues",
+            "status": "partial",
+            "checks": [
+              {
+                "query_or_url": "agentic CAD geometry modeling arxiv December 2026",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:18.104Z",
+                "tool_call_started_at": "2026-12-12T20:01:17.053Z",
+                "outcome": "CAD/articulation discovery returned known and pending leads. AI and HC reached; OpenReview returned only Loading. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/02.json"
+              },
+              {
+                "query_or_url": "agent articulated assets animation simulation arxiv December 2026",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:18.104Z",
+                "tool_call_started_at": "2026-12-12T20:01:17.053Z",
+                "outcome": "CAD/articulation discovery returned known and pending leads. AI and HC reached; OpenReview returned only Loading. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/02.json"
+              },
+              {
+                "query_or_url": "site:openreview.net graphics agent SVG 2026",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:18.104Z",
+                "tool_call_started_at": "2026-12-12T20:01:17.053Z",
+                "outcome": "CAD/articulation discovery returned known and pending leads. AI and HC reached; OpenReview returned only Loading. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/02.json"
+              },
+              {
+                "query_or_url": "site:huggingface.co/papers \"Dec 12, 2026\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:31.713Z",
+                "tool_call_started_at": "2026-12-12T20:01:30.666Z",
+                "outcome": "HF December 11 and StructSVG schedule reached. PRIMA canonical page reached. OpenReview search returned older PDF snippets. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/04.json"
+              },
+              {
+                "query_or_url": "site:openreview.net \"agentic\" \"graphics\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:31.713Z",
+                "tool_call_started_at": "2026-12-12T20:01:30.666Z",
+                "outcome": "HF December 11 and StructSVG schedule reached. PRIMA canonical page reached. OpenReview search returned older PDF snippets. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/04.json"
+              },
+              {
+                "query_or_url": "site:sa2026.conference-schedule.org \"agent\" graphics",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:31.713Z",
+                "tool_call_started_at": "2026-12-12T20:01:30.666Z",
+                "outcome": "HF December 11 and StructSVG schedule reached. PRIMA canonical page reached. OpenReview search returned older PDF snippets. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/04.json"
+              },
+              {
+                "query_or_url": "https://sa2026.conference-schedule.org/presentation/?id=papers_2622&sess=sess149",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:31.713Z",
+                "tool_call_started_at": "2026-12-12T20:01:30.666Z",
+                "outcome": "HF December 11 and StructSVG schedule reached. PRIMA canonical page reached. OpenReview search returned older PDF snippets. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/04.json"
+              },
+              {
+                "query_or_url": "\"agent\" \"Blender\" \"December 2026\" paper",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:50.249Z",
+                "tool_call_started_at": "2026-12-12T20:01:49.027Z",
+                "outcome": "PAGen primary pages reached; official project failed. StruC UTC history and contour method inspected; PRIMA reviewer and venue description checked. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/06.json"
+              },
+              {
+                "query_or_url": "\"agentic\" simulation animation \"2026-12-12\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:50.249Z",
+                "tool_call_started_at": "2026-12-12T20:01:49.027Z",
+                "outcome": "PAGen primary pages reached; official project failed. StruC UTC history and contour method inspected; PRIMA reviewer and venue description checked. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/06.json"
+              },
+              {
+                "query_or_url": "\"Worlds at Anchor\" \"Agentic Video Motion Editing\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:50.249Z",
+                "tool_call_started_at": "2026-12-12T20:01:49.027Z",
+                "outcome": "PAGen primary pages reached; official project failed. StruC UTC history and contour method inspected; PRIMA reviewer and venue description checked. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/06.json"
+              },
+              {
+                "query_or_url": "https://sa2026.conference-schedule.org/presentation/?id=papers_2622&sess=sess149 [find: Description]",
+                "operation": "find",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:50.249Z",
+                "tool_call_started_at": "2026-12-12T20:01:49.027Z",
+                "outcome": "PAGen primary pages reached; official project failed. StruC UTC history and contour method inspected; PRIMA reviewer and venue description checked. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/06.json"
+              },
+              {
+                "query_or_url": "site:arxiv.org \"agentic\" graphics \"2026-12-12\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              },
+              {
+                "query_or_url": "site:dl.acm.org agent graphics SVG 2026 December",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              },
+              {
+                "query_or_url": "site:github.com \"agentic\" \"graphics\" \"2026-12-12\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              }
+            ],
+            "limitations": "SIGGRAPH Asia StructSVG schedule reached; searches did not establish a primary publication timestamp. Broader proceedings not exhaustively reviewed."
+          },
+          {
+            "family": "project_author_lab",
+            "status": "partial",
+            "checks": [
+              {
+                "query_or_url": "\"agentic\" graphics \"December 12, 2026\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:12.874Z",
+                "tool_call_started_at": "2026-12-12T20:01:11.952Z",
+                "outcome": "Broad/date discovery returned PAGen and secondary signals. GR and CV reached; target HF page inaccessible. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/01.json"
+              },
+              {
+                "query_or_url": "\"agent\" \"SVG\" \"December 2026\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:12.874Z",
+                "tool_call_started_at": "2026-12-12T20:01:11.952Z",
+                "outcome": "Broad/date discovery returned PAGen and secondary signals. GR and CV reached; target HF page inaccessible. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/01.json"
+              },
+              {
+                "query_or_url": "\"agentic\" \"3D\" \"December 2026\" generation",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:12.874Z",
+                "tool_call_started_at": "2026-12-12T20:01:11.952Z",
+                "outcome": "Broad/date discovery returned PAGen and secondary signals. GR and CV reached; target HF page inaccessible. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/01.json"
+              },
+              {
+                "query_or_url": "site:arxiv.org agent graphics \"12 Dec 2026\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:40.626Z",
+                "tool_call_started_at": "2026-12-12T20:01:39.395Z",
+                "outcome": "PRIMA method and StruC primary pages reached. PRIMA UTC history verified; HF provided recent leads. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/05.json"
+              },
+              {
+                "query_or_url": "site:arxiv.org SVG figure agent \"11 Dec 2026\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:40.626Z",
+                "tool_call_started_at": "2026-12-12T20:01:39.395Z",
+                "outcome": "PRIMA method and StruC primary pages reached. PRIMA UTC history verified; HF provided recent leads. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/05.json"
+              },
+              {
+                "query_or_url": "\"PRIMA\" \"Human-Object-Scene\" reconstruction",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:40.626Z",
+                "tool_call_started_at": "2026-12-12T20:01:39.395Z",
+                "outcome": "PRIMA method and StruC primary pages reached. PRIMA UTC history verified; HF provided recent leads. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/05.json"
+              },
+              {
+                "query_or_url": "\"agent\" \"Blender\" \"December 2026\" paper",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:50.249Z",
+                "tool_call_started_at": "2026-12-12T20:01:49.027Z",
+                "outcome": "PAGen primary pages reached; official project failed. StruC UTC history and contour method inspected; PRIMA reviewer and venue description checked. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/06.json"
+              },
+              {
+                "query_or_url": "\"agentic\" simulation animation \"2026-12-12\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:50.249Z",
+                "tool_call_started_at": "2026-12-12T20:01:49.027Z",
+                "outcome": "PAGen primary pages reached; official project failed. StruC UTC history and contour method inspected; PRIMA reviewer and venue description checked. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/06.json"
+              },
+              {
+                "query_or_url": "\"Worlds at Anchor\" \"Agentic Video Motion Editing\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:50.249Z",
+                "tool_call_started_at": "2026-12-12T20:01:49.027Z",
+                "outcome": "PAGen primary pages reached; official project failed. StruC UTC history and contour method inspected; PRIMA reviewer and venue description checked. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/06.json"
+              },
+              {
+                "query_or_url": "https://doublebeta25.github.io/PAGen/",
+                "operation": "open",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:50.249Z",
+                "tool_call_started_at": "2026-12-12T20:01:49.027Z",
+                "outcome": "PAGen primary pages reached; official project failed. StruC UTC history and contour method inspected; PRIMA reviewer and venue description checked. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/06.json"
+              },
+              {
+                "query_or_url": "\"3D Coding\" \"Foundations\" \"2612.17181\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:58.646Z",
+                "tool_call_started_at": "2026-12-12T20:01:57.556Z",
+                "outcome": "3D Coding and MM-SkillBench primary pages reached. PAGen UTC history and scene-edit method inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/07.json"
+              },
+              {
+                "query_or_url": "agent graphics verifier memory planning benchmark",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:58.646Z",
+                "tool_call_started_at": "2026-12-12T20:01:57.556Z",
+                "outcome": "3D Coding and MM-SkillBench primary pages reached. PAGen UTC history and scene-edit method inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/07.json"
+              },
+              {
+                "query_or_url": "\"Agentic Video Motion Editing with Point Tracks\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:01:58.646Z",
+                "tool_call_started_at": "2026-12-12T20:01:57.556Z",
+                "outcome": "3D Coding and MM-SkillBench primary pages reached. PAGen UTC history and scene-edit method inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/07.json"
+              },
+              {
+                "query_or_url": "\"ManimAgent\" new agent animation 2026",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:18.095Z",
+                "tool_call_started_at": "2026-12-12T20:02:17.113Z",
+                "outcome": "Known aliases searched without discovery injection. Video Motion Editing UTC history and review loop read; survey comparison inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/09.json"
+              },
+              {
+                "query_or_url": "\"SceneSmith\" agent scene December 2026",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:18.095Z",
+                "tool_call_started_at": "2026-12-12T20:02:17.113Z",
+                "outcome": "Known aliases searched without discovery injection. Video Motion Editing UTC history and review loop read; survey comparison inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/09.json"
+              },
+              {
+                "query_or_url": "\"Agentic Graphics\" \"December 12\" research",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:18.095Z",
+                "tool_call_started_at": "2026-12-12T20:02:17.113Z",
+                "outcome": "Known aliases searched without discovery injection. Video Motion Editing UTC history and review loop read; survey comparison inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/09.json"
+              },
+              {
+                "query_or_url": "site:arxiv.org \"agentic\" graphics \"2026-12-12\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              },
+              {
+                "query_or_url": "site:dl.acm.org agent graphics SVG 2026 December",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              },
+              {
+                "query_or_url": "site:github.com \"agentic\" \"graphics\" \"2026-12-12\"",
+                "operation": "search_query",
+                "checked_at": null,
+                "time_basis": "recorded_only",
+                "recorded_at": "2026-12-12T20:02:29.808Z",
+                "tool_call_started_at": "2026-12-12T20:02:28.878Z",
+                "outcome": "Final dated venue/repository searches returned signals, not verified same-day research events. Selected category passages and card/scene/video methods inspected. Per-page time is not exposed; actual post-return recording time retained.",
+                "raw_journal": "retrieval/10.json"
+              }
+            ],
+            "limitations": "PAGen official project page inaccessible; official project and repository search snippets reached. No repository activity promoted to a paper event."
+          }
+        ],
+        "limitations": [
+          "December 12 covers local midnight through 14:00:21 CST, the actual execution start; later retrieval does not extend eligibility.",
+          "One live retrieval pass: 10 search batches, 30 queries, 24 primary-open attempts and 87.654 seconds, including a find-only follow-up. Search/open caps ended retrieval before the six-minute ceiling; no padding.",
+          "All nine query families and five source families were attempted, but selected excerpts and unexhausted category pagination limit coverage.",
+          "Target HF page and PAGen project failed; OpenReview returned a loading shell. Venue schedules, curation dates, indexing dates and repository activity are not paper publication events.",
+          "Six candidates were freshly screened. Their verified events fall within the separate seven-day catch-up lane; no older backlog was newly resolved. Remaining leads and historical exclusions preserve provenance without fresh-check claims.",
+          "Frozen October 15 snapshot retained. Tools labels remain provisional, memory wording inconsistent, and uncertain cells explicit. No recall guarantee or empirical reproduction."
+        ]
+      },
+      "artifacts": {
+        "report": "data/2026-12-12/report.md",
+        "data": "data/2026-12-12/run.json",
+        "audit": "data/2026-12-12/audit.json"
       }
     }
   ],

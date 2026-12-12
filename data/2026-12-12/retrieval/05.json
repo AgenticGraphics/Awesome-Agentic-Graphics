@@ -1,0 +1,57 @@
+{
+  "id": "05",
+  "started_at": "2026-12-12T20:01:39.395Z",
+  "recorded_at": "2026-12-12T20:01:40.626Z",
+  "tool": "web.run",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org agent graphics \"12 Dec 2026\""
+      },
+      {
+        "q": "site:arxiv.org SVG figure agent \"11 Dec 2026\""
+      },
+      {
+        "q": "\"PRIMA\" \"Human-Object-Scene\" reconstruction"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.17240v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.15910"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.15910v1"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.17240",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.GR/new",
+        "pattern": "Abstract:"
+      },
+      {
+        "ref_id": "https://huggingface.co/papers/date/2026-12-11",
+        "pattern": "3D"
+      }
+    ],
+    "response_length": "long"
+  },
+  "source_families": [
+    "arxiv",
+    "hugging_face",
+    "project_author_lab"
+  ],
+  "query_families": [
+    "2d",
+    "object",
+    "scene",
+    "articulation"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

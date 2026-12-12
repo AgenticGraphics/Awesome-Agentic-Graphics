@@ -1,0 +1,42 @@
+{
+  "id": "01",
+  "started_at": "2026-12-12T20:01:11.952Z",
+  "recorded_at": "2026-12-12T20:01:12.874Z",
+  "tool": "web.run",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"agentic\" graphics \"December 12, 2026\""
+      },
+      {
+        "q": "\"agent\" \"SVG\" \"December 2026\""
+      },
+      {
+        "q": "\"agentic\" \"3D\" \"December 2026\" generation"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.GR/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.CV/recent"
+      },
+      {
+        "ref_id": "https://huggingface.co/papers/date/2026-12-12"
+      }
+    ],
+    "response_length": "long"
+  },
+  "source_families": [
+    "arxiv",
+    "hugging_face",
+    "project_author_lab"
+  ],
+  "query_families": [
+    "2d",
+    "object",
+    "scene"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

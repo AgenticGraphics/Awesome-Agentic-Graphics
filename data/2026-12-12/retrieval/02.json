@@ -1,0 +1,43 @@
+{
+  "id": "02",
+  "started_at": "2026-12-12T20:01:17.053Z",
+  "recorded_at": "2026-12-12T20:01:18.104Z",
+  "tool": "web.run",
+  "request": {
+    "search_query": [
+      {
+        "q": "agentic CAD geometry modeling arxiv December 2026"
+      },
+      {
+        "q": "agent articulated assets animation simulation arxiv December 2026"
+      },
+      {
+        "q": "site:openreview.net graphics agent SVG 2026"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.AI/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.HC/new"
+      },
+      {
+        "ref_id": "https://openreview.net/group?id=NeurIPS.cc/2026/Conference"
+      }
+    ],
+    "response_length": "long"
+  },
+  "source_families": [
+    "arxiv",
+    "openreview",
+    "official_venues"
+  ],
+  "query_families": [
+    "cad",
+    "articulation",
+    "animation",
+    "simulation"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

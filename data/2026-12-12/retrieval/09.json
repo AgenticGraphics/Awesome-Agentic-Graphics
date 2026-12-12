@@ -1,0 +1,57 @@
+{
+  "id": "09",
+  "started_at": "2026-12-12T20:02:17.113Z",
+  "recorded_at": "2026-12-12T20:02:18.095Z",
+  "tool": "web.run",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"ManimAgent\" new agent animation 2026"
+      },
+      {
+        "q": "\"SceneSmith\" agent scene December 2026"
+      },
+      {
+        "q": "\"Agentic Graphics\" \"December 12\" research"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.17336",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17336v1",
+        "pattern": "coding agent"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17336v1",
+        "pattern": "review"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17174v1",
+        "pattern": "Abstract"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17181v1",
+        "pattern": "survey"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.10313v1",
+        "pattern": "Planning"
+      }
+    ],
+    "response_length": "long"
+  },
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "query_families": [
+    "animation",
+    "scene",
+    "harness",
+    "benchmark"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

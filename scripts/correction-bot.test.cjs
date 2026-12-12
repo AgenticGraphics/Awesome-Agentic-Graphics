@@ -77,6 +77,6 @@ test('large library uses the immutable Git blob when Contents omits file bytes',
  const api=async(method,url)=>{calls.push(url);return url.startsWith('contents/')?{type:'file',sha,size:Buffer.byteLength(text),encoding:'none',content:''}:{sha,size:Buffer.byteLength(text),encoding:'base64',content:Buffer.from(text).toString('base64')};};
  assert.equal((await repositoryFile(api,'data/daily-results.json','trusted-head')).text,text);
  assert.deepEqual(calls,['contents/data/daily-results.json?ref=trusted-head',`git/blobs/${sha}`]);
- await assert.rejects(repositoryFile(async()=>({type:'file',size:9000000,encoding:'none',sha}),'data/daily-results.json','head'),/bounded/);
+ await assert.rejects(repositoryFile(async()=>({type:'file',size:17000000,encoding:'none',sha}),'data/daily-results.json','head'),/bounded/);
  await assert.rejects(repositoryFile(async()=>({type:'file',size:4,encoding:'none',sha:'../../elsewhere'}),'data/daily-results.json','head'),/identity/);
 });
