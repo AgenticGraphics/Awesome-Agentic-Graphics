@@ -1,0 +1,65 @@
+{
+  "id": "08",
+  "started_at": "2026-12-12T20:02:07.793Z",
+  "recorded_at": "2026-12-12T20:02:08.784Z",
+  "tool": "web.run",
+  "request": {
+    "search_query": [
+      {
+        "q": "site:arxiv.org \"agent\" \"graphics\" \"11 Dec 2026\""
+      },
+      {
+        "q": "site:openreview.net \"2026\" \"CAD\" agent"
+      },
+      {
+        "q": "\"Worlds at Anchor\" arxiv"
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.17336"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17336v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17174v1"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.17181",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.17174",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17181v1",
+        "pattern": "Abstract"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.10313v1",
+        "pattern": "Editing"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17240v1",
+        "pattern": "Editing agent."
+      }
+    ],
+    "response_length": "long"
+  },
+  "source_families": [
+    "arxiv",
+    "openreview"
+  ],
+  "query_families": [
+    "cad",
+    "harness",
+    "scene",
+    "benchmark",
+    "animation"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

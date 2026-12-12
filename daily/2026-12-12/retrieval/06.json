@@ -1,0 +1,61 @@
+{
+  "id": "06",
+  "started_at": "2026-12-12T20:01:49.027Z",
+  "recorded_at": "2026-12-12T20:01:50.249Z",
+  "tool": "web.run",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"agent\" \"Blender\" \"December 2026\" paper"
+      },
+      {
+        "q": "\"agentic\" simulation animation \"2026-12-12\""
+      },
+      {
+        "q": "\"Worlds at Anchor\" \"Agentic Video Motion Editing\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.10313"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.10313v1"
+      },
+      {
+        "ref_id": "https://doublebeta25.github.io/PAGen/"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/html/2612.17240v1",
+        "pattern": "3.4"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.15910",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.15910v1",
+        "pattern": "Abstract"
+      },
+      {
+        "ref_id": "https://sa2026.conference-schedule.org/presentation/?id=papers_2622&sess=sess149",
+        "pattern": "Description"
+      }
+    ],
+    "response_length": "long"
+  },
+  "source_families": [
+    "arxiv",
+    "project_author_lab",
+    "official_venues"
+  ],
+  "query_families": [
+    "object",
+    "animation",
+    "simulation",
+    "scene"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

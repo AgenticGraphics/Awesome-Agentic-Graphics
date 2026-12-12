@@ -1,0 +1,60 @@
+{
+  "id": "07",
+  "started_at": "2026-12-12T20:01:57.556Z",
+  "recorded_at": "2026-12-12T20:01:58.646Z",
+  "tool": "web.run",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"3D Coding\" \"Foundations\" \"2612.17181\""
+      },
+      {
+        "q": "agent graphics verifier memory planning benchmark"
+      },
+      {
+        "q": "\"Agentic Video Motion Editing with Point Tracks\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.17181"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17181v1"
+      },
+      {
+        "ref_id": "https://arxiv.org/abs/2612.17174"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/abs/2612.10313",
+        "pattern": "Submission history"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.10313v1",
+        "pattern": "3."
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.17240v1",
+        "pattern": "Visual Review and Acceptance"
+      },
+      {
+        "ref_id": "https://arxiv.org/html/2612.15910v1",
+        "pattern": "flow"
+      }
+    ],
+    "response_length": "long"
+  },
+  "source_families": [
+    "arxiv",
+    "project_author_lab"
+  ],
+  "query_families": [
+    "benchmark",
+    "harness",
+    "animation",
+    "2d"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}

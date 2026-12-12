@@ -1,0 +1,56 @@
+{
+  "id": "03",
+  "started_at": "2026-12-12T20:01:23.900Z",
+  "recorded_at": "2026-12-12T20:01:25.161Z",
+  "tool": "web.run",
+  "request": {
+    "search_query": [
+      {
+        "q": "\"agentic\" graphics benchmark harness \"2026-12-11\""
+      },
+      {
+        "q": "site:arxiv.org \"graphics\" \"12 Dec 2026\""
+      },
+      {
+        "q": "site:arxiv.org \"PRIMA\" \"2612.17240\""
+      }
+    ],
+    "open": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.RO/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.MM/new"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/eess.IV/new"
+      }
+    ],
+    "find": [
+      {
+        "ref_id": "https://arxiv.org/list/cs.GR/new",
+        "pattern": "Title:"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.CV/recent",
+        "pattern": "agent"
+      },
+      {
+        "ref_id": "https://arxiv.org/list/cs.HC/new",
+        "pattern": "Title:"
+      }
+    ],
+    "response_length": "long"
+  },
+  "source_families": [
+    "arxiv"
+  ],
+  "query_families": [
+    "benchmark",
+    "harness",
+    "animation",
+    "simulation",
+    "articulation"
+  ],
+  "response_storage": "Full tool responses retained in the local run; public records include requests, timings, and report evidence."
+}
