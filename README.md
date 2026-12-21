@@ -342,6 +342,7 @@ Dates show the earliest public release (`YY/MM`) when known, otherwise the publi
 | 26/06 · arXiv | [Agents’ Last Exam](https://arxiv.org/abs/2606.05405) | [![GitHub](assets/icons/github.svg)](https://github.com/rdi-berkeley/agents-last-exam) |
 | 26/06 · arXiv | [DeskCraft: Benchmarking Desktop Agents on Professional Workflows and Human-in-the-Loop Collaboration](https://arxiv.org/abs/2606.03103) | [![GitHub](assets/icons/github.svg)](https://github.com/mrwwk/DeskCraft) |
 | 24/04 · NeurIPS’24 | [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](https://arxiv.org/abs/2404.07972) | [![GitHub](assets/icons/github.svg)](https://github.com/xlang-ai/OSWorld) |
+| Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | [ReMynd](https://remyndai.com) | - |
 
 #### Spatial Understanding
 
