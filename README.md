@@ -320,6 +320,7 @@ Dates show the earliest public release (`YY/MM`) when known, otherwise the publi
 
 | Publication | Paper Title | Code |
 | :--- | :--- | :---: |
+| 26/10 · arXiv | [ExeWorldBench: Benchmarking Code-Based Executable 3D World Modeling](https://arxiv.org/abs/2610.15166) | [![GitHub](assets/icons/github.svg)](https://github.com/Helen1p/ExeWorldBench) |
 | 26/10 · arXiv | [4DCodeBench: Benchmarking Agents on Inverse Graphics of Dynamic Scenes](https://arxiv.org/abs/2610.03715) | [![GitHub](assets/icons/github.svg)](https://github.com/4DCodeBench/4DCodeBench) |
 | 26/10 · arXiv | [BrickBench: Evaluating Agentic Brick Design](https://arxiv.org/abs/2610.12452) | [![GitHub](assets/icons/github.svg)](https://github.com/kulits/BrickAgent) |
 | 26/09 · arXiv | [BVB: Benchmarking Agentic Video Understanding via Programmatic Reconstruction in Blender](https://arxiv.org/abs/2609.15478) | [![GitHub](assets/icons/github.svg)](https://github.com/yunlong10/BVB) |
